@@ -45,6 +45,12 @@
   .buy-row:last-child { border-bottom: none; }
   .current-price-badge { background: #1e3a5f; border: 1px solid #3b82f6; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
   .warning-box { background: #2d1010; border: 1px solid #7f1d1d; border-radius: 10px; padding: 12px; margin-bottom: 12px; font-size: 12px; color: #fca5a5; line-height: 1.7; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -52,7 +58,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🔌 華新科技 (2492) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 229 元），最新財報 <b>26Q3</b>（單季 EPS 4.73、TTM 11.45）。估值帶已更新為 <b>160 / 252 / 344</b>（14／22／30x；原 125 / 196 / 267）。倍數不變，EPS 基準由 8.90 更新為 26Q3 TTM 11.45（單季 3.24→4.73，+46%，未達 ±50% 檢核門檻）。⚠ 被動元件循環股，EPS 若回落需重估。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -65,7 +72,7 @@
 <!-- TAB 1: PER River -->
 <div id="tab-river" class="panel active">
   <div class="warning-box">
-    ⚠️ <strong>重要提醒：</strong>華新科為被動元件（MLCC）景氣循環股，EPS 隨產業庫存週期大幅波動（2021 高峰 TTM EPS ~16 元、2022 谷底 ~3.4 元）。最新季末（26M06）TTM EPS ≈ 8.90 元（前季 5.22 元，+70%）。26M05-06 股價自 131→394→565 元噴出後，26M07 回檔至 218 元（單月 −61%），8月收 295 元（+35%），9/17 收 297 元。估值已自 PER 108x 泡沫區回落至約 33x，位於近三年區間（14–35x）上緣、高於昂貴價 267 元。
+    ⚠️ <strong>重要提醒：</strong>華新科為被動元件（MLCC）景氣循環股，EPS 隨產業庫存週期大幅波動（2021 高峰 TTM EPS ~16 元、2022 谷底 ~3.4 元）。最新季末（26M06）TTM EPS ≈ 8.90 元（前季 5.22 元，+70%）。26M05-06 股價自 131→394→565 元噴出後，26M07 回檔至 218 元（單月 −61%），8月收 295 元（+35%），9/17 收 297 元。估值已自 PER 108x 泡沫區回落至約 33x，位於近三年區間（14–35x）上緣、高於昂貴價 344 元。
   </div>
   <div class="current-price-badge">
     <span style="color:#94a3b8;font-size:12px;">目前股價（即時）</span>
@@ -101,7 +108,7 @@
     </div>
   </div>
   <div class="buy-signal">
-    <h3>💰 分批建倉買點建議（以合理價196元為錨，基於TTM EPS 8.90元）</h3>
+    <h3>💰 分批建倉買點建議（以合理價252元為錨，基於TTM EPS 8.90元）</h3>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第一批（40%）</span>
       <span style="color:#fde68a;font-size:14px;font-weight:700;">125–155 元</span>
@@ -178,7 +185,8 @@
       <tr><td>25M12</td><td>4.74 元</td><td>24.7x</td><td>117</td><td>獲利落底回升</td></tr>
       <tr><td>26M03</td><td>5.22 元</td><td>22.4x</td><td>117</td><td>EPS 向上</td></tr>
       <tr style="background:#2d1010;"><td>26M06 ⚠️</td><td>5.22 元</td><td style="color:#ef4444;font-weight:700;">108.2x</td><td>565</td><td>MLCC題材炒作，PER嚴重泡沫</td></tr>
-      <tr style="background:#0f2a1e;"><td>26M08 ★</td><td style="color:#22c55e;font-weight:700;">8.90 元</td><td>33.1x</td><td>295</td><td>26Q2 TTM，題材退燒後回到區間上緣</td></tr>
+      <tr><td>26M08</td><td>8.90 元</td><td>33.1x</td><td>295</td><td>26Q2 TTM，題材退燒後回到區間上緣</td></tr>
+      <tr style="background:#0f2a1e;"><td>26M11 ★</td><td style="color:#22c55e;font-weight:700;">11.45 元</td><td>20.0x</td><td>229</td><td>26Q3 TTM（單季 4.73），10 月衝高 381 後回落</td></tr>
     </tbody>
   </table>
   <p style="font-size:11px;color:#64748b;margin-top:8px;">* 被動元件毛利率隨稼動率與報價波動大，具體季度細節請參考最新公開財報。</p>
@@ -274,7 +282,7 @@
   </div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:12px;font-size:11px;color:#64748b;line-height:1.8;">
     📌 <strong style="color:#94a3b8;">估值解讀：</strong>
-    2026 年 5–6 月股價自 131 元噴至 617 元（PER 最高 118x），主要由 MLCC 漲價＋AI 被動元件題材驅動；7 月回落至 218 元。26Q2 TTM EPS 升至 8.90 元，合理價 196 元、昂貴價 267 元，9/17 股價 297 元（PER 33x）仍高於昂貴價約 11%。若獲利確實重演 2021 超級循環（EPS 上看 12–16 元），則合理價將大幅上修——但屬高度不確定的賭注。
+    2026 年 5–6 月股價自 131 元噴至 617 元（PER 最高 118x），主要由 MLCC 漲價＋AI 被動元件題材驅動；7 月回落至 218 元。26Q2 TTM EPS 升至 8.90 元，合理價 252 元、昂貴價 344 元，9/17 股價 297 元（PER 33x）仍高於昂貴價約 11%。若獲利確實重演 2021 超級循環（EPS 上看 12–16 元），則合理價將大幅上修——但屬高度不確定的賭注。
   </div>
 
   <p style="font-size:10px;color:#334155;margin-top:14px;line-height:1.6;">⚠️ 本分析僅供參考，不構成投資建議。華新科為強景氣循環股，單季高 EPS 不可線性外推，PER 區間需搭配循環位置判讀。</p>
@@ -293,9 +301,9 @@
       <tr><td>目前股價（2026/9/17）</td><td style="color:#ef4444;font-weight:700;">297 元</td><td><span class="badge badge-avoid">高於昂貴價</span></td></tr>
       <tr><td>TTM EPS（26Q2）</td><td style="color:#22c55e;font-weight:700;">8.90 元（26Q1 5.22）</td><td><span class="badge badge-buy">回升加速</span></td></tr>
       <tr><td>目前 PER</td><td style="color:#ef4444;font-weight:700;">33.4x</td><td><span class="badge badge-avoid">高於昂貴帶</span></td></tr>
-      <tr><td>便宜價（14x）</td><td>125 元</td><td><span class="badge badge-buy">合理進場區</span></td></tr>
-      <tr><td>合理價（22x）</td><td>196 元</td><td><span class="badge badge-watch">合理估值中線</span></td></tr>
-      <tr><td>昂貴價（30x）</td><td>267 元</td><td><span class="badge badge-avoid">估值上限</span></td></tr>
+      <tr><td>便宜價（14x）</td><td>160 元</td><td><span class="badge badge-buy">合理進場區</span></td></tr>
+      <tr><td>合理價（22x）</td><td>252 元</td><td><span class="badge badge-watch">合理估值中線</span></td></tr>
+      <tr><td>昂貴價（30x）</td><td>344 元</td><td><span class="badge badge-avoid">估值上限</span></td></tr>
       <tr><td>目前股價 vs 合理價</td><td style="color:#ef4444;font-weight:700;">+52%</td><td><span class="badge badge-avoid">偏貴</span></td></tr>
       <tr><td>近三年 PER 區間</td><td>14–35x（題材月除外）</td><td><span class="badge badge-watch">循環股區間寬</span></td></tr>
       <tr><td>EPS 動能</td><td>26Q2 單季 3.24 元（Q1 1.69），季增 92%</td><td><span class="badge badge-buy">加速向上</span></td></tr>
@@ -317,7 +325,7 @@
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:14px;margin-top:16px;font-size:12px;color:#94a3b8;line-height:1.9;">
     <strong style="color:#f8fafc;">📌 投資結論（僅供參考）：</strong><br>
     華新科為台灣第二大 MLCC 廠，獲利對 MLCC 報價循環具高度彈性，當前正受惠 AI 被動元件＋漲價題材，月獲利動能強勁。<br>
-    2026 年 5-6 月股價飆至 617 元（PER 118x）後回落；26Q2 EPS 回升使 PER 降至約 33x，但 9/17 股價 297 元仍高於昂貴價 267 元。<br>
+    2026 年 5-6 月股價飆至 617 元（PER 118x）後回落；26Q2 EPS 回升使 PER 降至約 33x，但 9/17 股價 297 元仍高於昂貴價 344 元。<br>
     <span style="color:#ef4444;">目前仍偏貴，不宜追高。</span>建議待回調至 125–267 元區間（PER 14–30x）、並確認 26Q3 EPS 延續後再分批評估。<br>
     若獲利重演 2021 超級循環（EPS 上看 12–16 元），合理價可上看 250–420 元，可作為高風險、需嚴設停損的中期想像空間。
   </div>
@@ -342,7 +350,8 @@ const months = [
   '25M01','25M02','25M03','25M04','25M05','25M06',
   '25M07','25M08','25M09','25M10','25M11','25M12',
   '26M01','26M02','26M03','26M04','26M05','26M06',
-  '26M07','26M08'
+  '26M07','26M08',
+  '26M09','26M10','26M11'
 ];
 
 // 河流圖 EPS（GoodInfo 本益比換算價格 10x÷10）
@@ -353,7 +362,8 @@ const epsArr = [
   6.13,6.12,6.10,5.25,4.41,3.56,
   3.99,4.42,4.85,4.81,4.78,4.74,
   4.90,5.06,5.22,5.22,5.22,5.22,
-  8.90,8.90
+  8.90,8.90,
+  8.9, 11.45, 11.45
 ];
 
 // 收盤價
@@ -364,7 +374,8 @@ const closePx = [
   92.9,95.9,86.5,78.1,81.8,81.3,
   84.9,82.4,104.5,124,119.5,117,
   136.5,156,117,131.5,394,565,
-  218,295
+  218,295,
+  299.5, 381, 229
 ];
 
 // 目前 PER（月底）
@@ -375,7 +386,8 @@ const perArr = [
   15.15,15.68,14.18,14.87,18.56,22.84,
   21.28,18.64,21.55,25.76,25.02,24.68,
   27.86,30.83,22.41,25.19,75.48,108.24,
-  24.49,33.15
+  24.49,33.15,
+  33.65, 33.28, 20
 ];
 
 function band(mult) { return epsArr.map(e => +(e * mult).toFixed(1)); }
@@ -398,7 +410,7 @@ async function updateFundamentalPE() {
     const data = JSON.parse(await res.text());
     const price = parseFloat(data.price);
     if (price && !isNaN(price)) {
-      const ttmEPS = 8.90;
+      const ttmEPS = 11.45;
       const pe = (price / ttmEPS).toFixed(1);
       const el = document.getElementById('fund-pe');
       const noteEl = document.getElementById('fund-pe-note');
@@ -406,7 +418,7 @@ async function updateFundamentalPE() {
         el.textContent = pe + 'x';
         el.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 8.90';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 11.45';
     }
   } catch(e) {}
 }

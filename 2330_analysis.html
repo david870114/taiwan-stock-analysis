@@ -46,6 +46,12 @@
   .current-price-badge { background: #1e3a5f; border: 1px solid #3b82f6; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
   .back-btn { color: #64748b; font-size: 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border: 1px solid #334155; border-radius: 8px; margin-bottom: 12px; transition: all 0.2s; }
   .back-btn:hover { color: #e2e8f0; border-color: #64748b; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -53,7 +59,8 @@
 <a href="index.html" class="back-btn">← 返回總覽</a>
 
 <h1>🔬 台積電 (2330) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 2,280 元），最新財報 <b>26Q3</b>（單季 EPS 29.43、TTM 98.27）。估值帶已更新為 <b>1,671 / 2,162 / 2,752</b>（17／22／28x；原 1,467 / 1,898 / 2,416）。倍數不變，EPS 基準由 26Q2 TTM 86.28 更新為 26Q3 TTM 98.27。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -244,9 +251,9 @@
       <tr><td>2026F EPS 法人預估</td><td>~100–110 元</td><td><span class="badge badge-buy">持續上修</span></td></tr>
       <tr><td>目前本益比</td><td style="color:#eab308;font-weight:700;">~28.1x（昂貴區 28x 邊緣）</td><td><span class="badge badge-avoid">偏貴</span></td></tr>
       <tr><td>2026Q1 毛利率</td><td style="color:#22c55e;font-weight:700;">66.2%（歷史新高）</td><td><span class="badge badge-buy">極優</span></td></tr>
-      <tr><td>便宜價（17x）</td><td>1,467 元</td><td><span class="badge badge-buy">目前距便宜價 -40%</span></td></tr>
-      <tr><td>合理價（22x）</td><td>1,898 元</td><td><span class="badge badge-watch">目前距合理價 -22%</span></td></tr>
-      <tr><td>昂貴價（28x）</td><td>2,416 元</td><td><span class="badge badge-avoid">目前略高於昂貴價 +0.4%</span></td></tr>
+      <tr><td>便宜價（17x）</td><td>1,671 元</td><td><span class="badge badge-buy">目前距便宜價 -40%</span></td></tr>
+      <tr><td>合理價（22x）</td><td>2,162 元</td><td><span class="badge badge-watch">目前距合理價 -22%</span></td></tr>
+      <tr><td>昂貴價（28x）</td><td>2,752 元</td><td><span class="badge badge-avoid">目前略高於昂貴價 +0.4%</span></td></tr>
       <tr><td>HPC 佔比（2026Q1）</td><td style="color:#22c55e;font-weight:700;">61%</td><td><span class="badge badge-buy">AI 需求主導</span></td></tr>
     </tbody>
   </table>
@@ -288,9 +295,9 @@ function switchTab(id, btn) {
   if (id === 'eps' && !window.epsDrawn) drawEPS();
 }
 
-const quarters = ['23M06','23M09','23M12','24M03','24M06','24M09','24M12','25M03','25M06','25M09','25M12','26M03','26M06'];
-const ttmEPS =   [37.23,  34.54,  32.34,  33.07,  35.59,  40.01,  45.25,  50.52,  56.31,  61.2,   66.26,  74.39,  86.28];
-const closePx =  [576,    523,    593,    779,    966,    957,    1075,   910,    1060,   1305,   1550,   1760,   2410];
+const quarters = ['23M06','23M09','23M12','24M03','24M06','24M09','24M12','25M03','25M06','25M09','25M12','26M03','26M06','26M09','26M11'];
+const ttmEPS =   [37.23,  34.54,  32.34,  33.07,  35.59,  40.01,  45.25,  50.52,  56.31,  61.2,   66.26,  74.39,  86.28,  98.27,  98.27];
+const closePx =  [576,    523,    593,    779,    966,    957,    1075,   910,    1060,   1305,   1550,   1760,   2410,   2480,   2280];
 
 function makeRiverBand(epsArr, mult) { return epsArr.map(e => +(e * mult).toFixed(0)); }
 
@@ -360,11 +367,11 @@ async function updateFundamentalPE_2330() {
     const price = parseFloat(data.price);
     if (price && !isNaN(price)) {
       document.getElementById('live-price').textContent = price.toLocaleString();
-      const pe = (price / 86.28).toFixed(1);
+      const pe = (price / 98.27).toFixed(1);
       const el = document.getElementById('fund-pe-2330');
       const noteEl = document.getElementById('fund-pe-note-2330');
       if (el) { el.textContent = pe + 'x'; el.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e'; }
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 86.28';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 98.27';
     }
   } catch(e) {}
 }
@@ -378,10 +385,10 @@ async function updateLivePrice_2330() {
     if (price && !isNaN(price)) {
       const el = document.getElementById('live-price');
       if (el) el.textContent = price.toLocaleString();
-      const pe = (price / 86.28).toFixed(1);
+      const pe = (price / 98.27).toFixed(1);
       const perEl = document.getElementById('live-per');
       if (perEl) {
-        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 86.28元）';
+        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 98.27元）';
         perEl.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
     }

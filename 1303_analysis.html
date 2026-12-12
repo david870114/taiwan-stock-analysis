@@ -61,8 +61,9 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🏭 南亞塑膠 (1303) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
-<div class="band-update"><span class="tag">2026/11/07 估值帶已更新</span>　現行便宜／合理／昂貴價為 <b>81 / 113 / 161</b>（正常化 PER 法（25／35／50x × 正常化 EPS 3.22））。石化循環股，用 2021–2025 年度 EPS 平均，不用回升中的 TTM 6.20。總覽頁與首頁排名以這組數字為準，本頁以下的圖表與文字仍是上次季更的內容，將於下次重繪時一併更新。</div>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 259 元），最新財報 <b>26Q3</b>（單季 EPS 4.9、TTM 10.69）。估值帶維持 <b>81 / 113 / 161</b>。石化循環股，維持正常化 EPS 3.22 × 25／35／50x。26Q3 TTM 已升至 10.69（單季 3.37→4.90），仍是循環回升期，不用於估值帶。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -415,9 +416,12 @@ const DATA = [
   { m:'26M06', px:166.5,  eps:2.31,  per:72.08  },
   { m:'26M07', px:159.5,  eps:6.2,  per:25.73  },
   { m:'26M08', px:242.5,  eps:6.2,  per:39.11  },
+  { m:'26M09', px:255.5, eps:6.2, per:41.21 },
+  { m:'26M10', px:296, eps:10.69, per:27.69 },
+  { m:'26M11', px:259, eps:10.69, per:24.23 },
 ];
 
-const TTM_EPS = 6.2; // 26Q2 最新（單季 +87% 觸發循環股檢核，估值帶維持不動）
+const TTM_EPS = 10.69; // 26Q3 最新（單季 +87% 觸發循環股檢核，估值帶維持不動）
 
 // Build EPS table
 window.addEventListener('DOMContentLoaded', () => {
@@ -426,7 +430,7 @@ window.addEventListener('DOMContentLoaded', () => {
     const epsStr = d.eps !== null ? d.eps.toFixed(3) : '—';
     const perStr = d.per !== null ? d.per.toFixed(1) : '—';
     const e = d.eps;
-    const highlight = d.m === '26M06' || d.m === '26M07' || d.m === '26M08' ? 'background:#0f2a1e;' : '';
+    const highlight = d.m === '26M09' || d.m === '26M10' || d.m === '26M11' ? 'background:#0f2a1e;' : '';
     tbody.innerHTML += `<tr style="${highlight}">
       <td>${d.m}</td>
       <td>${d.px}</td>
@@ -459,7 +463,7 @@ async function fetchLivePrice() {
         el.style.color = per > 50 ? '#ef4444' : per > 35 ? '#eab308' : '#22c55e';
       }
       const noteEl = document.getElementById('fund-pe-note');
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 6.2';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 10.69';
 
       // Summary
       const sp = document.getElementById('summary-price');
@@ -468,8 +472,8 @@ async function fetchLivePrice() {
       if (perEl) perEl.textContent = per + 'x';
       const sb = document.getElementById('summary-badge');
       if (sb) {
-        if (price < 81)       { sb.textContent='低估/合理'; sb.className='badge badge-buy'; }
-        else if (price < 116) { sb.textContent='合理偏貴'; sb.className='badge badge-watch'; }
+        if (price < 113)      { sb.textContent='低估/合理'; sb.className='badge badge-buy'; }
+        else if (price < 161) { sb.textContent='合理偏貴'; sb.className='badge badge-watch'; }
         else                  { sb.textContent='昂貴區'; sb.className='badge badge-avoid'; }
       }
     }

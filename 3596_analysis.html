@@ -46,6 +46,12 @@
   .current-price-badge { background: #1e3a5f; border: 1px solid #3b82f6; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
   .back-btn { color: #64748b; font-size: 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border: 1px solid #334155; border-radius: 8px; margin-bottom: 12px; transition: all 0.2s; }
   .back-btn:hover { color: #e2e8f0; border-color: #64748b; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -53,7 +59,8 @@
 <a href="index.html" class="back-btn">← 返回總覽</a>
 
 <h1>🌐 智易科技 (3596) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 140 元），最新財報 <b>26Q3</b>（單季 EPS 3.46、TTM 13.04）。估值帶已更新為 <b>130 / 183 / 287</b>（10／14／22x；原 130 / 182 / 286）。倍數不變，EPS 基準由 13.00 更新為 26Q3 TTM 13.04（幾乎持平）。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -120,7 +127,7 @@
       <span style="color:#fca5a5;font-size:13px;font-weight:700;">234 元以上</span>
       <span class="badge badge-avoid">PER > 18x</span>
     </div>
-    <p style="font-size:11px;color:#22c55e;margin-top:10px;">💡 目前股價 154元（9/17）落在第二批區間，PER 約 11.8x、低於合理價 182 元。</p>
+    <p style="font-size:11px;color:#22c55e;margin-top:10px;">💡 目前股價 154元（9/17）落在第二批區間，PER 約 11.8x、低於合理價 183 元。</p>
   </div>
 </div>
 
@@ -144,9 +151,9 @@
       <tr><td>EPS 三年成長</td><td>+26.5%（23M06→26M06）</td><td><span class="badge badge-buy">穩健</span></td></tr>
       <tr><td>目前本益比</td><td style="color:#22c55e;font-weight:700;">11.8x（低於合理 14x）</td><td><span class="badge badge-buy">吸引</span></td></tr>
       <tr><td>便宜價（10x）</td><td>130 元</td><td><span class="badge badge-watch">參考</span></td></tr>
-      <tr><td>合理價（14x）</td><td style="color:#22c55e;font-weight:700;">182 元</td><td><span class="badge badge-buy">基準</span></td></tr>
+      <tr><td>合理價（14x）</td><td style="color:#22c55e;font-weight:700;">183 元</td><td><span class="badge badge-buy">基準</span></td></tr>
       <tr><td>偏貴價（18x）</td><td style="color:#eab308;font-weight:700;">234 元</td><td><span class="badge badge-watch">警戒</span></td></tr>
-      <tr><td>昂貴價（22x）</td><td style="color:#ef4444;font-weight:700;">286 元</td><td><span class="badge badge-avoid">高估</span></td></tr>
+      <tr><td>昂貴價（22x）</td><td style="color:#ef4444;font-weight:700;">287 元</td><td><span class="badge badge-avoid">高估</span></td></tr>
       <tr><td>歷史PER區間（2023–2026）</td><td>低11.96x / 均~15x / 高20.24x</td><td><span class="badge badge-watch">參考</span></td></tr>
       <tr><td>26M03 低點</td><td>152元（PER 12x）；9/17 回測至 154 元</td><td><span class="badge badge-watch">測試前低支撐</span></td></tr>
     </tbody>
@@ -330,9 +337,9 @@ function switchTab(id, btn) {
   if (id === 'eps' && !window.epsDrawn) drawEPS();
 }
 
-const quarters = ['23M06','23M07','23M08','23M09','23M10','23M11','23M12','24M01','24M02','24M03','24M04','24M05','24M06','24M07','24M08','24M09','24M10','24M11','25M01','25M02','25M03','25M04','25M05','25M06','25M07','25M08','25M09','25M10','25M11','25M12','26M01','26M02','26M03','26M04','26M05','26M06','26M07','26M08','26M09E','26M12E'];
-const ttmEPS =   [10.28,10.82,10.82,10.82,10.98,10.98,10.98,11.54,11.54,11.54,11.59,11.59,11.59,11.47,11.47,11.47,11.28,11.28,11.54,11.54,11.54,11.9,11.9,11.9,12.33,12.33,12.33,12.6,12.6,12.6,12.63,12.63,12.63,12.63,12.63,13.0,13.0,13.0,13.5,14.0];
-const closePx =  [123,145,148.5,161.5,154,163.5,170.5,173,184,191.5,173,167,162,147,146.5,142,158,165.5,179.5,189,225,236,214,200.5,222.5,237,219.5,201.5,183,174,179.5,197,152,159,187.5,192,172.5,158,null,null];
+const quarters = ['23M06','23M07','23M08','23M09','23M10','23M11','23M12','24M01','24M02','24M03','24M04','24M05','24M06','24M07','24M08','24M09','24M10','24M11','25M01','25M02','25M03','25M04','25M05','25M06','25M07','25M08','25M09','25M10','25M11','25M12','26M01','26M02','26M03','26M04','26M05','26M06','26M07','26M08','26M09','26M10','26M11','26M12E'];
+const ttmEPS =   [10.28,10.82,10.82,10.82,10.98,10.98,10.98,11.54,11.54,11.54,11.59,11.59,11.59,11.47,11.47,11.47,11.28,11.28,11.54,11.54,11.54,11.9,11.9,11.9,12.33,12.33,12.33,12.6,12.6,12.6,12.63,12.63,12.63,12.63,12.63,13.0,13.0,13.0,13.0,13.04,13.04,14.0];
+const closePx =  [123,145,148.5,161.5,154,163.5,170.5,173,184,191.5,173,167,162,147,146.5,142,158,165.5,179.5,189,225,236,214,200.5,222.5,237,219.5,201.5,183,174,179.5,197,152,159,187.5,192,172.5,158,153,149.5,140,null];
 
 function makeRiverBand(epsArr, mult) { return epsArr.map(e => +(e * mult).toFixed(1)); }
 
@@ -343,7 +350,7 @@ async function updateFundamentalPE_3596() {
     const data = JSON.parse(await res.text());
     const price = parseFloat(data.price);
     if (price && !isNaN(price)) {
-      const ttm = 13.0;
+      const ttm = 13.04;
       const pe = (price / ttm).toFixed(1);
       const el = document.getElementById('fund-pe-3596');
       const noteEl = document.getElementById('fund-pe-note-3596');
@@ -351,7 +358,7 @@ async function updateFundamentalPE_3596() {
         el.textContent = pe + 'x';
         el.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 13.00';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 13.04';
     }
   } catch(e) {}
 }
@@ -423,10 +430,10 @@ async function updateLivePrice_3596() {
     if (price && !isNaN(price)) {
       const el = document.getElementById('live-price');
       if (el) el.textContent = price.toLocaleString();
-      const pe = (price / 12.63).toFixed(1);
+      const pe = (price / 13.04).toFixed(1);
       const perEl = document.getElementById('live-per');
       if (perEl) {
-        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 13.00元）';
+        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 13.04元）';
         perEl.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
     }

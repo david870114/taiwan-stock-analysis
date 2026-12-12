@@ -86,8 +86,9 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🔬 精材 (3374) — 2026 股價推算分析</h1>
-<p class="subtitle">PER 河流圖估值 ✦ 三情境試算 ✦ 台積電轉投資（持股約 41%）✦ 晶圓級封裝／12 吋測試代工 ✦ 更新時間：2026年10月21日</p>
-<div class="band-update"><span class="tag">2026/11/07 估值帶已更新</span>　現行便宜／合理／昂貴價為 <b>148 / 218 / 316</b>（PER 法（21／31／45x × 26Q3 TTM EPS 7.03））。倍數不變，只更新 EPS 基準（原 6.37）。總覽頁與首頁排名以這組數字為準，本頁以下的圖表與文字仍是上次季更的內容，將於下次重繪時一併更新。</div>
+<p class="subtitle">PER 河流圖估值 ✦ 三情境試算 ✦ 台積電轉投資（持股約 41%）✦ 晶圓級封裝／12 吋測試代工 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 362.5 元），最新財報 <b>26Q3</b>（單季 EPS 2.25、TTM 7.03）。估值帶維持 <b>148 / 218 / 316</b>。2026/11/07 已更新為 26Q3 TTM EPS 7.03 × 21／31／45x，本次不變。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -183,7 +184,8 @@
       <tr><th>EPS 基準</th><th>數值</th><th>便宜 21x</th><th>合理 31x</th><th>昂貴 45x</th><th>現價隱含 PER</th></tr>
     </thead>
     <tbody>
-      <tr class="highlight"><td>26Q2 TTM（實際，採用）</td><td style="color:#22c55e;font-weight:700;">6.37 元</td><td>134</td><td>197</td><td>287</td><td style="color:#ef4444;font-weight:700;">73.9x</td></tr>
+      <tr><td>26Q2 TTM（實際）</td><td>6.37 元</td><td>134</td><td>197</td><td>287</td><td>—</td></tr>
+      <tr class="highlight"><td>26Q3 TTM（實際，採用）</td><td style="color:#22c55e;font-weight:700;">7.03 元</td><td>148</td><td>218</td><td>316</td><td style="color:#ef4444;font-weight:700;">51.6x（11 月收 362.5）</td></tr>
       <tr><td>2026E 法人共識（2 家）</td><td style="color:#eab308;">6.77 元</td><td>142</td><td>210</td><td>305</td><td style="color:#ef4444;">69.5x</td></tr>
       <tr><td>2026E 玉山證（8/17 中立，目標價 340）</td><td style="color:#eab308;">7.14 元</td><td>150</td><td>221</td><td>321</td><td style="color:#ef4444;">65.9x</td></tr>
       <tr><td>2027E 市場評論隱含值（前瞻 50.8x 回推）</td><td style="color:#94a3b8;">約 9.3 元</td><td>195</td><td>288</td><td>419</td><td style="color:#eab308;">50.6x</td></tr>
@@ -501,6 +503,8 @@ const data = [
   { m:'26M07', px:277,   eps:6.37,  per:43.49 },
   { m:'26M08', px:422.5, eps:6.37,  per:66.33 },
   { m:'26M09', px:454.5, eps:6.37,  per:71.35 },
+  { m:'26M10', px:488, eps:7.03, per:69.42 },
+  { m:'26M11', px:362.5, eps:7.03, per:51.56 },
 ];
 
 const labels = data.map(d => d.m);
@@ -586,7 +590,7 @@ new Chart(ctx2, {
 // ══ EPS 表格 ══
 const tbody = document.getElementById('eps-table-body');
 data.forEach(d => {
-  const isHighlight = d.m >= '26M07';
+  const isHighlight = d.m >= '26M10';
   const rowClass = isHighlight ? ' class="highlight"' : '';
   const epsStr = d.eps.toFixed(3);
   const perStr = d.per.toFixed(2);
@@ -600,11 +604,11 @@ data.forEach(d => {
 });
 
 // ══ 即時股價 ══
-const TTM_EPS = 6.37;
+const TTM_EPS = 7.03;
 const FWD_EPS = 6.77;
 const BVPS = 36.33;
 const ANNUAL_DIV = 2.5;
-const CHEAP = 134, FAIR = 197, EXPENSIVE = 287;
+const CHEAP = 148, FAIR = 218, EXPENSIVE = 316;  // 26Q3 TTM 7.03 × 21/31/45x
 
 async function fetchLive() {
   const res = await fetch('https://taiwan-stock-price.david870114.workers.dev/?id=3374', { cache: 'no-cache' });
@@ -621,7 +625,7 @@ async function updateAll() {
     document.getElementById('live-price').textContent = 'NT$ ' + price.toLocaleString();
     const pe = (price / TTM_EPS).toFixed(1);
     const note = document.getElementById('live-per-note');
-    note.textContent = `TTM PER ≈ ${pe}x（EPS 6.37元）${price > EXPENSIVE ? '｜⚠️ 超過昂貴價，嚴重高估' : price > FAIR ? '｜🟡 偏高' : price > CHEAP ? '｜✅ 合理區間' : '｜🟢 便宜'}`;
+    note.textContent = `TTM PER ≈ ${pe}x（EPS 7.03元）${price > EXPENSIVE ? '｜⚠️ 超過昂貴價，嚴重高估' : price > FAIR ? '｜🟡 偏高' : price > CHEAP ? '｜✅ 合理區間' : '｜🟢 便宜'}`;
     note.style.color = price > EXPENSIVE ? '#ef4444' : price > FAIR ? '#eab308' : '#22c55e';
 
     const peEl = document.getElementById('fund-pe');

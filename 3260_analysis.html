@@ -55,6 +55,12 @@
   .band-box .lv { font-size: 10px; color: #64748b; letter-spacing: .05em; }
   .band-box .px { font-size: 18px; font-weight: 800; margin: 3px 0; }
   .band-box .mx { font-size: 10px; color: #64748b; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -63,7 +69,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>💾 威剛科技 (3260) — P/B 區間估值分析</h1>
-<p class="subtitle">淨值區間圖 ✦ 三情境買點 ✦ 淨值與獲利趨勢 ✦ 估值基準：2026Q2 財報（BVPS 121.53）✦ 更新時間：2026年11月8日</p>
+<p class="subtitle">淨值區間圖 ✦ 三情境買點 ✦ 淨值與獲利趨勢 ✦ 估值基準：2026Q3 財報（BVPS 147.37）✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 282 元），最新財報 <b>26Q3</b>（單季 EPS 38.69、TTM 114.23）。估值帶已更新為 <b>224 / 329 / 501</b>（P/B 1.52／2.23／3.40x；原 185 / 271 / 413）。P/B 法：BVPS 由 26Q2 的 121.53 更新為 26Q3 的 147.37（母公司權益 480.07 億 ÷ 流通股 3.2576 億股），倍數不變，帶隨淨值上移。26M11 收盤改為實際月收 282（原為月中價 299.5）。另 26/09/21 除權息含股票股利約 0.14 元（股數 ×1.014），影響僅 1.4%，未還原。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="notice">
   <strong>⚠️ 為何改用 P/B，不用本益比？</strong>
@@ -87,10 +94,10 @@
     <span style="color:#eab308;font-size:12px;" id="live-pb">P/B 計算中…</span>
   </div>
   <div class="band-strip">
-    <div class="band-box"><div class="lv">便宜價</div><div class="px" style="color:#3b82f6;">185</div><div class="mx">1.52x BVPS</div></div>
-    <div class="band-box"><div class="lv">合理價</div><div class="px" style="color:#22c55e;">271</div><div class="mx">2.23x BVPS</div></div>
-    <div class="band-box"><div class="lv">昂貴價</div><div class="px" style="color:#eab308;">413</div><div class="mx">3.40x BVPS</div></div>
-    <div class="band-box"><div class="lv">每股淨值</div><div class="px" style="color:#e2e8f0;">121.5</div><div class="mx">26Q2 ÷ 3.24 億股</div></div>
+    <div class="band-box"><div class="lv">便宜價</div><div class="px" style="color:#3b82f6;">224</div><div class="mx">1.52x BVPS</div></div>
+    <div class="band-box"><div class="lv">合理價</div><div class="px" style="color:#22c55e;">329</div><div class="mx">2.23x BVPS</div></div>
+    <div class="band-box"><div class="lv">昂貴價</div><div class="px" style="color:#eab308;">501</div><div class="mx">3.40x BVPS</div></div>
+    <div class="band-box"><div class="lv">每股淨值</div><div class="px" style="color:#e2e8f0;">147.4</div><div class="mx">26Q3 ÷ 3.26 億股</div></div>
   </div>
   <canvas id="riverChart" height="340"></canvas>
   <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">* 各倍數線 = 該月「<b style="color:#64748b;">當時已公告</b>」的每股淨值 × 倍數，所以線會隨淨值累積而上移；白線為月收盤價</p>
@@ -105,52 +112,52 @@
 <!-- TAB 2 -->
 <div id="tab-scenario" class="panel">
   <div class="grid2">
-    <div class="card"><h3>每股淨值（26Q2）</h3><div class="val green">121.53 元</div><div class="note">26Q1 86.85 → 單季增加 34.68 元；母公司權益 393.6 億 ÷ 流通股 3.24 億股（已扣庫藏股 991 萬股）</div></div>
-    <div class="card"><h3>目前 P/B</h3><div class="val yellow" id="sc-pb">—</div><div class="note">現價 ÷ 121.53；合理 2.23x、昂貴 3.40x</div></div>
+    <div class="card"><h3>每股淨值（26Q3）</h3><div class="val green">147.37 元</div><div class="note">26Q2 121.53 → 單季增加 25.84 元；母公司權益 480.07 億 ÷ 流通股 3.2576 億股（已扣庫藏股 991 萬股）</div></div>
+    <div class="card"><h3>目前 P/B</h3><div class="val yellow" id="sc-pb">—</div><div class="note">現價 ÷ 147.37；合理 2.23x、昂貴 3.40x</div></div>
   </div>
-  <div class="section-title">三情境估值（基於 26Q2 每股淨值 121.53 元）</div>
+  <div class="section-title">三情境估值（基於 26Q3 每股淨值 147.37 元）</div>
   <div class="scenario-grid">
     <div class="scenario-card bear">
       <div class="sc-label">🐻 悲觀</div>
-      <div class="sc-price red">122–185</div>
+      <div class="sc-price red">147–224</div>
       <div class="sc-detail">P/B 1.0–1.5x<br>記憶體報價反轉<br>淨值累積停滯<br>回到 2024H2 的位階</div>
     </div>
     <div class="scenario-card base">
       <div class="sc-label">⚖️ 基本</div>
-      <div class="sc-price green">185–271</div>
+      <div class="sc-price green">224–329</div>
       <div class="sc-detail">P/B 1.5–2.2x<br>獲利回歸常態<br>市場給循環股折價<br>近三年中位附近</div>
     </div>
     <div class="scenario-card bull">
       <div class="sc-label">🚀 樂觀</div>
-      <div class="sc-price" style="color:#60a5fa;">271–413</div>
+      <div class="sc-price" style="color:#60a5fa;">329–501</div>
       <div class="sc-detail">P/B 2.2–3.4x<br>AI 儲存需求延續<br>ROE 維持 50%+<br>近三年 P75 上緣</div>
     </div>
   </div>
   <div class="notice" style="border-left-color:#22c55e;margin-top:14px;">
     <strong style="color:#86efac;">🔁 P/B 法的重點：帶會自己往上長</strong>
-    威剛 26Q2 單季賺 32.39 元、淨值一季增加 34.68 元。若 26Q3／Q4 每季再賺 25–30 元，<b>年底 BVPS 會來到 170–180 元</b>，同一組倍數下的便宜價就從 185 升到 <b>258–274</b>、昂貴價升到 578–612。
+    威剛 26Q2 單季賺 32.39 元、淨值一季增加 34.68 元。若 26Q3／Q4 每季再賺 25–30 元，<b>年底 BVPS 會來到 170–180 元</b>，同一組倍數下的便宜價就從 224 升到 <b>258–274</b>、昂貴價升到 578–612。
     這正是本益比法做不到的事——循環高峰時 PER 被壓到 4 倍以下，公式反而喊「便宜」；而 P/B 法要求股價真的落到淨值的 1.5 倍以內才算便宜，<b>賺到的錢必須先變成淨值，帶才會上移</b>。反過來說，<b>每季財報後要重算一次</b>，否則帶會落後於實際淨值。
   </div>
   <div class="buy-signal">
     <h3>💰 分批建倉買點建議</h3>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第一批（40%）</span>
-      <span style="color:#fde68a;font-size:14px;font-weight:700;">185–220 元</span>
+      <span style="color:#fde68a;font-size:14px;font-weight:700;">224–267 元</span>
       <span class="badge badge-buy">P/B 1.5–1.8x</span>
     </div>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第二批（40%）</span>
-      <span style="color:#fde68a;font-size:14px;font-weight:700;">220–271 元</span>
+      <span style="color:#fde68a;font-size:14px;font-weight:700;">267–329 元</span>
       <span class="badge badge-buy">P/B 1.8–2.2x 主力倉位</span>
     </div>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第三批（20%）</span>
-      <span style="color:#fde68a;font-size:14px;font-weight:700;">271–330 元</span>
+      <span style="color:#fde68a;font-size:14px;font-weight:700;">329–400 元</span>
       <span class="badge badge-watch">P/B 2.2–2.7x 動能追加</span>
     </div>
     <div class="buy-row" style="border-top:1px solid #166534;margin-top:8px;padding-top:10px;">
       <span style="color:#fca5a5;font-size:12px;">分批減碼</span>
-      <span style="color:#fca5a5;font-size:13px;font-weight:700;">413 元以上</span>
+      <span style="color:#fca5a5;font-size:13px;font-weight:700;">501 元以上</span>
       <span class="badge badge-avoid">P/B > 3.4x</span>
     </div>
     <p style="font-size:11px;color:#eab308;margin-top:10px;" id="buy-now-note">—</p>
@@ -174,9 +181,9 @@
 <div id="tab-fundamental" class="panel">
   <div class="section-title">📊 公司營運（數據由 FinMind 逐季財報計算）</div>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;">
-    <div class="card"><h3>毛利率（26Q2）</h3><div class="val yellow">42.1%</div><div class="note">營業利益率 33.5%／淨利率 28.2%</div></div>
+    <div class="card"><h3>毛利率（26Q3）</h3><div class="val yellow">35.9%</div><div class="note">26Q2 42.1%；26Q3 淨利率約 23.8%</div></div>
     <div class="card"><h3>ROE（26Q2 單季年化）</h3><div class="val green">105.7%</div><div class="note">26Q1 138.4%；2024 全年約 7–27%</div></div>
-    <div class="card"><h3>單季營收（26Q2）</h3><div class="val green" style="font-size:18px;">381.4 億</div><div class="note">年增 +279%；近三月累計年增 +252%</div></div>
+    <div class="card"><h3>單季營收（26Q3）</h3><div class="val green" style="font-size:18px;">529.9 億</div><div class="note">年增 +265%（25Q3 145.1 億）</div></div>
   </div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:14px;margin-bottom:14px;">
     <div style="font-size:12px;font-weight:700;color:#cbd5e1;margin-bottom:4px;">年度營收 / 毛利率 / EPS / 每股淨值</div>
@@ -261,7 +268,7 @@
     <div class="card" style="text-align:center;">
       <h3>P/B（估值主軸）</h3>
       <div class="val" id="fund-pb" style="color:#f8fafc;">…</div>
-      <div class="note" id="fund-pb-note">BVPS 121.53（26Q2）</div>
+      <div class="note" id="fund-pb-note">BVPS 147.37（26Q3）</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>TTM P/E（僅參考）</h3>
@@ -289,13 +296,13 @@
     <thead><tr><th>指標</th><th>數值</th><th>評估</th></tr></thead>
     <tbody>
       <tr><td>收盤價（2026/11/06）</td><td style="color:#3b82f6;font-weight:700;">299.5 元</td><td><span class="badge badge-watch">P/B 2.46x，合理偏高</span></td></tr>
-      <tr><td>每股淨值（26Q2）</td><td style="color:#22c55e;font-weight:700;">121.53 元</td><td><span class="badge badge-buy">一年內由 52.7 增至 121.5</span></td></tr>
-      <tr><td>便宜價（P/B 1.52x）</td><td>185 元</td><td><span class="badge badge-buy">近三年 P10</span></td></tr>
-      <tr><td>合理價（P/B 2.23x）</td><td>271 元</td><td><span class="badge badge-watch">P10 與 P75 的幾何平均</span></td></tr>
-      <tr><td>昂貴價（P/B 3.40x）</td><td>413 元</td><td><span class="badge badge-avoid">近三年 P75</span></td></tr>
+      <tr><td>每股淨值（26Q3）</td><td style="color:#22c55e;font-weight:700;">147.37 元</td><td><span class="badge badge-buy">一年內由 59.3 增至 147.4</span></td></tr>
+      <tr><td>便宜價（P/B 1.52x）</td><td>224 元</td><td><span class="badge badge-buy">近三年 P10</span></td></tr>
+      <tr><td>合理價（P/B 2.23x）</td><td>329 元</td><td><span class="badge badge-watch">P10 與 P75 的幾何平均</span></td></tr>
+      <tr><td>昂貴價（P/B 3.40x）</td><td>501 元</td><td><span class="badge badge-avoid">近三年 P75</span></td></tr>
       <tr><td>近三年 P/B 區間</td><td>1.42 – 6.13x（中位 2.03）</td><td><span class="badge badge-watch">循環股波動大</span></td></tr>
-      <tr><td>TTM EPS（26Q2）</td><td>81.11 元（單季 32.39）</td><td><span class="badge badge-avoid">循環高峰，不當估值錨</span></td></tr>
-      <tr><td>26Q2 毛利率</td><td style="color:#22c55e;font-weight:700;">42.1%</td><td><span class="badge badge-watch">25Q1 僅 13.8%，波動極大</span></td></tr>
+      <tr><td>TTM EPS（26Q3）</td><td>114.23 元（單季 38.69）</td><td><span class="badge badge-avoid">循環高峰，不當估值錨</span></td></tr>
+      <tr><td>26Q3 毛利率</td><td style="color:#22c55e;font-weight:700;">35.9%</td><td><span class="badge badge-watch">25Q1 僅 13.8%，波動極大</span></td></tr>
       <tr><td>近一年報酬</td><td style="color:#ef4444;font-weight:700;">+68.6%</td><td><span class="badge badge-watch">近一月 −19.1%，已自高點回落</span></td></tr>
       <tr><td>近四季配息</td><td>35 元（殖利率約 11.7%）</td><td><span class="badge badge-watch">高峰配發，不宜外推</span></td></tr>
     </tbody>
@@ -309,7 +316,8 @@
       <span style="color:#64748b;">25Q3</span>　EPS 5.57 元　BVPS 59.30　<span style="color:#64748b;">AI 儲存需求啟動</span><br>
       <span style="color:#64748b;">25Q4</span>　EPS 13.10 元　BVPS 72.94　<span style="color:#64748b;">毛利率跳升至 48.4%</span><br>
       <span style="color:#22c55e;font-weight:700;">26Q1</span>　EPS 30.05 元　BVPS 86.85　<span style="color:#64748b;">毛利率 55.7% 為歷史高點</span><br>
-      <span style="color:#22c55e;font-weight:700;">26Q2</span>　EPS 32.39 元　BVPS 121.53　<span style="color:#64748b;">EPS 兩年增 30 倍，淨值只增 2.3 倍 → 這就是該用淨值當錨的理由</span>
+      <span style="color:#22c55e;font-weight:700;">26Q2</span>　EPS 32.39 元　BVPS 121.53　<span style="color:#64748b;">EPS 兩年增 30 倍，淨值只增 2.3 倍 → 這就是該用淨值當錨的理由</span><br>
+      <span style="color:#22c55e;font-weight:700;">26Q3</span>　EPS 38.69 元　BVPS 147.37　<span style="color:#64748b;">毛利率回落至 35.9%，但單季 EPS 仍創新高</span>
     </div>
   </div>
 
@@ -329,9 +337,9 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
 <script>
-const BVPS = 121.53;
+const BVPS = 147.37;
 const M_CHEAP = 1.52, M_FAIR = 2.23, M_EXP = 3.40;
-const P_CHEAP = 185, P_FAIR = 271, P_EXP = 413;
+const P_CHEAP = 224, P_FAIR = 329, P_EXP = 501;
 
 const MON = [
   { m:'23M12', close:103, bvps:47.95, q:'23-09', pb:2.15 },
@@ -369,7 +377,7 @@ const MON = [
   { m:'26M08', close:413.5, bvps:121.53, q:'26-06', pb:3.4 },
   { m:'26M09', close:377.5, bvps:121.53, q:'26-06', pb:3.11 },
   { m:'26M10', close:346.5, bvps:121.53, q:'26-06', pb:2.85 },
-  { m:'26M11', close:299.5, bvps:121.53, q:'26-06', pb:2.46 },
+  { m:'26M11', close:282, bvps:147.37, q:'26-09', pb:1.91 },
 ];
 const QTR = [
   { date:'2022-09-30', eps:0.55, rev:8920568000, gm:12.32, bvps:44.52 },
@@ -388,6 +396,7 @@ const QTR = [
   { date:'2025-12-31', eps:13.1, rev:15844870000, gm:48.37, bvps:72.94 },
   { date:'2026-03-31', eps:30.05, rev:26099523000, gm:55.7, bvps:86.85 },
   { date:'2026-06-30', eps:32.39, rev:38143164000, gm:42.11, bvps:121.53 },
+  { date:'2026-09-30', eps:38.69, rev:52993139000, gm:35.93, bvps:147.37 },
 ];
 
 function switchTab(id, btn) {
@@ -409,9 +418,9 @@ window.addEventListener('load', () => {
         labels,
         datasets: [
           { label: 'P/B 5.0x', data: band(5.0), borderColor:'#ef4444', borderWidth:1, borderDash:[5,4], pointRadius:0, fill:false },
-          { label: 'P/B 3.40x（昂貴 413）', data: band(M_EXP), borderColor:'#eab308', borderWidth:1.5, pointRadius:0, fill:false },
-          { label: 'P/B 2.23x（合理 271）', data: band(M_FAIR), borderColor:'#22c55e', borderWidth:1.5, pointRadius:0, fill:false },
-          { label: 'P/B 1.52x（便宜 185）', data: band(M_CHEAP), borderColor:'#3b82f6', borderWidth:1.5, pointRadius:0, fill:false },
+          { label: 'P/B 3.40x（昂貴 501）', data: band(M_EXP), borderColor:'#eab308', borderWidth:1.5, pointRadius:0, fill:false },
+          { label: 'P/B 2.23x（合理 329）', data: band(M_FAIR), borderColor:'#22c55e', borderWidth:1.5, pointRadius:0, fill:false },
+          { label: 'P/B 1.52x（便宜 224）', data: band(M_CHEAP), borderColor:'#3b82f6', borderWidth:1.5, pointRadius:0, fill:false },
           { label: 'P/B 1.0x（淨值）', data: band(1.0), borderColor:'#475569', borderWidth:1, borderDash:[3,3], pointRadius:0, fill:false },
           { label: '月收盤價', data: MON.map(d=>d.close), borderColor:'#ffffff', borderWidth:2.5, pointRadius:2, pointBackgroundColor:'#fff', fill:false, tension:0.3, spanGaps:true },
         ]
@@ -530,7 +539,7 @@ async function updateLive() {
   set('sc-pb', pb.toFixed(2) + 'x', stage[1]);
   set('fund-pb', pb.toFixed(2) + 'x', stage[1]);
   set('fund-pb-note', '股價 ' + price.toLocaleString() + ' ÷ BVPS ' + BVPS + ' → ' + stage[0]);
-  set('fund-pe-3260', (price / 81.11).toFixed(1) + 'x');
+  set('fund-pe-3260', (price / 114.23).toFixed(1) + 'x');
   set('fund-yld', (35 / price * 100).toFixed(1) + '%');
 
   const note = document.getElementById('buy-now-note');
@@ -539,7 +548,7 @@ async function updateLive() {
       : price < 220 ? '落在第一批區間（P/B 1.5–1.8x）'
       : price < P_FAIR ? '落在第二批區間（P/B 1.8–2.2x）'
       : price < 330 ? '落在第三批區間（P/B 2.2–2.7x），僅適合小量動能追加'
-      : price < P_EXP ? '高於第三批上緣，建議等回落至 271 元以下'
+      : price < P_EXP ? '高於第三批上緣，建議等回落至 329 元以下'
       : '已站上昂貴價 ' + P_EXP + '，應分批減碼';
     note.textContent = '💡 目前股價 ' + price.toLocaleString() + ' 元（P/B ' + pb.toFixed(2) + 'x）' + zone + '。';
   }

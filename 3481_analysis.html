@@ -48,6 +48,12 @@
   .warn-box { background: #2a1a0a; border: 1px solid #92400e; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
   .warn-box h4 { color: #fbbf24; font-size: 12px; margin-bottom: 6px; }
   .warn-box p { font-size: 11px; color: #d97706; line-height: 1.7; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -55,7 +61,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🖥️ 群創光電 (3481) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 面板景氣分析 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 面板景氣分析 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 35.45 元），最新財報 <b>26Q3</b>（單季 EPS 0.96、TTM 1.73）。估值帶維持 <b>15 / 30 / 50</b>。面板循環股，維持正常化 EPS 1.5 元推算的估值帶（26Q3 TTM 1.73，單季 0.57→0.96，+68% 觸發檢核）。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="warn-box">
   <h4>⚠️ 特別說明：景氣循環股，EPS 波動極大</h4>
@@ -357,6 +364,9 @@ const monthData = [
   { m:'26M06', px:68.7, eps:0.11,   per:624.55 },
   { m:'26M07', px:45.5, eps:0.78,   per:58.3 },
   { m:'26M08', px:49.85, eps:0.78,   per:63.9 },
+  { m:'26M09', px:54.7, eps:0.78, per:70.13 },
+  { m:'26M10', px:42.55, eps:1.73, per:24.6 },
+  { m:'26M11', px:35.45, eps:1.73, per:20.49 },
 ];
 
 const labels = monthData.map(d => d.m);
@@ -372,7 +382,7 @@ async function updateFundamentalPE_3481() {
     const data = JSON.parse(await res.text());
     const price = parseFloat(data.price);
     if (price && !isNaN(price)) {
-      const ttm = 0.78;
+      const ttm = 1.73;
       const pe = (price / ttm).toFixed(1);
       const el = document.getElementById('fund-pe-3481');
       const noteEl = document.getElementById('fund-pe-note-3481');
@@ -380,7 +390,7 @@ async function updateFundamentalPE_3481() {
         el.textContent = pe + 'x';
         el.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 0.78';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 1.73';
     }
   } catch(e) {}
 }
@@ -472,10 +482,10 @@ async function updateLivePrice_3481() {
     if (price && !isNaN(price)) {
       const el = document.getElementById('live-price');
       if (el) el.textContent = price.toLocaleString();
-      const pe = (price / 0.78).toFixed(1);
+      const pe = (price / 1.73).toFixed(1);
       const perEl = document.getElementById('live-per');
       if (perEl) {
-        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 0.78元）';
+        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 1.73元）';
         perEl.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
     }

@@ -51,6 +51,12 @@
   .fund-stat { background: #1e2535; border-radius: 8px; padding: 10px 16px; text-align: center; flex: 1; min-width: 100px; }
   .fund-stat .fs-label { font-size: 10px; color: #64748b; margin-bottom: 4px; }
   .fund-stat .fs-val { font-size: 16px; font-weight: 700; color: #e2e8f0; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -58,7 +64,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>💾 南亞科技 (2408) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 338.5 元），最新財報 <b>26Q3</b>（單季 EPS 25.4、TTM 52.05）。估值帶維持 <b>167 / 279 / 391</b>。記憶體循環高峰（26Q3 單季 25.40，較 26Q2 +73% 觸發檢核；TTM 52.05），估值帶維持正常化 EPS。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -268,6 +275,9 @@
         <tr><td>26M06</td><td>452.5</td><td>11.17</td><td>40.5x</td><td><span class="badge badge-avoid">題材溢價</span></td></tr>
         <tr><td>26M07</td><td>360.5</td><td>27.26</td><td>13.2x</td><td><span class="badge badge-watch">高峰 EPS，PER 失真偏低</span></td></tr>
         <tr><td>26M08</td><td>543</td><td>27.26</td><td>19.9x</td><td><span class="badge badge-watch">高峰 EPS，PER 失真偏低</span></td></tr>
+        <tr><td>26M09</td><td>519</td><td>27.26</td><td>19.0x</td><td><span class="badge badge-watch">高峰 EPS，PER 失真偏低</span></td></tr>
+        <tr><td>26M10</td><td>454.5</td><td>52.05</td><td>8.7x</td><td><span class="badge badge-watch">高峰 EPS，PER 失真偏低</span></td></tr>
+        <tr><td>26M11</td><td>338.5</td><td>52.05</td><td>6.5x</td><td><span class="badge badge-watch">高峰 EPS，PER 失真偏低</span></td></tr>
     </tbody>
   </table>
   <p style="font-size:11px;color:#475569;margin-top:8px;">* 景氣循環股轉盈初期 PER 通常偏高（復甦溢價），隨 EPS 確認後逐步收斂至正常區間。目前 15–30x 為可觀察的合理帶。</p>
@@ -317,6 +327,9 @@ const data = [
   { m:'26M06', px:452.5, eps:11.17,  per:40.51  },
   { m:'26M07', px:360.5, eps:27.26,  per:13.22  },
   { m:'26M08', px:543, eps:27.26,  per:19.92  },
+  { m:'26M09', px:519, eps:27.26, per:19.04 },
+  { m:'26M10', px:454.5, eps:52.05, per:8.73 },
+  { m:'26M11', px:338.5, eps:52.05, per:6.5 },
 ];
 
 // 只取轉盈後的資料做河流圖（25M10 以後），虧損期另外處理
@@ -455,7 +468,7 @@ async function loadLivePrice() {
     const price = parseFloat(d.price);
     if (price && !isNaN(price)) {
       document.getElementById('live-price').textContent = '$ ' + price.toLocaleString();
-      const ttmEPS = 27.26; // 26Q2 TTM（記憶體循環高峰，估值帶維持不動）
+      const ttmEPS = 52.05; // 26Q3 TTM（記憶體循環高峰，估值帶維持不動）
       const pe = (price / ttmEPS).toFixed(1);
       document.getElementById('live-per').textContent = `PER ≈ ${pe}x（TTM EPS ${ttmEPS}元）`;
       document.getElementById('live-per').style.color = pe > 35 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';

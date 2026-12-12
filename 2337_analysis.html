@@ -57,6 +57,12 @@
   .band-box .lv { font-size: 10px; color: #64748b; letter-spacing: .05em; }
   .band-box .px { font-size: 18px; font-weight: 800; margin: 3px 0; }
   .band-box .mx { font-size: 10px; color: #64748b; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -64,7 +70,8 @@
 <a href="index.html" class="back-btn">← 返回總覽</a>
 
 <h1>💾 旺宏電子 (2337) — P/B 區間估值分析</h1>
-<p class="subtitle">淨值區間圖 ✦ 三情境買點 ✦ 淨值與獲利趨勢 ✦ 估值基準：2026Q3 財報（BVPS 37.04）✦ 更新時間：2026年11月8日</p>
+<p class="subtitle">淨值區間圖 ✦ 三情境買點 ✦ 淨值與獲利趨勢 ✦ 估值基準：2026Q3 財報（BVPS 37.04）✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 70.1 元），最新財報 <b>26Q3</b>（單季 EPS 5.52、TTM 10.18）。估值帶維持 <b>31 / 43 / 113</b>。P/B 法，BVPS 已是 26Q3 的 37.04，估值帶不變；本次修正 26M11 收盤為實際月收 70.1（原為月中價 75.8）。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="notice">
   <strong>⚠️ 為何改用 P/B，不用本益比？</strong>
@@ -386,7 +393,7 @@ const MON = [
   { m:'26M08', close:126, bvps:31.29, q:'26-06', pb:4.03 },
   { m:'26M09', close:122.5, bvps:31.29, q:'26-06', pb:3.91 },
   { m:'26M10', close:95.4, bvps:31.29, q:'26-06', pb:3.05 },
-  { m:'26M11', close:75.8, bvps:37.04, q:'26-09', pb:2.05 },
+  { m:'26M11', close:70.1, bvps:37.04, q:'26-09', pb:1.89 },
 ];
 const QTR = [
   { date:'2022-12-31', eps:0.33, rev:9077926000, gm:34.12, bvps:28.38 },

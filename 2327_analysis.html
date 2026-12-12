@@ -45,6 +45,12 @@
   .buy-row:last-child { border-bottom: none; }
   .current-price-badge { background: #1e3a5f; border: 1px solid #3b82f6; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
   .warning-box { background: #2d1010; border: 1px solid #7f1d1d; border-radius: 10px; padding: 12px; margin-bottom: 12px; font-size: 12px; color: #fca5a5; line-height: 1.7; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -52,7 +58,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🔌 國巨科技 (2327) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 373 元），最新財報 <b>26Q3</b>（單季 EPS 5.83、TTM 17.61）。估值帶已更新為 <b>282 / 352 / 440</b>（16／20／25x；原 238 / 298 / 372）。倍數不變，EPS 基準由 14.88 更新為 26Q3 TTM 17.61（單季 4.59→5.83，+27%）。TTM 四季皆為 2025 股本變動後的季度，可直接比較。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -101,7 +108,7 @@
     </div>
   </div>
   <div class="buy-signal">
-    <h3>💰 分批建倉買點建議（以 26Q2 新基期合理價 298 元為錨）</h3>
+    <h3>💰 分批建倉買點建議（以 26Q2 新基期合理價 352 元為錨）</h3>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第一批（40%）</span>
       <span style="color:#fde68a;font-size:14px;font-weight:700;">240–270 元</span>
@@ -179,6 +186,9 @@
       <tr style="background:#2d1010;"><td>26M06 ⚠️題材</td><td>1140</td><td>12.73</td><td>89.55</td><td>127.3</td><td>203.7</td><td>254.6</td><td>318.3</td></tr>
       <tr><td>26M07</td><td>502</td><td>14.88</td><td>33.74</td><td>148.8</td><td>238.1</td><td>297.6</td><td>372</td></tr>
       <tr><td>26M08</td><td>545</td><td>14.88</td><td>36.63</td><td>148.8</td><td>238.1</td><td>297.6</td><td>372</td></tr>
+      <tr><td>26M09</td><td>548</td><td>14.88</td><td>36.83</td><td>148.8</td><td>238.1</td><td>297.6</td><td>372</td></tr>
+      <tr><td>26M10</td><td>502</td><td>17.61</td><td>28.51</td><td>176.1</td><td>281.8</td><td>352.2</td><td>440.3</td></tr>
+      <tr><td>26M11</td><td>373</td><td>17.61</td><td>21.18</td><td>176.1</td><td>281.8</td><td>352.2</td><td>440.3</td></tr>
     </tbody>
   </table>
 </div>
@@ -215,7 +225,8 @@
       <tr><td>25M12</td><td>11.51 元</td><td>20.1x</td><td>231</td><td>EPS 逐季回升</td></tr>
       <tr><td>26M03</td><td>12.73 元</td><td>19.1x</td><td>243.5</td><td>EPS 穩定向上</td></tr>
       <tr style="background:#2d1010;"><td>26M06 ⚠️</td><td>12.73 元</td><td style="color:#ef4444;font-weight:700;">89.6x</td><td>1,140</td><td>主題炒作，PER嚴重泡沫</td></tr>
-      <tr style="background:#0f2a1e;"><td>26M08 ★</td><td style="color:#22c55e;font-weight:700;">14.88 元</td><td>36.6x</td><td>545</td><td>26Q2 TTM，7月題材退燒股價腰斬</td></tr>
+      <tr><td>26M08</td><td>14.88 元</td><td>36.6x</td><td>545</td><td>26Q2 TTM，7月題材退燒股價腰斬</td></tr>
+      <tr style="background:#0f2a1e;"><td>26M11 ★</td><td style="color:#22c55e;font-weight:700;">17.61 元</td><td>21.2x</td><td>373</td><td>26Q3 TTM（單季 5.83），11 月隨大盤修正</td></tr>
     </tbody>
   </table>
   <p style="font-size:11px;color:#64748b;margin-top:8px;">* 毛利率趨勢及具體季度細節請參考最新公開財報。</p>
@@ -311,7 +322,7 @@
   </div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:12px;font-size:11px;color:#64748b;line-height:1.8;">
     📌 <strong style="color:#94a3b8;">估值解讀：</strong>
-    2026年 5–6 月股價飆升至 1,140 元（PER 90x）主要由 AI 被動元件題材炒作驅動，7 月已回落至 502 元（−56%）。以 26Q2 TTM EPS 14.88 元計，合理價約 298 元、昂貴價約 372 元；目前約 529 元（PER 36x）仍為昂貴價的 1.4 倍，估值回歸風險仍在。
+    2026年 5–6 月股價飆升至 1,140 元（PER 90x）主要由 AI 被動元件題材炒作驅動，7 月已回落至 502 元（−56%）。以 26Q2 TTM EPS 14.88 元計，合理價約 352 元、昂貴價約 440 元；目前約 529 元（PER 36x）仍為昂貴價的 1.4 倍，估值回歸風險仍在。
   </div>
 
   <p style="font-size:10px;color:#334155;margin-top:14px;line-height:1.6;">⚠️ 本分析僅供參考，不構成投資建議。國巨 2025年 曾進行大額減資，股本結構已改變，歷史舊基期 PER 不可與新基期直接比較。</p>
@@ -330,9 +341,9 @@
       <tr><td>目前股價（2026/9/17）</td><td style="color:#ef4444;font-weight:700;">529 元</td><td><span class="badge badge-avoid">高於昂貴價</span></td></tr>
       <tr><td>TTM EPS（26Q2）</td><td style="color:#22c55e;font-weight:700;">14.88 元</td><td><span class="badge badge-watch">新基期穩升中</span></td></tr>
       <tr><td>目前 PER</td><td style="color:#ef4444;font-weight:700;">35.6x</td><td><span class="badge badge-avoid">遠超昂貴帶</span></td></tr>
-      <tr><td>便宜價（16x）</td><td>238 元</td><td><span class="badge badge-buy">合理進場區</span></td></tr>
-      <tr><td>合理價（20x）</td><td>298 元</td><td><span class="badge badge-watch">合理估值中線</span></td></tr>
-      <tr><td>昂貴價（25x）</td><td>372 元</td><td><span class="badge badge-avoid">估值上限</span></td></tr>
+      <tr><td>便宜價（16x）</td><td>282 元</td><td><span class="badge badge-buy">合理進場區</span></td></tr>
+      <tr><td>合理價（20x）</td><td>352 元</td><td><span class="badge badge-watch">合理估值中線</span></td></tr>
+      <tr><td>昂貴價（25x）</td><td>440 元</td><td><span class="badge badge-avoid">估值上限</span></td></tr>
       <tr><td>目前股價 vs 合理價</td><td style="color:#ef4444;font-weight:700;">+78%（高出 1.8 倍）</td><td><span class="badge badge-avoid">偏貴</span></td></tr>
       <tr><td>舊基期 PER（減資前）</td><td>10–18x（EPS 38–47 元）</td><td><span class="badge badge-watch">已失效，不可套用</span></td></tr>
       <tr><td>EPS 成長趨勢</td><td>25M09: 10.03 → 26M03: 12.73 → 26M06: 14.88</td><td><span class="badge badge-buy">穩定向上</span></td></tr>
@@ -353,7 +364,7 @@
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:14px;margin-top:16px;font-size:12px;color:#94a3b8;line-height:1.9;">
     <strong style="color:#f8fafc;">📌 投資結論（僅供參考）：</strong><br>
     國巨長期基本面穩健，為全球被動元件龍頭，受惠 AI 伺服器與 EV 車用長線成長。<br>
-    2026年5-6月股價飆升至 1,140 元（PER 90x）屬純題材炒作，7月已腰斬至 502 元；目前 ~529 元（26Q2 TTM PER 36x）仍高於昂貴價 372 元。<br>
+    2026年5-6月股價飆升至 1,140 元（PER 90x）屬純題材炒作，7月已腰斬至 502 元；目前 ~529 元（26Q2 TTM PER 36x）仍高於昂貴價 440 元。<br>
     <span style="color:#ef4444;">目前不宜追高。待回調至 300–370 元區間（PER 20–25x）再評估進場機會。</span><br>
     若 EPS 未來成長至 18–20 元，合理股價上看 360–500 元，可作為中期目標。
   </div>
@@ -378,7 +389,8 @@ const months = [
   '25M01','25M02','25M03','25M04','25M05','25M06',
   '25M07','25M08','25M09','25M10','25M11','25M12',
   '26M01','26M02','26M03','26M04','26M05','26M06',
-  '26M07','26M08'
+  '26M07','26M08',
+  '26M09','26M10','26M11'
 ];
 
 // EPS (10x欄÷10)
@@ -389,7 +401,8 @@ const epsArr = [
   38.6,39.06,39.53,39.25,38.98,38.7,
   29.14,19.59,10.03,10.52,11.02,11.51,
   11.92,12.32,12.73,12.73,12.73,12.73,
-  14.88,14.88
+  14.88,14.88,
+  14.88, 17.61, 17.61
 ];
 
 // 收盤價
@@ -400,7 +413,8 @@ const closePx = [
   537,566,481,459,490,485,
   530,139.5,170,249,235,231,
   277.5,298,243.5,317,738,1140,
-  502,545
+  502,545,
+  548, 502, 373
 ];
 
 function band(mult) { return epsArr.map(e => +(e * mult).toFixed(1)); }
@@ -423,7 +437,7 @@ async function updateFundamentalPE() {
     const data = JSON.parse(await res.text());
     const price = parseFloat(data.price);
     if (price && !isNaN(price)) {
-      const ttmEPS = 14.88;
+      const ttmEPS = 17.61;
       const pe = (price / ttmEPS).toFixed(1);
       const el = document.getElementById('fund-pe');
       const noteEl = document.getElementById('fund-pe-note');
@@ -431,7 +445,7 @@ async function updateFundamentalPE() {
         el.textContent = pe + 'x';
         el.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 14.88';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 17.61';
     }
   } catch(e) {}
 }

@@ -46,6 +46,12 @@
   .current-price-badge { background: #1e3a5f; border: 1px solid #3b82f6; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
   .back-btn { color: #64748b; font-size: 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border: 1px solid #334155; border-radius: 8px; margin-bottom: 12px; transition: all 0.2s; }
   .back-btn:hover { color: #e2e8f0; border-color: #64748b; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -53,7 +59,8 @@
 <a href="index.html" class="back-btn">← 返回總覽</a>
 
 <h1>⚙️ 聯電 (2303) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 91.6 元），最新財報 <b>26Q3</b>（單季 EPS 1.32、TTM 6.8）。估值帶維持 <b>80 / 120 / 214</b>。26Q2 單季 EPS 1.29→3.39（+163%）、26Q3 回落至 1.32（−61%），兩度觸發循環股檢核，估值帶維持 26Q2 基準（TTM 6.67 × 12／18／32x）；26Q3 TTM 6.80 與原基準幾乎相同。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -293,9 +300,9 @@ function switchTab(id, btn) {
 }
 
 // 季末月份標籤 / TTM EPS（近四季加總）/ 月收盤股價
-const quarters = ['23M06','23M09','23M12','24M03','24M06','24M09','24M12','25M03','25M06','25M09','25M12','26M03','26M06'];
-const ttmEPS =   [6.32,    5.42,   4.94,   4.47,   4.31,   4.18,   3.80,   3.58,   3.18,   3.22,   3.34,   4.01,   6.67];
-const closePx =  [51,      43,     49,     49,     52,     52,     42,     43,     40,     46,     51,     53,     164.5];
+const quarters = ['23M06','23M09','23M12','24M03','24M06','24M09','24M12','25M03','25M06','25M09','25M12','26M03','26M06','26M09','26M11'];
+const ttmEPS =   [6.32,    5.42,   4.94,   4.47,   4.31,   4.18,   3.80,   3.58,   3.18,   3.22,   3.34,   4.01,   6.67,   6.8,   6.8];
+const closePx =  [51,      43,     49,     49,     52,     52,     42,     43,     40,     46,     51,     53,     164.5,  154.5,  91.6];
 
 function makeRiverBand(epsArr, mult) { return epsArr.map(e => +(e * mult).toFixed(1)); }
 
@@ -368,17 +375,17 @@ async function updateLiveData() {
     const liveEl = document.getElementById('live-price');
     if (liveEl) liveEl.textContent = price.toLocaleString();
 
-    const pe = (price / 6.67).toFixed(1);
+    const pe = (price / 6.8).toFixed(1);
     const perEl = document.getElementById('live-per');
     if (perEl) {
-      perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 6.67元）';
+      perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 6.8元）';
       perEl.style.color = pe > 32 ? '#ef4444' : pe > 25 ? '#f97316' : pe > 18 ? '#eab308' : '#22c55e';
     }
 
     const fundEl = document.getElementById('fund-pe-2303');
     const fundNote = document.getElementById('fund-pe-note-2303');
     if (fundEl) { fundEl.textContent = pe + 'x'; fundEl.style.color = pe > 32 ? '#ef4444' : pe > 25 ? '#f97316' : pe > 18 ? '#eab308' : '#22c55e'; }
-    if (fundNote) fundNote.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 6.67';
+    if (fundNote) fundNote.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 6.8';
   } catch(e) {}
 }
 

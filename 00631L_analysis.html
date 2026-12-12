@@ -52,6 +52,12 @@
   .warn-box { background: linear-gradient(135deg,#2a1505,#3a1d08); border: 1px solid #b45309; border-radius: 10px; padding: 14px; margin-top: 14px; }
   .warn-box h3 { color: #fbbf24; font-size: 13px; margin-bottom: 8px; }
   @media(max-width:700px){ .chart-row{ grid-template-columns:1fr; } .scenario-grid,.grid3,.grid4{ grid-template-columns:1fr; } .grid2{ grid-template-columns:1fr; } }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -59,7 +65,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>⚡ 元大台灣50正2 (00631L) — 槓桿ETF 價格走勢分析</h1>
-<p class="subtitle">單日正向2倍 ✦ 價格走勢 ✦ 三情境評估 ✦ 月線報酬 ✦ 持股結構 ✦ 槓桿風險解析 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">單日正向2倍 ✦ 價格走勢 ✦ 三情境評估 ✦ 月線報酬 ✦ 持股結構 ✦ 槓桿風險解析 ✦ 更新時間：2026年12月12日（月線至 26M11）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（9 月 38.99／10 月 34.16／11 月 27.73）。槓桿型不配息；仍採價格追蹤法（26M02 以前已 1 拆 22 還原）。</div>
 
 <div class="warn-box" style="margin-top:0;margin-bottom:14px;">
   <h3>⚠️ 這是「單日正向 2 倍」槓桿型 ETF — 不是一般 0050</h3>
@@ -217,7 +224,10 @@
       <tr><td>26M05</td><td>36.94</td><td style="color:#22c55e;">+29.1%</td><td>波段高點</td></tr>
       <tr><td>26M06</td><td>38.42</td><td style="color:#22c55e;">+4.0%</td><td>波段高點</td></tr>
         <tr><td>26M07</td><td style="color:#ef4444;font-weight:700;">33.70</td><td style="color:#ef4444;">-12.3%</td><td>0050 僅 -4.6%，2x 放大跌幅</td></tr>
-        <tr style="background:#0d2e2a;"><td><strong>26M08</strong></td><td style="color:#14b8a6;font-weight:700;">35.82</td><td style="color:#22c55e;">+6.3%</td><td>0050 +3.3%</td></tr>
+        <tr><td>26M08</td><td>35.82</td><td style="color:#22c55e;">+6.3%</td><td>0050 +3.3%</td></tr>
+        <tr><td>26M09</td><td>38.99</td><td style="color:#22c55e;">+8.8%</td><td>0050 +5.5%</td></tr>
+        <tr><td>26M10</td><td>34.16</td><td style="color:#ef4444;">-12.4%</td><td>0050 -6.3%</td></tr>
+        <tr style="background:#0d2e2a;"><td><strong>26M11</strong></td><td style="color:#14b8a6;font-weight:700;">27.73</td><td style="color:#ef4444;">-18.8%</td><td>0050 -7.7%</td></tr>
     </tbody>
   </table>
   <p style="font-size:10px;color:#475569;margin-top:10px;line-height:1.6;">* 26M03 的 -21.2% 為「還原後」的真實月報酬（24.45→19.26）；GoodInfo 原始頁面顯示的 -96.4% 是分割造成的面額變動，非實際虧損。</p>
@@ -429,6 +439,9 @@ const data = [
   { m:'26M03', px:19.26 }, { m:'26M04', px:28.61 }, { m:'26M05', px:36.94 }, { m:'26M06', px:38.42},
   { m:'26M07', px:33.7 },
   { m:'26M08', px:35.82 },
+  { m:'26M09', px:38.99 },
+  { m:'26M10', px:34.16 },
+  { m:'26M11', px:27.73 },
 ];
 
 const labels = data.map(d => d.m);

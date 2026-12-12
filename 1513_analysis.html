@@ -45,6 +45,12 @@
   .buy-row:last-child { border-bottom: none; }
   .current-price-badge { background: #1e3a5f; border: 1px solid #3b82f6; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
   .warn-box { background: #2d1a08; border: 1px solid #92400e; border-radius: 8px; padding: 10px 14px; margin-bottom: 12px; font-size: 11px; color: #fbbf24; line-height: 1.7; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -52,7 +58,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>⚡ 中興電工 (1513) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 144 元），最新財報 <b>26Q3</b>（單季 EPS 2.61、TTM 9.19）。估值帶已更新為 <b>165 / 188 / 221</b>（18／20.5／24x；原 160 / 182 / 213）。倍數不變，EPS 基準由 8.89 更新為 26Q3 TTM 9.19。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -403,16 +410,19 @@ const DATA = [
   { m:'26M06', px:177,   eps:8.25,  per:21.45 },
   { m:'26M07', px:153.5, eps:8.89,  per:17.27 },
   { m:'26M08', px:164, eps:8.89,  per:18.45 },
+  { m:'26M09', px:168, eps:8.89, per:18.9 },
+  { m:'26M10', px:153, eps:9.19, per:16.65 },
+  { m:'26M11', px:144, eps:9.19, per:15.67 },
 ];
 
-const TTM_EPS = 8.89; // 26Q2 最新
+const TTM_EPS = 9.19; // 26Q3 最新
 
 // Build EPS table
 window.addEventListener('DOMContentLoaded', () => {
   const tbody = document.getElementById('eps-table-body');
   [...DATA].reverse().forEach(d => {
     const e = d.eps;
-    const highlight = (d.m === '26M06' || d.m === '26M07' || d.m === '26M08') ? 'background:#0f2a1e;' : '';
+    const highlight = (d.m === '26M09' || d.m === '26M10' || d.m === '26M11') ? 'background:#0f2a1e;' : '';
     tbody.innerHTML += `<tr style="${highlight}">
       <td>${d.m}</td>
       <td>${d.px.toLocaleString()}</td>
@@ -444,7 +454,7 @@ async function fetchLivePrice() {
         el.style.color = per > 24 ? '#ef4444' : per > 20.5 ? '#eab308' : '#22c55e';
       }
       const noteEl = document.getElementById('fund-pe-note');
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 8.89';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 9.19';
 
       // Summary
       const sp = document.getElementById('summary-price');
@@ -453,9 +463,9 @@ async function fetchLivePrice() {
       if (perEl) perEl.textContent = per + 'x';
       const sb = document.getElementById('summary-badge');
       if (sb) {
-        if (price < 160)      { sb.textContent='低估帶'; sb.className='badge badge-buy'; }
-        else if (price < 182) { sb.textContent='便宜～合理'; sb.className='badge badge-buy'; }
-        else if (price < 213) { sb.textContent='合理偏貴'; sb.className='badge badge-watch'; }
+        if (price < 165)      { sb.textContent='低估帶'; sb.className='badge badge-buy'; }
+        else if (price < 188) { sb.textContent='便宜～合理'; sb.className='badge badge-buy'; }
+        else if (price < 221) { sb.textContent='合理偏貴'; sb.className='badge badge-watch'; }
         else                  { sb.textContent='昂貴區'; sb.className='badge badge-avoid'; }
       }
     }

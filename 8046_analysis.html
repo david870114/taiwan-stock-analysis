@@ -64,8 +64,9 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🔌 南亞電路板 (8046) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ ABF 載板景氣循環 ✦ 更新時間：2026年9月17日</p>
-<div class="band-update"><span class="tag">2026/11/07 估值帶已更新</span>　現行便宜／合理／昂貴價為 <b>100 / 150 / 250</b>（PER 法（8／12／20x × 26Q3 TTM EPS 12.49））。基準由 2026E 法人共識 9.88 改為已實現的 TTM 12.49。總覽頁與首頁排名以這組數字為準，本頁以下的圖表與文字仍是上次季更的內容，將於下次重繪時一併更新。</div>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ ABF 載板景氣循環 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 747 元），最新財報 <b>26Q3</b>（單季 EPS 5.1、TTM 12.49）。估值帶維持 <b>100 / 150 / 250</b>。2026/11/07 已更新為 26Q3 TTM EPS 12.49 × 8／12／20x，本次不變。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -493,6 +494,9 @@ const rawData = [
   { m:'26M06', px:1185,   eps:4.73,  per:250.53 },
   { m:'26M07', px:920,   eps:8.51,  per:108.1 },
   { m:'26M08', px:1230,   eps:8.51,  per:144.5 },
+  { m:'26M09', px:1340, eps:8.51, per:157.46 },
+  { m:'26M10', px:1190, eps:12.49, per:95.28 },
+  { m:'26M11', px:747, eps:12.49, per:59.81 },
 ];
 
 const labels = rawData.map(d => d.m);
@@ -507,7 +511,7 @@ async function fetchLivePrice() {
     const j = JSON.parse(await res.text());
     const price = parseFloat(j.price);
     if (price && !isNaN(price)) {
-      const ttm = 8.51;
+      const ttm = 12.49;
       const per = (price / ttm).toFixed(1);
       document.getElementById('live-price').textContent = '$ ' + price.toLocaleString();
       document.getElementById('curPer').textContent = `PER ≈ ${per}x（TTM EPS ${ttm}元）遠高於昂貴價 198 元`;
@@ -519,7 +523,7 @@ async function fetchLivePrice() {
         fundPe.style.color = '#ef4444';
       }
       const fundNote = document.getElementById('fund-pe-note');
-      if (fundNote) fundNote.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 8.51';
+      if (fundNote) fundNote.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 12.49';
     }
   } catch(e) {}
 }
@@ -593,7 +597,7 @@ window.addEventListener('load', () => {
     const per = d.per != null ? d.per.toFixed(1) : (d.px / d.eps).toFixed(1);
     const perColor = parseFloat(per) > 50 ? '#ef4444' : parseFloat(per) > 20 ? '#eab308' : '#22c55e';
     const tr = document.createElement('tr');
-    if (d.m === '26M06') tr.style.background = '#0f2a1e';
+    if (d.m === '26M09') tr.style.background = '#0f2a1e';
     tr.innerHTML = `
       <td style="font-weight:600;color:#93c5fd;">${d.m}</td>
       <td style="font-weight:700;">${d.px.toLocaleString()}</td>

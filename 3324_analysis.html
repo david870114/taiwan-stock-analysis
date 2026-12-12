@@ -47,6 +47,12 @@
   .detail-table { font-size: 11px; }
   .detail-table th { font-size: 10px; }
   .detail-table td { padding: 5px 8px; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -54,7 +60,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>❄️ 雙鴻科技 (3324) — 2026 股價推算分析</h1>
-<p class="subtitle">液冷散熱龍頭 ✦ 本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">液冷散熱龍頭 ✦ 本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 872 元），最新財報 <b>26Q3</b>（單季 EPS 11.59、TTM 44.74）。估值帶已更新為 <b>895 / 1,253 / 1,611</b>（20／28／36x；原 871 / 1,219 / 1,567）。倍數不變，EPS 基準由 43.54 更新為 26Q3 TTM 44.74。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -155,7 +162,7 @@
       <tr><td>2026 Q2 TTM EPS</td><td style="color:#22c55e;font-weight:700;">43.54 元（26Q1 34.94）</td><td><span class="badge badge-buy">持續上行</span></td></tr>
       <tr><td>目前本益比（26/9/17）</td><td>~31.8x</td><td><span class="badge badge-watch">合理偏高區</span></td></tr>
       <tr><td>歷史PER區間</td><td>低20x / 均28x / 高36x</td><td><span class="badge badge-watch">正常範圍</span></td></tr>
-      <tr><td>便宜價 / 合理價 / 昂貴價</td><td style="color:#3b82f6;font-weight:700;">871 / 1,219 / 1,567 元</td><td><span class="badge badge-watch">目前 1,385 在合理～昂貴之間</span></td></tr>
+      <tr><td>便宜價 / 合理價 / 昂貴價</td><td style="color:#3b82f6;font-weight:700;">895 / 1,219 / 1,567 元</td><td><span class="badge badge-watch">目前 1,385 在合理～昂貴之間</span></td></tr>
       <tr><td>主要產品</td><td>液冷散熱模組、冷板式、浸沒式</td><td><span class="badge badge-buy">AI伺服器核心受益</span></td></tr>
     </tbody>
   </table>
@@ -365,6 +372,9 @@ const data = [
   { m:'26M06', px:1010,   eps:34.94, per:28.91 },
   { m:'26M07', px:902,   eps:43.54, per:20.72 },
   { m:'26M08', px:1250,   eps:43.54, per:28.71 },
+  { m:'26M09', px:1530, eps:43.54, per:35.14 },
+  { m:'26M10', px:1330, eps:44.74, per:29.73 },
+  { m:'26M11', px:872, eps:44.74, per:19.49 },
 ];
 
 const labels = data.map(d => d.m);
@@ -380,7 +390,7 @@ async function updateFundamentalPE_3324() {
     const data = JSON.parse(await res.text());
     const price = parseFloat(data.price);
     if (price && !isNaN(price)) {
-      const ttm = 43.54;
+      const ttm = 44.74;
       const pe = (price / ttm).toFixed(1);
       const el = document.getElementById('fund-pe-3324');
       const noteEl = document.getElementById('fund-pe-note-3324');
@@ -388,7 +398,7 @@ async function updateFundamentalPE_3324() {
         el.textContent = pe + 'x';
         el.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 43.54';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 44.74';
     }
   } catch(e) {}
 }
@@ -477,10 +487,10 @@ async function updateLivePrice_3324() {
     if (price && !isNaN(price)) {
       const el = document.getElementById('live-price');
       if (el) el.textContent = price.toLocaleString();
-      const pe = (price / 43.54).toFixed(1);
+      const pe = (price / 44.74).toFixed(1);
       const perEl = document.getElementById('live-per');
       if (perEl) {
-        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 43.54元）';
+        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 44.74元）';
         perEl.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
     }

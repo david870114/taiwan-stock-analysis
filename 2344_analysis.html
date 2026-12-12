@@ -47,6 +47,12 @@
   .buy-row:last-child { border-bottom: none; }
   .current-price-badge { background: #1e3a5f; border: 1px solid #3b82f6; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
   .warn-box { background: #1a1a0a; border: 1px solid #854d0e; border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; font-size: 12px; color: #fde68a; line-height: 1.7; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -54,7 +60,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>💾 華邦電子 (2344) — 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 114 元），最新財報 <b>26Q3</b>（單季 EPS 7.58、TTM 15.99）。估值帶維持 <b>67 / 88 / 115</b>。記憶體循環高峰（26Q3 TTM 15.99、單季 7.58），估值帶維持正常化 EPS，勿以高峰 EPS 機械式重算。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="warn-box">
   ⚠️ <strong>景氣循環股特別說明：</strong>華邦電為 NOR Flash/DRAM 記憶體廠，EPS 受存貨週期影響大。2023–2025Q2 長期虧損，近四季 EPS 至 26M03 才正式轉為 +3.37 元。PER 在低 EPS 期間會嚴重失真（出現 100–500x），本分析以 EPS 實質轉正後（26M03–04）的 26–27x 為基礎，搭配恢復期歷史 20–34x 區間估值。
@@ -415,6 +422,9 @@ const DATA = [
   { m:'26M06', px:207.5,   eps:3.37,  per:61.57 },
   { m:'26M07', px:130,   eps:9.06,  per:14.35 },
   { m:'26M08', px:182.5,   eps:9.06,  per:20.14 },
+  { m:'26M09', px:179.5, eps:9.06, per:19.81 },
+  { m:'26M10', px:164.5, eps:15.99, per:10.29 },
+  { m:'26M11', px:114, eps:15.99, per:7.13 },
 ];
 
 function buildDetailTable() {
@@ -446,7 +456,7 @@ async function updateLivePrice() {
     const data = JSON.parse(await res.text());
     const price = parseFloat(data.price);
     if (price && !isNaN(price)) {
-      const ttm = 9.06; // 26Q2 TTM（記憶體循環高峰，估值帶維持不動）
+      const ttm = 15.99; // 26Q3 TTM（記憶體循環高峰，估值帶維持不動）
       const pe = (price / ttm).toFixed(1);
       const lp = document.getElementById('live-price');
       if (lp) lp.textContent = price.toLocaleString();

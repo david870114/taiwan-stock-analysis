@@ -61,8 +61,9 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🖥️ 欣興電子 (3037) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ ABF 載板復甦週期 ✦ 更新時間：2026年9月17日</p>
-<div class="band-update"><span class="tag">2026/11/07 估值帶已更新</span>　現行便宜／合理／昂貴價為 <b>245 / 408 / 612</b>（PER 法（12／20／30x × 26Q3 TTM EPS 20.41））。倍數不變，EPS 基準由 7.05 更新為 20.41（已成長近三倍，原估值帶失效）。總覽頁與首頁排名以這組數字為準，本頁以下的圖表與文字仍是上次季更的內容，將於下次重繪時一併更新。</div>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ ABF 載板復甦週期 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 710 元），最新財報 <b>26Q3</b>（單季 EPS 6.36、TTM 20.41）。估值帶維持 <b>245 / 408 / 612</b>。2026/11/07 已更新為 26Q3 TTM EPS 20.41 × 12／20／30x，本次不變。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -411,7 +412,7 @@ async function updateFundamentalPE() {
     const data = JSON.parse(await res.text());
     const price = parseFloat(data.price);
     if (price && !isNaN(price)) {
-      const ttmEPS = 15.39;
+      const ttmEPS = 20.41;
       const pe = (price / ttmEPS).toFixed(1);
       const el = document.getElementById('fund-pe');
       const noteEl = document.getElementById('fund-pe-note');
@@ -419,7 +420,7 @@ async function updateFundamentalPE() {
         el.textContent = pe + 'x';
         el.style.color = pe > 80 ? '#ef4444' : pe > 40 ? '#eab308' : '#22c55e';
       }
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 15.39';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 20.41';
     }
   } catch(e) {}
 }
@@ -466,6 +467,9 @@ const rawData = [
   { m:'26M06', px:1070,   eps:7.03,  per:152.2   },
   { m:'26M07', px:787,   eps:15.39,  per:51.14   },
   { m:'26M08', px:999,   eps:15.39,  per:64.91   },
+  { m:'26M09', px:1175, eps:15.39, per:76.35 },
+  { m:'26M10', px:989, eps:20.41, per:48.46 },
+  { m:'26M11', px:710, eps:20.41, per:34.79 },
 ];
 
 const labels = rawData.map(d => d.m);
@@ -580,10 +584,10 @@ async function updateLivePrice_3037() {
     if (price && !isNaN(price)) {
       const el = document.getElementById('live-price');
       if (el) el.textContent = price.toLocaleString();
-      const pe = (price / 15.39).toFixed(1);
+      const pe = (price / 20.41).toFixed(1);
       const perEl = document.getElementById('live-per');
       if (perEl) {
-        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 15.39元）';
+        perEl.textContent = 'PER ≈ ' + pe + 'x（TTM EPS 20.41元）';
         perEl.style.color = pe > 40 ? '#ef4444' : pe > 25 ? '#eab308' : '#22c55e';
       }
     }

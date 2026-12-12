@@ -61,8 +61,9 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>⚡ 台達電 (2308) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
-<div class="band-update"><span class="tag">2026/11/07 估值帶已更新</span>　現行便宜／合理／昂貴價為 <b>733 / 899 / 1,066</b>（PER 法（22／27／32x × 26Q3 TTM EPS 33.30））。倍數不變，只更新 EPS 基準（原 31.41）。總覽頁與首頁排名以這組數字為準，本頁以下的圖表與文字仍是上次季更的內容，將於下次重繪時一併更新。</div>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 1,165 元），最新財報 <b>26Q3</b>（單季 EPS 9.04、TTM 33.3）。估值帶維持 <b>733 / 899 / 1,066</b>。2026/11/07 已更新為 26Q3 TTM EPS 33.30 × 22／27／32x，本次不變。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -240,13 +241,13 @@
     </div>
     <div class="card" style="text-align:center;">
       <h3>歷史便宜帶</h3>
-      <div class="val green">691 元</div>
-      <div class="note">EPS 31.42 × 22x PER</div>
+      <div class="val green">733 元</div>
+      <div class="note">EPS 33.30 × 22x PER</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>歷史昂貴帶</h3>
-      <div class="val" style="color:#f97316;">1005 元</div>
-      <div class="note">EPS 31.42 × 32x PER</div>
+      <div class="val" style="color:#f97316;">1,066 元</div>
+      <div class="note">EPS 33.30 × 32x PER</div>
     </div>
   </div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:12px;font-size:11px;color:#64748b;line-height:1.8;">
@@ -267,9 +268,9 @@
       <tr><td>TTM EPS（26M06 季末）</td><td style="color:#22c55e;font-weight:700;">31.42 元</td><td><span class="badge badge-buy">高速成長中</span></td></tr>
       <tr><td>目前本益比</td><td style="color:#ef4444;font-weight:700;">53.6x（歷史均值 27x）</td><td><span class="badge badge-avoid">極度偏貴</span></td></tr>
       <tr><td>歷史 PER 區間</td><td>22x（低）/ 27x（均）/ 32x（高）</td><td><span class="badge badge-watch">含題材溢價</span></td></tr>
-      <tr><td>歷史便宜價</td><td>691 元（EPS 31.42 × 22x）</td><td><span class="badge badge-buy">目前距便宜帶 −59%</span></td></tr>
-      <tr><td>歷史合理價</td><td>848 元（EPS 31.42 × 27x）</td><td>—</td></tr>
-      <tr><td>歷史昂貴價</td><td>1,005 元（EPS 31.42 × 32x）</td><td><span class="badge badge-avoid">目前超出 68%</span></td></tr>
+      <tr><td>歷史便宜價</td><td>733 元（EPS 33.30 × 22x）</td><td><span class="badge badge-buy">目前距便宜帶 −59%</span></td></tr>
+      <tr><td>歷史合理價</td><td>899 元（EPS 33.30 × 27x）</td><td>—</td></tr>
+      <tr><td>歷史昂貴價</td><td>1,066 元（EPS 33.30 × 32x）</td><td><span class="badge badge-avoid">目前超出 68%</span></td></tr>
       <tr><td>2026E EPS 推估</td><td>36–40 元（YoY +56–73%）</td><td><span class="badge badge-buy">仍高成長</span></td></tr>
     </tbody>
   </table>
@@ -340,6 +341,9 @@ const data = [
   { m:'26M06', px:1950,  eps:27.1, per:71.96 },
   { m:'26M07', px:1640,  eps:31.42, per:52.2 },
   { m:'26M08', px:1840,  eps:31.42, per:58.6 },
+  { m:'26M09', px:1890, eps:31.42, per:60.15 },
+  { m:'26M10', px:1335, eps:33.3, per:40.09 },
+  { m:'26M11', px:1165, eps:33.3, per:34.98 },
 ];
 
 const labels  = data.map(d => d.m);
@@ -356,8 +360,8 @@ async function loadLivePrice() {
     const p = parseFloat(d.price);
     if (p && !isNaN(p)) {
       document.getElementById('live-price').textContent = '$ ' + p.toLocaleString();
-      const pe = (p / 31.42).toFixed(1);
-      document.getElementById('live-per').textContent = `PER ≈ ${pe}x（TTM EPS 31.42元）${pe > 50 ? ' ⚠️ 遠超昂貴帶' : pe > 32 ? ' 高於歷史昂貴帶' : ''}`;
+      const pe = (p / 33.3).toFixed(1);
+      document.getElementById('live-per').textContent = `PER ≈ ${pe}x（TTM EPS 33.3元）${pe > 50 ? ' ⚠️ 遠超昂貴帶' : pe > 32 ? ' 高於歷史昂貴帶' : ''}`;
     }
   } catch(e) {}
 }

@@ -69,6 +69,12 @@
   .moat-row { display: flex; align-items: flex-start; gap: 8px; padding: 5px 0; border-bottom: 1px solid #1a2030; font-size: 12px; }
   .moat-row:last-child { border-bottom: none; }
   .moat-icon { flex-shrink: 0; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -77,7 +83,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🔌 臻鼎-KY (4958) — 2026 股價推算分析</h1>
-<p class="subtitle">PER 河流圖估值 ✦ 三情境試算 ✦ 全球 PCB 龍頭（軟板市占約 30%）✦ 鴻海持股 27.05% ✦ 鵬鼎控股（002938.SZ）母公司 ✦ 更新時間：2026年10月22日</p>
+<p class="subtitle">PER 河流圖估值 ✦ 三情境試算 ✦ 全球 PCB 龍頭（軟板市占約 30%）✦ 鴻海持股 27.05% ✦ 鵬鼎控股（002938.SZ）母公司 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 381 元），最新財報 <b>26Q3</b>（單季 EPS 4.02、TTM 10.66）。估值帶已更新為 <b>107 / 171 / 288</b>（10／16／27x；原 91 / 146 / 246）。倍數不變，EPS 基準由 9.10 更新為 26Q3 TTM 10.66。26Q3 單季 4.02（+84%）觸發檢核，判定同前為蘋果鏈季節性（Q3/Q4 旺季），TTM 已平滑季節性，維持 PER 法。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -154,7 +161,7 @@
   <div class="warn-box" style="margin-top:14px;">
     <h3>⚠️ 目前股價 578 元（10/21）為昂貴價的 2.35 倍</h3>
     <p style="font-size:12px;color:#fca5a5;line-height:1.8;">
-      以 26Q2 TTM EPS 9.10 元計算，578 元對應 PER <strong>63.5x</strong>，高於昂貴價（246 元，27x）<strong>約 135%</strong>，是合理價（146 元）的 3.96 倍。<br>
+      以 26Q2 TTM EPS 9.10 元計算，578 元對應 PER <strong>63.5x</strong>，高於昂貴價（288 元，27x）<strong>約 135%</strong>，是合理價（171 元）的 3.96 倍。<br>
       即使改用法人全年預估：FactSet 2026E 共識 EPS <strong>13.79 元</strong>（2026/10/07 調查）→ 前瞻 PER <strong>41.9x</strong>；本土法人 2027E EPS <strong>21.45 元</strong>（法說會後報告）→ 2027 前瞻 PER <strong>26.9x</strong>。<br>
       換句話說，<strong>現價已把「2027 年獲利翻倍 × 歷史最高 27x」完整定價完畢</strong>（21.45 × 27 = 579 元，幾乎等於現價）。要讓現價落回 27x 昂貴帶而不靠 2027 年預估，年度 EPS 需達 <strong>21.4 元</strong>（約為 26Q2 TTM 的 2.35 倍）。
     </p>
@@ -174,7 +181,8 @@
       <tr><th>EPS 基準</th><th>數值</th><th>便宜 10x</th><th>合理 16x</th><th>昂貴 27x</th><th>現價隱含 PER</th></tr>
     </thead>
     <tbody>
-      <tr class="highlight"><td>26Q2 TTM（實際，採用）</td><td style="color:#22c55e;font-weight:700;">9.10 元</td><td>91</td><td>146</td><td>246</td><td style="color:#ef4444;font-weight:700;">63.5x</td></tr>
+      <tr><td>26Q2 TTM（實際）</td><td>9.10 元</td><td>91</td><td>146</td><td>246</td><td>—</td></tr>
+      <tr class="highlight"><td>26Q3 TTM（實際，採用）</td><td style="color:#22c55e;font-weight:700;">10.66 元</td><td>107</td><td>171</td><td>288</td><td style="color:#ef4444;font-weight:700;">35.7x（11 月收 381）</td></tr>
       <tr><td>2026E FactSet 共識（10/07 調查）</td><td style="color:#eab308;">13.79 元</td><td>138</td><td>221</td><td>372</td><td style="color:#ef4444;">41.9x</td></tr>
       <tr><td>2026E 本土法人（法說會後報告）</td><td style="color:#eab308;">11.50 元</td><td>115</td><td>184</td><td>311</td><td style="color:#ef4444;">50.3x</td></tr>
       <tr><td>2027E 本土法人（目標價 600 元之基礎）</td><td style="color:#94a3b8;">21.45 元</td><td>215</td><td>343</td><td>579</td><td style="color:#eab308;">26.9x</td></tr>
@@ -400,7 +408,7 @@
       <strong style="color:#e2e8f0;">公司性質：</strong>全球營收第一大 PCB 廠（軟板全球市占約 30%、PCB 整體約 7%），開曼註冊之控股公司，主要營運主體為深圳掛牌的鵬鼎控股（002938.SZ，持股約 72%），鴻海持股 27.05%。產品含軟板 FPC、硬板／HDI、1.6T 高速光模組載板、IC 載板。<br>
       <strong style="color:#e2e8f0;">獲利特性：</strong>年 EPS 近四年 15.02／6.55／9.65／6.87 元，26Q2 TTM EPS 9.10 元（26Q1 為 7.54）。蘋果鏈季節性極強（Q1 淡、Q4 旺，25Q1 單季僅 0.66 元），毛利率自 25Q1 的 14.7% 連六季回升至 26Q2 的 23.1%。<br>
       <strong style="color:#e2e8f0;">成長動能：</strong>AI 伺服器 HDI ＋ 1.6T 光模組載板 ＋ IC 載板，1H26 合計占比由 11.7% 跳升至 21.6%（YoY +113%）；26Q3 營收 646.24 億（YoY +36.4%）、9 月 263.58 億創新高；宣示 800 億元擴產，預期 2028 年 HDI 比重超越軟板。<br>
-      <strong style="color:#e2e8f0;">估值基準：</strong>近三年逐月 PER 10.5~28.6x（均值約 16.5x，已排除 26M04–09 的 45~69x 題材月）。便宜價 91 元（10x）／ 合理價 146 元（16x）／ 昂貴價 246 元（27x）。<br>
+      <strong style="color:#e2e8f0;">估值基準：</strong>近三年逐月 PER 10.5~28.6x（均值約 16.5x，已排除 26M04–09 的 45~69x 題材月）。便宜價 107 元（10x）／ 合理價 171 元（16x）／ 昂貴價 288 元（27x）。<br>
       <strong style="color:#ef4444;">目前股價：</strong>578 元（10/21），對應 TTM PER 約 63.5x、P/B 約 4.2x，為昂貴價的 <strong>2.35 倍</strong>，屬<strong>AI PCB 轉型題材的極度前瞻溢價</strong>。<br>
       <strong style="color:#e2e8f0;">配息：</strong>FY2025 配息 3.42 元（26/06/08 除息），配息率穩定約 50%，但現價殖利率僅 0.59%，無存股價值。<br>
       <strong style="color:#e2e8f0;">關鍵觀察：</strong>① 26Q3／Q4 財報 EPS 能否兌現 FactSet 全年 13.79 元共識（H2 需賺逾 10 元）② 光模組與 IC 載板高毛利占比提升速度 ③ 800 億擴產的折舊與稼動率 ④ 蘋果訂單與價格壓力 ⑤ 鵬鼎（A 股）評價連動 ⑥ 少數股東分走約 36% 淨利的結構性折價。<br>
@@ -426,7 +434,7 @@
       <h3>⚠️ 主要風險</h3>
       <div style="font-size:12px;color:#fca5a5;line-height:2.0;margin-top:8px;">
         🔴 目前 578 元，TTM PER 63.5x、P/B 4.2x 嚴重高估<br>
-        🔴 高於昂貴價（246 元）約 135%，無安全邊際<br>
+        🔴 高於昂貴價（288 元）約 135%，無安全邊際<br>
         🔴 ROE 僅約 7%，獲利品質不配 4.2x 的 P/B<br>
         🔴 2026H1 EPS 僅 3.55 元，全年共識 13.79 元全壓在 H2<br>
         🔴 少數股東分走約 36% 淨利（鵬鼎非控制權益）<br>
@@ -503,6 +511,8 @@ const data = [
   { m:'26M07', px:413.5, eps:9.1,   per:45.44 },
   { m:'26M08', px:500,   eps:9.1,   per:54.95 },
   { m:'26M09', px:507,   eps:9.1,   per:55.71 },
+  { m:'26M10', px:486, eps:10.66, per:45.59 },
+  { m:'26M11', px:381, eps:10.66, per:35.74 },
 ];
 
 const labels = data.map(d => d.m);
@@ -588,7 +598,7 @@ new Chart(ctx2, {
 // ══ EPS 表格 ══
 const tbody = document.getElementById('eps-table-body');
 data.forEach(d => {
-  const isHighlight = d.m >= '26M07';
+  const isHighlight = d.m >= '26M10';
   const rowClass = isHighlight ? ' class="highlight"' : '';
   const epsStr = d.eps.toFixed(3);
   const perStr = d.per.toFixed(2);
@@ -601,11 +611,11 @@ data.forEach(d => {
 });
 
 // ══ 即時股價 ══
-const TTM_EPS = 9.10;
+const TTM_EPS = 10.66;
 const FWD_EPS = 13.79;
 const BVPS = 139.08;
 const ANNUAL_DIV = 3.42;
-const CHEAP = 91, FAIR = 146, EXPENSIVE = 246;
+const CHEAP = 107, FAIR = 171, EXPENSIVE = 288;  // 26Q3 TTM 10.66 × 10/16/27x
 
 async function fetchLive() {
   const res = await fetch('https://taiwan-stock-price.david870114.workers.dev/?id=4958', { cache: 'no-cache' });
@@ -622,7 +632,7 @@ async function updateAll() {
     document.getElementById('live-price').textContent = 'NT$ ' + price.toLocaleString();
     const pe = (price / TTM_EPS).toFixed(1);
     const note = document.getElementById('live-per-note');
-    note.textContent = `TTM PER ≈ ${pe}x（EPS 9.10元）${price > EXPENSIVE ? '｜⚠️ 超過昂貴價，嚴重高估' : price > FAIR ? '｜🟡 偏高' : price > CHEAP ? '｜✅ 合理區間' : '｜🟢 便宜'}`;
+    note.textContent = `TTM PER ≈ ${pe}x（EPS 10.66元）${price > EXPENSIVE ? '｜⚠️ 超過昂貴價，嚴重高估' : price > FAIR ? '｜🟡 偏高' : price > CHEAP ? '｜✅ 合理區間' : '｜🟢 便宜'}`;
     note.style.color = price > EXPENSIVE ? '#ef4444' : price > FAIR ? '#eab308' : '#22c55e';
 
     const peEl = document.getElementById('fund-pe');

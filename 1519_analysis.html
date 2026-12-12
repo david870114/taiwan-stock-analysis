@@ -45,6 +45,12 @@
   .buy-row:last-child { border-bottom: none; }
   .current-price-badge { background: #1e3a5f; border: 1px solid #3b82f6; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
   .warn-box { background: #2d1a08; border: 1px solid #92400e; border-radius: 8px; padding: 10px 14px; margin-bottom: 12px; font-size: 11px; color: #fbbf24; line-height: 1.7; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -52,7 +58,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>⚡ 華城電機 (1519) — 2026 股價推算分析</h1>
-<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年9月17日</p>
+<p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 532 元），最新財報 <b>26Q3</b>（單季 EPS 4.55、TTM 15.3）。估值帶已更新為 <b>536 / 734 / 949</b>（35／48／62x；原 535 / 733 / 947）。2026/08/05 除權息（現金 11 元＋股票 1 元，股數 ×1.1），本次已把月線（26M07 以前）與 EPS 全部 ÷1.1 還原。26Q3 還原 TTM 15.30 =（5.31＋3.29＋3.23）÷1.1＋4.55，倍數不變。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -366,53 +373,56 @@ function switchTab(id, btn) {
 
 // 逐月數據：{ m, px, eps(=10x欄÷10), per }（來源：GoodInfo PER 河流圖）
 const DATA = [
-  { m:'23M08', px:299.5, eps:6.693,  per:44.75 },
-  { m:'23M09', px:271,   eps:7.43,   per:36.47 },
-  { m:'23M10', px:224,   eps:8.243,  per:27.17 },
-  { m:'23M11', px:280,   eps:9.057,  per:30.92 },
-  { m:'23M12', px:327,   eps:9.87,   per:33.13 },
-  { m:'24M01', px:444,   eps:10.37,  per:42.82 },
-  { m:'24M02', px:538,   eps:10.87,  per:49.49 },
-  { m:'24M03', px:683,   eps:11.37,  per:60.07 },
-  { m:'24M04', px:847,   eps:11.44,  per:74.06 },
-  { m:'24M05', px:714,   eps:11.50,  per:62.07 },
-  { m:'24M06', px:945,   eps:11.57,  per:81.68 },
-  { m:'24M07', px:694,   eps:12.17,  per:57.04 },
-  { m:'24M08', px:667,   eps:12.76,  per:52.26 },
-  { m:'24M09', px:629,   eps:13.36,  per:47.08 },
-  { m:'24M10', px:548,   eps:13.88,  per:39.47 },
-  { m:'24M11', px:550,   eps:14.41,  per:38.18 },
-  { m:'24M12', px:563,   eps:14.93,  per:37.71 },
-  { m:'25M01', px:568,   eps:15.24,  per:37.27 },
-  { m:'25M02', px:630,   eps:15.55,  per:40.51 },
-  { m:'25M03', px:449.5, eps:15.86,  per:28.34 },
-  { m:'25M04', px:421,   eps:15.27,  per:27.58 },
-  { m:'25M05', px:459.5, eps:14.67,  per:31.32 },
-  { m:'25M06', px:563,   eps:14.08,  per:39.99 },
-  { m:'25M07', px:667,   eps:13.93,  per:47.88 },
-  { m:'25M08', px:647,   eps:13.78,  per:46.95 },
-  { m:'25M09', px:581,   eps:13.63,  per:42.63 },
-  { m:'25M10', px:715,   eps:13.75,  per:52.00 },
-  { m:'25M11', px:700,   eps:13.87,  per:50.47 },
-  { m:'25M12', px:765,   eps:13.99,  per:54.68 },
-  { m:'26M01', px:970,   eps:14.18,  per:68.41 },
-  { m:'26M02', px:1070,  eps:14.37,  per:74.46 },
-  { m:'26M03', px:787,   eps:14.56,  per:54.05 },
-  { m:'26M04', px:888,   eps:14.56,  per:60.99 },
-  { m:'26M05', px:874,   eps:14.56,  per:60.03 },
-  { m:'26M06', px:776,   eps:14.56,  per:53.30 },
-  { m:'26M07', px:705,   eps:15.28,  per:46.14 },
-  { m:'26M08', px:729,   eps:15.28,  per:47.71 },
+  { m:'23M08', px:272.27, eps:6.08, per:44.78 },
+  { m:'23M09', px:246.36, eps:6.75, per:36.5 },
+  { m:'23M10', px:203.64, eps:7.49, per:27.19 },
+  { m:'23M11', px:254.55, eps:8.23, per:30.93 },
+  { m:'23M12', px:297.27, eps:8.97, per:33.14 },
+  { m:'24M01', px:403.64, eps:9.43, per:42.8 },
+  { m:'24M02', px:489.09, eps:9.88, per:49.5 },
+  { m:'24M03', px:620.91, eps:10.34, per:60.05 },
+  { m:'24M04', px:770, eps:10.4, per:74.04 },
+  { m:'24M05', px:649.09, eps:10.45, per:62.11 },
+  { m:'24M06', px:859.09, eps:10.52, per:81.66 },
+  { m:'24M07', px:630.91, eps:11.06, per:57.04 },
+  { m:'24M08', px:606.36, eps:11.6, per:52.27 },
+  { m:'24M09', px:571.82, eps:12.15, per:47.06 },
+  { m:'24M10', px:498.18, eps:12.62, per:39.48 },
+  { m:'24M11', px:500, eps:13.1, per:38.17 },
+  { m:'24M12', px:511.82, eps:13.57, per:37.72 },
+  { m:'25M01', px:516.36, eps:13.85, per:37.28 },
+  { m:'25M02', px:572.73, eps:14.14, per:40.5 },
+  { m:'25M03', px:408.64, eps:14.42, per:28.34 },
+  { m:'25M04', px:382.73, eps:13.88, per:27.57 },
+  { m:'25M05', px:417.73, eps:13.34, per:31.31 },
+  { m:'25M06', px:511.82, eps:12.8, per:39.99 },
+  { m:'25M07', px:606.36, eps:12.66, per:47.9 },
+  { m:'25M08', px:588.18, eps:12.53, per:46.94 },
+  { m:'25M09', px:528.18, eps:12.39, per:42.63 },
+  { m:'25M10', px:650, eps:12.5, per:52 },
+  { m:'25M11', px:636.36, eps:12.61, per:50.46 },
+  { m:'25M12', px:695.45, eps:12.72, per:54.67 },
+  { m:'26M01', px:881.82, eps:12.89, per:68.41 },
+  { m:'26M02', px:972.73, eps:13.06, per:74.48 },
+  { m:'26M03', px:715.45, eps:13.24, per:54.04 },
+  { m:'26M04', px:807.27, eps:13.24, per:60.97 },
+  { m:'26M05', px:794.55, eps:13.24, per:60.01 },
+  { m:'26M06', px:705.45, eps:13.24, per:53.28 },
+  { m:'26M07', px:640.91, eps:13.89, per:46.14 },
+  { m:'26M08', px:729, eps:13.89, per:52.48 },
+  { m:'26M09', px:693, eps:13.89, per:49.89 },
+  { m:'26M10', px:551, eps:15.3, per:36.01 },
+  { m:'26M11', px:532, eps:15.3, per:34.77 },
 ];
 
-const TTM_EPS = 15.28; // 26Q2 最新
+const TTM_EPS = 15.3; // 26Q3 最新
 
 // Build EPS table
 window.addEventListener('DOMContentLoaded', () => {
   const tbody = document.getElementById('eps-table-body');
   [...DATA].reverse().forEach(d => {
     const e = d.eps;
-    const highlight = (d.m === '26M06' || d.m === '26M07' || d.m === '26M08') ? 'background:#0f2a1e;' : '';
+    const highlight = (d.m === '26M09' || d.m === '26M10' || d.m === '26M11') ? 'background:#0f2a1e;' : '';
     tbody.innerHTML += `<tr style="${highlight}">
       <td>${d.m}</td>
       <td>${d.px.toLocaleString()}</td>
@@ -444,7 +454,7 @@ async function fetchLivePrice() {
         el.style.color = per > 62 ? '#ef4444' : per > 48 ? '#eab308' : '#22c55e';
       }
       const noteEl = document.getElementById('fund-pe-note');
-      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 15.28';
+      if (noteEl) noteEl.textContent = '股價 ' + price.toLocaleString() + ' ｜ TTM EPS 15.3';
 
       // Summary
       const sp = document.getElementById('summary-price');
@@ -453,9 +463,9 @@ async function fetchLivePrice() {
       if (perEl) perEl.textContent = per + 'x';
       const sb = document.getElementById('summary-badge');
       if (sb) {
-        if (price < 535)      { sb.textContent='低估帶'; sb.className='badge badge-buy'; }
-        else if (price < 733) { sb.textContent='便宜～合理'; sb.className='badge badge-buy'; }
-        else if (price < 947) { sb.textContent='合理偏貴'; sb.className='badge badge-watch'; }
+        if (price < 536)      { sb.textContent='低估帶'; sb.className='badge badge-buy'; }
+        else if (price < 734) { sb.textContent='便宜～合理'; sb.className='badge badge-buy'; }
+        else if (price < 949) { sb.textContent='合理偏貴'; sb.className='badge badge-watch'; }
         else                  { sb.textContent='昂貴區'; sb.className='badge badge-avoid'; }
       }
     }

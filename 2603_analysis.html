@@ -70,6 +70,12 @@
   .moat-row { display: flex; align-items: flex-start; gap: 8px; padding: 5px 0; border-bottom: 1px solid #1a2030; font-size: 12px; }
   .moat-row:last-child { border-bottom: none; }
   .moat-icon { flex-shrink: 0; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -78,7 +84,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🚢 長榮 (2603) — 2026 股價推算分析</h1>
-<p class="subtitle">正常化 EPS 估值 ✦ 三情境試算 ✦ 貨櫃航運強景氣循環股 ✦ 更新時間：2026年10月20日</p>
+<p class="subtitle">正常化 EPS 估值 ✦ 三情境試算 ✦ 貨櫃航運強景氣循環股 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 254.5 元），最新財報 <b>26Q3</b>（單季 EPS 21.53、TTM 36.72）。估值帶維持 <b>126 / 189 / 252</b>。貨櫃航運強循環股，維持正常化 EPS 31.5 × 4／6／8x。26Q3 單季 21.53（+190%）觸發檢核，TTM 36.72 僅供顯示即時 PER。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -483,7 +490,7 @@ function switchTab(id, btn) {
 }
 
 // ══ 估值常數 ══
-const TTM_EPS   = 25.23;   // 26Q2 TTM（僅供顯示即時 PER，不作估值基準）
+const TTM_EPS   = 36.72;   // 26Q3 TTM（僅供顯示即時 PER，不作估值基準）
 const NORM_EPS  = 31.5;    // 正常化 EPS：2023–2025 後泡沫三年中位數（股本還原，最新股數 21.6382 億股）
 const CHEAP     = 126;     // 31.5 × 4x
 const FAIR      = 189;     // 31.5 × 6x
@@ -530,6 +537,8 @@ const data = [
   { m:'26M07', px:204,   eps:25.23, per:8.09 },
   { m:'26M08', px:233.5, eps:25.23, per:9.25 },
   { m:'26M09', px:239.5, eps:25.23, per:9.49 },
+  { m:'26M10', px:271.5, eps:36.72, per:7.39 },
+  { m:'26M11', px:254.5, eps:36.72, per:6.93 },
 ];
 
 const labels = data.map(d => d.m);
@@ -709,7 +718,7 @@ async function updateLive() {
     const pe = document.getElementById('fund-pe');
     pe.textContent = ttmPE + 'x';
     pe.style.color = ttmPE > 12 ? '#ef4444' : ttmPE > 8 ? '#eab308' : '#22c55e';
-    document.getElementById('fund-pe-note').textContent = `TTM EPS 25.23 元（26Q2）｜股價 ${price.toLocaleString()}`;
+    document.getElementById('fund-pe-note').textContent = `TTM EPS 36.72 元（26Q2）｜股價 ${price.toLocaleString()}`;
 
     const npe = document.getElementById('fund-npe');
     npe.textContent = normPE + 'x';

@@ -68,6 +68,12 @@
   .moat-row { display: flex; align-items: flex-start; gap: 8px; padding: 5px 0; border-bottom: 1px solid #1a2030; font-size: 12px; }
   .moat-row:last-child { border-bottom: none; }
   .moat-icon { flex-shrink: 0; }
+  .band-update {
+    background: #1b2030; border-left: 3px solid #3b82f6; border-radius: 8px;
+    padding: 12px 16px; margin: 0 0 18px; font-size: 13px; line-height: 1.75; color: #94a3b8;
+  }
+  .band-update b { color: #e2e8f0; }
+  .band-update .tag { color: #7db8f7; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -76,7 +82,8 @@
   <a href="index.html" style="color:#64748b;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border:1px solid #334155;border-radius:8px;transition:all 0.2s;" onmouseover="this.style.color='#e2e8f0';this.style.borderColor='#64748b'" onmouseout="this.style.color='#64748b';this.style.borderColor='#334155'">← 返回總覽</a>
 </div>
 <h1>🔆 中美晶 (5483) — 2026 股價推算分析</h1>
-<p class="subtitle">正常化 EPS 估值 ✦ 三情境試算 ✦ 環球晶母公司／控股折價 ✦ 矽晶圓景氣循環股 ✦ 更新時間：2026年10月18日</p>
+<p class="subtitle">正常化 EPS 估值 ✦ 三情境試算 ✦ 環球晶母公司／控股折價 ✦ 矽晶圓景氣循環股 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 149 元），最新財報 <b>26Q3</b>（單季 EPS 1.58、TTM 9.24）。估值帶維持 <b>99 / 154 / 220</b>。矽晶圓循環股，維持正常化 EPS 11.0 × 9／14／20x；26Q3 單季 1.58（較 26Q2 −50%）觸發檢核，TTM 9.24 僅供顯示即時 PER。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -459,7 +466,7 @@ function switchTab(id, btn) {
 }
 
 // ══ 估值常數 ══
-const TTM_EPS   = 9.37;    // 26Q2 TTM（含一次性業外，僅供顯示即時 PER）
+const TTM_EPS   = 9.24;    // 26Q3 TTM（含一次性業外，僅供顯示即時 PER）
 const NORM_EPS  = 11.0;    // 正常化 EPS：2021–2025 股本調整後年度 EPS 平均
 const CHEAP     = 99;      // 11.0 × 9x
 const FAIR      = 154;     // 11.0 × 14x
@@ -505,6 +512,8 @@ const data = [
   { m:'26M07', px:157,   eps:9.37,  per:16.76 },
   { m:'26M08', px:178,   eps:9.37,  per:19.00 },
   { m:'26M09', px:207.5, eps:9.37,  per:22.14 },
+  { m:'26M10', px:174, eps:9.24, per:18.83 },
+  { m:'26M11', px:149, eps:9.24, per:16.13 },
 ];
 
 const labels = data.map(d => d.m);
@@ -641,7 +650,7 @@ new Chart(ctx2, {
 // ══ EPS 表格 ══
 const tbody = document.getElementById('eps-table-body');
 data.forEach(d => {
-  const rowClass = d.m >= '26M06' ? ' class="highlight"' : '';
+  const rowClass = d.m >= '26M10' ? ' class="highlight"' : '';
   const priceColor = d.px > d.eps * 20 ? 'color:#ef4444' : d.px < d.eps * 9 ? 'color:#22c55e' : 'color:#e2e8f0';
   tbody.innerHTML += `<tr${rowClass}><td>${d.m}</td><td style="${priceColor}">${d.px}</td><td>${(d.eps * 10).toFixed(1)}</td><td>${d.eps.toFixed(2)}</td><td>${d.per.toFixed(2)}</td><td>${(d.eps * 9).toFixed(1)}</td><td>${(d.eps * 14).toFixed(1)}</td><td>${(d.eps * 20).toFixed(1)}</td></tr>`;
 });
