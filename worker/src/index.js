@@ -57,7 +57,10 @@ async function getSessionAccount(request, env) {
 
 // ── LINE 推播 ────────────────────────────────────────────
 async function linePush(env, lineUserId, text) {
-  if (!env.LINE_CHANNEL_ACCESS_TOKEN || !lineUserId) return false;
+  if (!env.LINE_CHANNEL_ACCESS_TOKEN || !lineUserId) {
+    console.log('LINE push skipped: missing token or userId');
+    return false;
+  }
   const res = await fetch('https://api.line.me/v2/bot/message/push', {
     method: 'POST',
     headers: {
@@ -66,7 +69,25 @@ async function linePush(env, lineUserId, text) {
     },
     body: JSON.stringify({ to: lineUserId, messages: [{ type: 'text', text }] }),
   });
+  if (!res.ok) console.log('LINE push failed: HTTP ' + res.status + ' ' + (await res.text().catch(() => '')).slice(0, 300));
   return res.ok;
+}
+
+// ── 抓即時股價 ───────────────────────────────────────────
+// 同帳號 workers.dev 之間直接 fetch 會被 Cloudflare 擋下，
+// 所以優先走 service binding（wrangler.toml 的 PRICE），沒有綁定才用公開網址。
+async function fetchPrice(env, id) {
+  const res = env.PRICE
+    ? await env.PRICE.fetch('https://taiwan-stock-price/?id=' + encodeURIComponent(id), { cache: 'no-cache' })
+    : await fetch(PRICE_API + encodeURIComponent(id), { cache: 'no-cache' });
+  const text = await res.text();
+  let data;
+  try { data = JSON.parse(text); } catch (e) {
+    throw new Error('HTTP ' + res.status + ' 非 JSON 回應：' + text.slice(0, 120));
+  }
+  const px = parseFloat(data.price);
+  if (!(px > 0)) throw new Error('HTTP ' + res.status + ' 無有效股價：' + text.slice(0, 120));
+  return px;
 }
 
 // ── API 路由 ─────────────────────────────────────────────
@@ -160,7 +181,14 @@ async function handleRequest(request, env) {
     const p = raw ? JSON.parse(raw) : null;
     const lineUserId = p && p.alerts && p.alerts.lineUserId;
     if (!lineUserId) return json({ error: '尚未設定 LINE User ID，請先儲存' }, 400);
-    const ok = await linePush(env, lineUserId, '📈 測試通知成功！\n台股到價提醒已就緒，之後股價觸及你設定的提醒條件（便宜/合理/昂貴價 X% 內或自訂目標價）時會通知你。');
+    // 順便測試排程用的抓價路徑，確認到價檢查拿得到股價
+    const ids = [...(p.holdings || []).map(h => h.id), ...(p.watchlist || [])];
+    let priceLine = '（清單中沒有股票，略過股價測試）';
+    if (ids.length) {
+      try { priceLine = '✅ 股價連線正常：' + ids[0] + ' 現價 ' + (await fetchPrice(env, ids[0])); }
+      catch (e) { priceLine = '⚠️ 股價連線失敗：' + e.message; console.log('test-line price fetch failed: ' + e.message); }
+    }
+    const ok = await linePush(env, lineUserId, '📈 測試通知成功！\n台股到價提醒已就緒，之後股價觸及你設定的提醒條件（便宜/合理/昂貴價 X% 內或自訂目標價）時會通知你。\n\n' + priceLine);
     return json(ok ? { ok: true } : { error: 'LINE 推播失敗，請確認 Channel Token 與 User ID' }, ok ? 200 : 500);
   }
 
@@ -182,7 +210,7 @@ function normAlertPart(v, defOn, defPct) {
 async function checkAlerts(env) {
   // 1. 取估值表
   const valRes = await fetch(VALUATIONS_URL, { cf: { cacheTtl: 300 } });
-  if (!valRes.ok) return;
+  if (!valRes.ok) { console.log('valuations fetch failed: HTTP ' + valRes.status); return; }
   const valuations = {};
   for (const s of (await valRes.json()).stocks) valuations[s.id] = s;
 
@@ -206,17 +234,17 @@ async function checkAlerts(env) {
   const prices = {};
   for (const id of stockIds) {
     try {
-      const res = await fetch(PRICE_API + id, { cache: 'no-cache' });
-      const data = JSON.parse(await res.text());
-      const px = parseFloat(data.price);
-      if (px > 0) prices[id] = px;
-    } catch (e) { /* 單檔失敗跳過 */ }
+      prices[id] = await fetchPrice(env, id);
+    } catch (e) {
+      console.log('price fetch failed for ' + id + ': ' + e.message); // 單檔失敗跳過
+    }
     await new Promise(r => setTimeout(r, 300));
   }
 
   // 4. 依每檔的提醒設定判斷條件、去重（只在條件「新成立」時通知）、推播
   for (const { acct, p, ids } of users) {
     const msgs = [];
+    const stateWrites = []; // 推播成功（或沒有要推播的）才寫入，失敗下次會重試
     const perStock = p.alerts.perStock || {};
     for (const id of ids) {
       const px = prices[id];
@@ -260,7 +288,7 @@ async function checkAlerts(env) {
 
       const newly = active.filter(c => prev.indexOf(c) < 0);
       if (newly.length || active.length !== prev.length) {
-        await env.KV.put(stateKey, JSON.stringify(active), { expirationTtl: 60 * 60 * 24 * 90 });
+        stateWrites.push([stateKey, JSON.stringify(active)]);
       }
       for (const c of newly) {
         if (c === 'exp')   msgs.push('🔴 ' + name + '（' + id + '）現價 ' + px + (cfg.exp.pct > 0
@@ -276,8 +304,12 @@ async function checkAlerts(env) {
         if (c === 'below') msgs.push('📉 ' + name + '（' + id + '）現價 ' + px + ' 已跌到你設定的目標價 ' + cfg.below + ' 以下。');
       }
     }
+    let pushed = true;
     if (msgs.length) {
-      await linePush(env, p.alerts.lineUserId, '📊 台股到價提醒\n\n' + msgs.join('\n\n'));
+      pushed = await linePush(env, p.alerts.lineUserId, '📊 台股到價提醒\n\n' + msgs.join('\n\n'));
+    }
+    if (pushed) {
+      for (const [k, v] of stateWrites) await env.KV.put(k, v, { expirationTtl: 60 * 60 * 24 * 90 });
     }
   }
 }

@@ -3,8 +3,14 @@ main = "src/index.js"
 compatibility_date = "2026-07-01"
 
 # 台北交易時段 09:00–13:30（UTC 01:00–05:30）每 30 分鐘檢查一次到價，僅平日
+# 注意：Cloudflare cron 的星期 1 = 星期日，所以用 MON-FRI，不要寫 1-5
 [triggers]
-crons = ["*/30 1-5 * * 1-5"]
+crons = ["*/30 1-5 * * MON-FRI"]
+
+# 用 service binding 呼叫股價 Worker（同帳號 workers.dev 之間直接 fetch 會被擋）
+[[services]]
+binding = "PRICE"
+service = "taiwan-stock-price"
 
 [[kv_namespaces]]
 binding = "KV"
