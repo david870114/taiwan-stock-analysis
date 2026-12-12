@@ -60,7 +60,7 @@
 
 <h1>⚙️ 聯電 (2303) — 2026 股價推算分析</h1>
 <p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
-<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 91.6 元），最新財報 <b>26Q3</b>（單季 EPS 1.32、TTM 6.8）。估值帶維持 <b>80 / 120 / 214</b>。26Q2 單季 EPS 1.29→3.39（+163%）、26Q3 回落至 1.32（−61%），兩度觸發循環股檢核，估值帶維持 26Q2 基準（TTM 6.67 × 12／18／32x）；26Q3 TTM 6.80 與原基準幾乎相同。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 91.6 元），最新財報 <b>26Q3</b>（單季 EPS 1.32、TTM 6.8）。估值帶維持 <b>80 / 120 / 214</b>。26Q2 單季 EPS 1.29→3.39（+163%）、26Q3 回落至 1.32（−61%），兩度觸發循環股檢核，估值帶維持 26Q2 基準（TTM 6.67 × 12／18／32x）；26Q3 TTM 6.80 與原基準幾乎相同。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方敘述文字已同步改寫為 26Q3 財報＋11 月收盤基準。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -75,38 +75,38 @@
   <div class="current-price-badge">
     <span style="color:#94a3b8;font-size:12px;">目前股價（即時）</span>
     <span style="color:#3b82f6;font-size:20px;font-weight:800;" id="live-price">載入中…</span>
-    <span id="live-per" style="color:#eab308;font-size:12px;">PER ≈ 22.1x（TTM EPS 6.67元）合理偏高</span>
+    <span id="live-per" style="color:#eab308;font-size:12px;">PER ≈ 13.5x（11 月收盤 91.6 ÷ TTM EPS 6.80元）介於便宜與合理之間</span>
   </div>
   <canvas id="riverChart" height="340"></canvas>
-  <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">* 26M06（26Q2）為實際 TTM 6.67元；河流帶代表不同本益比倍數估值</p>
+  <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">* 26M10 起為 26Q3 實際 TTM 6.80元；估值帶仍以 26Q2 TTM 6.67 為基準（26Q2 含一次性收益）</p>
 </div>
 
 <!-- TAB 2: 三情境 -->
 <div id="tab-scenario" class="panel">
   <div class="grid2">
-    <div class="card"><h3>2025 全年 EPS（實際）</h3><div class="val blue">3.34 元</div><div class="note">YoY -12% ｜ 2024年: 3.80元，底部確立</div></div>
-    <div class="card"><h3>2026 Q2 EPS（最新季末）</h3><div class="val green">TTM 6.67 元</div><div class="note">Q2 單季 3.39元 YoY +377%｜前季 TTM 4.01</div></div>
+    <div class="card"><h3>2025 全年 EPS（實際）</h3><div class="val blue">3.34 元</div><div class="note">YoY -12% ｜ 2026 前三季 6.00 元（YoY +137%）</div></div>
+    <div class="card"><h3>2026 Q3 EPS（最新季末）</h3><div class="val green">TTM 6.80 元</div><div class="note">Q3 單季 1.32元 YoY +10%｜26Q2 的 3.39 元含業外一次性收益</div></div>
   </div>
-  <div class="section-title">2026 全年三情境 EPS 與股價推算（基於 26Q2 TTM EPS 6.67）</div>
+  <div class="section-title">三情境 EPS 與股價推算（估值帶基準 26Q2 TTM 6.67；26Q3 TTM 6.80；11 月收盤 91.6）</div>
   <div class="scenario-grid">
     <div class="scenario-card bear">
       <div class="sc-label">🐻 悲觀</div>
-      <div class="sc-price red">72–96</div>
-      <div class="sc-detail">EPS 6.0元<br>PER 12–16x<br>22nm需求走弱<br>景氣二次回落</div>
+      <div class="sc-price red">54–72</div>
+      <div class="sc-detail">EPS 4.5元（扣除一次性的本業 TTM）<br>PER 12–16x<br>一次性收益不再<br>成熟製程價格競爭</div>
     </div>
     <div class="scenario-card base">
       <div class="sc-label">⚖️ 基本</div>
-      <div class="sc-price green">126–168</div>
-      <div class="sc-detail">EPS 7.0元<br>PER 18–24x<br>22nm穩健成長<br>H2漲價落地</div>
+      <div class="sc-price green">108–144</div>
+      <div class="sc-detail">EPS 6.0元（本業成長＋漲價）<br>PER 18–24x<br>毛利率站穩 34%<br>新加坡廠貢獻</div>
     </div>
     <div class="scenario-card bull">
       <div class="sc-label">🚀 樂觀</div>
-      <div class="sc-price" style="color:#60a5fa;">204–255</div>
-      <div class="sc-detail">EPS 8.5元<br>PER 24–30x<br>新加坡廠超預期<br>12nm/Intel提前</div>
+      <div class="sc-price" style="color:#60a5fa;">168–210</div>
+      <div class="sc-detail">EPS 7.0元<br>PER 24–30x<br>新加坡廠超預期<br>12nm/Intel提前</div>
     </div>
   </div>
   <div class="buy-signal">
-    <h3>💰 2026 分批建倉買點建議</h3>
+    <h3>💰 分批建倉買點建議（11 月收盤 91.6 已落在第一批區間）</h3>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第一批（40%）</span>
       <span style="color:#fde68a;font-size:14px;font-weight:700;">80–107 元</span>
@@ -135,7 +135,7 @@
   <canvas id="epsChart" height="300"></canvas>
   <div class="grid2">
     <div class="card"><h3>2022 峰值 EPS</h3><div class="val red">7.09 元</div><div class="note">半導體超級循環高點，2025底部3.34元</div></div>
-    <div class="card"><h3>TTM EPS（2026Q2）</h3><div class="val green">6.67 元</div><div class="note">Q2 單季 3.39 元 +377% YoY，需確認是否含一次性收益</div></div>
+    <div class="card"><h3>TTM EPS（2026Q3）</h3><div class="val green">6.80 元</div><div class="note">Q3 單季回到 1.32 元，證實 Q2 含約 2.3 元一次性業外；本業 TTM 約 4.5 元</div></div>
   </div>
 </div>
 
@@ -144,22 +144,24 @@
 
   <div class="section-title">📊 公司營運</div>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;">
-    <div class="card"><h3>毛利率（2026Q1）</h3><div class="val yellow">29.2%</div><div class="note">YoY +2.5ppt，Q2指引≈30%</div></div>
-    <div class="card"><h3>產能利用率（Q1）</h3><div class="val green">79%</div><div class="note">QoQ +3ppt，Q2指引低80%s</div></div>
-    <div class="card"><h3>22nm佔比（Q1）</h3><div class="val green">14%</div><div class="note">歷史新高，年底50+客戶</div></div>
+    <div class="card"><h3>毛利率（2026Q3）</h3><div class="val yellow">34.0%</div><div class="note">YoY +4.2ppt，連三季走高（29.2→32.5→34.0）</div></div>
+    <div class="card"><h3>營業利益率（Q3）</h3><div class="val green">25.1%</div><div class="note">Q1 18.5% → Q2 21.8% → Q3 25.1%</div></div>
+    <div class="card"><h3>營收成長（Q3）</h3><div class="val green">+25.6%</div><div class="note">Q3 營收 742 億；11 月單月 249.5 億、YoY +17.5%</div></div>
   </div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:14px;margin-bottom:14px;">
     <div style="font-size:12px;font-weight:700;color:#cbd5e1;margin-bottom:10px;">毛利率 / 利用率 / EPS 趨勢</div>
     <table style="margin:0;">
       <thead>
-        <tr><th>期間</th><th style="text-align:right;">毛利率</th><th style="text-align:right;">利用率</th><th style="text-align:right;">EPS</th></tr>
+        <tr><th>期間</th><th style="text-align:right;">毛利率</th><th style="text-align:right;">營益率</th><th style="text-align:right;">EPS</th></tr>
       </thead>
       <tbody>
         <tr><td>2023 全年</td><td style="text-align:right;">~34%</td><td style="text-align:right;">60–70%</td><td style="text-align:right;color:#eab308;">4.93</td></tr>
         <tr><td>2024 全年</td><td style="text-align:right;">~28%</td><td style="text-align:right;">65–72%</td><td style="text-align:right;color:#eab308;">3.80</td></tr>
-        <tr><td>2025 Q3</td><td style="text-align:right;">27.5%</td><td style="text-align:right;">76%</td><td style="text-align:right;color:#22c55e;">1.20</td></tr>
-        <tr><td>2025 Q4</td><td style="text-align:right;">28.1%</td><td style="text-align:right;">76%</td><td style="text-align:right;color:#22c55e;">0.81</td></tr>
-        <tr style="background:#0f2a1e;"><td><strong>2026 Q1★</strong></td><td style="text-align:right;color:#22c55e;"><strong>29.2% ↑</strong></td><td style="text-align:right;color:#22c55e;"><strong>79% ↑</strong></td><td style="text-align:right;color:#22c55e;"><strong>1.29</strong></td></tr>
+        <tr><td>2025 Q3</td><td style="text-align:right;color:#22c55e;">29.8%</td><td style="text-align:right;">18.8%</td><td style="text-align:right;color:#22c55e;">1.20</td></tr>
+        <tr><td>2025 Q4</td><td style="text-align:right;color:#22c55e;">30.7%</td><td style="text-align:right;">19.8%</td><td style="text-align:right;color:#22c55e;">0.80</td></tr>
+        <tr><td>2026 Q1</td><td style="text-align:right;color:#22c55e;">29.2%</td><td style="text-align:right;">18.5%</td><td style="text-align:right;color:#22c55e;">1.29</td></tr>
+        <tr><td>2026 Q2</td><td style="text-align:right;color:#22c55e;">32.5%</td><td style="text-align:right;">21.8%</td><td style="text-align:right;color:#22c55e;">3.39（含一次性）</td></tr>
+        <tr style="background:#0f2a1e;"><td><strong>2026 Q3★</strong></td><td style="text-align:right;color:#22c55e;"><strong>34.0%</strong></td><td style="text-align:right;"><strong>25.1%</strong></td><td style="text-align:right;color:#22c55e;"><strong>1.32</strong></td></tr>
       </tbody>
     </table>
   </div>
@@ -210,8 +212,8 @@
   <div class="section-title">🌐 2026 成長動能</div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:14px;margin-bottom:14px;">
     <div style="font-size:12px;color:#94a3b8;line-height:1.8;">
-      📌 <strong style="color:#e2e8f0;">22nm 突破</strong>：佔比達14%歷史新高，年底50+客戶流片，OLED驅動IC與網路晶片主要供應。<br>
-      📌 <strong style="color:#e2e8f0;">H2 漲價</strong>：宣布對原物料/能源/物流成本「紀律性」漲價，有助下半年毛利率回升至30%+。<br>
+      📌 <strong style="color:#e2e8f0;">22nm 突破</strong>：26Q1 佔比達 14% 歷史新高，年底50+客戶流片，OLED驅動IC與網路晶片主要供應。<br>
+      📌 <strong style="color:#e2e8f0;">H2 漲價</strong>：宣布對原物料/能源/物流成本「紀律性」漲價，毛利率已由 Q1 29.2% 升至 Q3 34.0%，漲價效果確認。<br>
       📌 <strong style="color:#e2e8f0;">新加坡廠量產</strong>：Fab12i P3 H2 2026起量產，地緣分散吸引歐美敏感客戶。<br>
       📌 <strong style="color:#e2e8f0;">12nm / Intel JV</strong>：瞄準2027年末商用量產，長期進入次世代製程開啟新成長空間。
     </div>
@@ -222,22 +224,22 @@
     <div class="card" style="text-align:center;">
       <h3>TTM P/E</h3>
       <div class="val" id="fund-pe-2303" style="color:#f8fafc;">…</div>
-      <div class="note" id="fund-pe-note-2303">TTM EPS 6.67 元</div>
+      <div class="note" id="fund-pe-note-2303">TTM EPS 6.80 元</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>前瞻 P/E</h3>
-      <div class="val yellow">~19–21x</div>
-      <div class="note">2026E EPS ~7–8 元（上半年 4.68）</div>
+      <div class="val yellow">~15x</div>
+      <div class="note">2026E EPS ~7.3 元（前三季 6.00）</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>現金殖利率</h3>
-      <div class="val green">~2.4%</div>
-      <div class="note">股利 2.85元（近年均值）</div>
+      <div class="val green">~2.8%</div>
+      <div class="note">年配息 2.61 元 ÷ 11 月收盤 91.6</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>毛利率趨勢</h3>
-      <div class="val yellow">29.2%</div>
-      <div class="note">Q2指引≈30%，逐季回升</div>
+      <div class="val yellow">34.0%</div>
+      <div class="note">Q1 29.2 → Q2 32.5 → Q3 34.0，逐季回升</div>
     </div>
   </div>
   <p style="font-size:10px;color:#475569;margin-top:10px;line-height:1.6;">⚠️ 本分析僅供參考，不構成投資建議。部分數據為估算值，請以公開財報為準。</p>
@@ -249,15 +251,15 @@
   <table>
     <thead><tr><th>指標</th><th>數值</th><th>評估</th></tr></thead>
     <tbody>
-      <tr><td>目前股價（2026/9/17）</td><td style="color:#eab308;font-weight:700;">147.5 元</td><td><span class="badge badge-watch">介於合理與昂貴間</span></td></tr>
+      <tr><td>11 月收盤（2026/11/30）</td><td style="color:#22c55e;font-weight:700;">91.6 元</td><td><span class="badge badge-buy">介於便宜與合理間</span></td></tr>
       <tr><td>2025 全年 EPS</td><td style="color:#3b82f6;font-weight:700;">3.34 元（YoY -12%）</td><td><span class="badge badge-watch">底部確立</span></td></tr>
-      <tr><td>2026 Q2 EPS</td><td style="color:#22c55e;font-weight:700;">3.39 元（YoY +377%）</td><td><span class="badge badge-buy">強勁復甦</span></td></tr>
-      <tr><td>2026F EPS 推估</td><td>~7–8 元（上半年 4.68）</td><td><span class="badge badge-buy">持續上修</span></td></tr>
-      <tr><td>TTM 本益比（6.67元）</td><td style="color:#eab308;font-weight:700;">~22.1x（歷史正常值 8–16x）</td><td><span class="badge badge-avoid">顯著溢價</span></td></tr>
-      <tr><td>2026Q1 毛利率</td><td style="color:#22c55e;font-weight:700;">29.2%（Q2指引≈30%）</td><td><span class="badge badge-buy">回升中</span></td></tr>
-      <tr><td>便宜價（12x TTM）</td><td>80 元</td><td><span class="badge badge-buy">目前距便宜價 -46%</span></td></tr>
-      <tr><td>合理價（18x TTM）</td><td>120 元</td><td><span class="badge badge-watch">目前高於合理價 +23%</span></td></tr>
-      <tr><td>昂貴價（32x TTM）</td><td>214 元</td><td><span class="badge badge-avoid">目前距昂貴價 -31%</span></td></tr>
+      <tr><td>2026 Q3 EPS</td><td style="color:#22c55e;font-weight:700;">1.32 元（YoY +10%）</td><td><span class="badge badge-buy">本業穩健</span></td></tr>
+      <tr><td>2026F EPS 推估</td><td>~7.3 元（前三季 6.00，含 Q2 一次性）</td><td><span class="badge badge-buy">扣一次性約 5 元</span></td></tr>
+      <tr><td>TTM 本益比（6.80元）</td><td style="color:#22c55e;font-weight:700;">~13.5x（歷史正常值 8–16x；本業 TTM 計約 20x）</td><td><span class="badge badge-watch">帳面合理、本業偏高</span></td></tr>
+      <tr><td>2026Q3 毛利率</td><td style="color:#22c55e;font-weight:700;">34.0%（YoY +4.2ppt）</td><td><span class="badge badge-buy">回升中</span></td></tr>
+      <tr><td>便宜價（12x TTM）</td><td>80 元</td><td><span class="badge badge-buy">11 月收盤高於便宜價 +15%</span></td></tr>
+      <tr><td>合理價（18x TTM）</td><td>120 元</td><td><span class="badge badge-watch">11 月收盤低於合理價 −24%</span></td></tr>
+      <tr><td>昂貴價（32x TTM）</td><td>214 元</td><td><span class="badge badge-avoid">11 月收盤距昂貴價 −57%</span></td></tr>
       <tr><td>22nm 佔比（2026Q1）</td><td style="color:#22c55e;font-weight:700;">14%（歷史新高）</td><td><span class="badge badge-buy">核心成長引擎</span></td></tr>
     </tbody>
   </table>
@@ -266,9 +268,9 @@
     <div class="card">
       <h3>🚀 利多</h3>
       <div style="font-size:12px;line-height:1.9;color:#86efac;">
-        ✓ 2026Q2 EPS 3.39 元（+377% YoY），TTM 升至 6.67 元<br>
+        ✓ 2026Q3 毛利率 34.0%、營益率 25.1%，均為近年新高<br>
         ✓ 22nm 歷史新高 14%，年底50+客戶<br>
-        ✓ H2 2026 宣布漲價，毛利率上行<br>
+        ✓ 漲價落地，毛利率連三季走高<br>
         ✓ 新加坡廠 H2 2026 起貢獻，地緣分散<br>
         ✓ 12nm/Intel JV 長期成長新動能<br>
         ✓ OLED驅動+網路晶片需求強勁
@@ -277,7 +279,7 @@
     <div class="card">
       <h3>⚠️ 風險</h3>
       <div style="font-size:12px;line-height:1.9;color:#fca5a5;">
-        ✗ TTM PER 22x，高於歷史常態（8–16x）；Q2 暴增需確認可持續性<br>
+        ✗ 26Q2 EPS 3.39 元含一次性業外，帳面 TTM 6.80 高估本業獲利（本業約 4.5 元），帳面 PER 13.5x 偏樂觀<br>
         ✗ 成熟製程競爭，中芯28nm壓力持續<br>
         ✗ 消費性需求復甦不確定，景氣仍循環<br>
         ✗ 漲價效果需H2才能確認，前期不確定<br>

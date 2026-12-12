@@ -65,7 +65,7 @@
 </div>
 <h1>💾 南亞科技 (2408) — 2026 股價推算分析</h1>
 <p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
-<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 338.5 元），最新財報 <b>26Q3</b>（單季 EPS 25.4、TTM 52.05）。估值帶維持 <b>167 / 279 / 391</b>。記憶體循環高峰（26Q3 單季 25.40，較 26Q2 +73% 觸發檢核；TTM 52.05），估值帶維持正常化 EPS。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 338.5 元），最新財報 <b>26Q3</b>（單季 EPS 25.4、TTM 52.05）。估值帶維持 <b>167 / 279 / 391</b>。記憶體循環高峰（26Q3 單季 25.40，較 26Q2 +73% 觸發檢核；TTM 52.05），估值帶維持正常化 EPS。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方敘述文字已同步改寫為 26Q3 財報＋11 月收盤基準。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -83,34 +83,34 @@
     <span id="live-per" style="color:#94a3b8;font-size:12px;">PER計算中...</span>
   </div>
   <canvas id="riverChart" height="340"></canvas>
-  <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">⚠️ 南亞科為景氣循環股，剛從虧損轉盈（25Q4起），歷史 PER 區間僅供參考，轉盈後 PER 尚在建構中</p>
+  <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">⚠️ 南亞科為景氣循環股，25Q4 起轉盈、26Q3 TTM 已衝到 52.05 元（循環高峰），TTM PER 與 EPS 反向，估值帶以正常化 EPS 11.17 元推算</p>
 </div>
 
 <!-- TAB 2: 三情境 -->
 <div id="tab-scenario" class="panel">
   <div class="grid2">
-    <div class="card"><h3>最新 TTM EPS（26Q2）</h3><div class="val blue">27.26 元</div><div class="note">26Q1 11.17 → 26Q2 27.26（+144%，記憶體循環高峰；估值帶維持以正常化 EPS 推算）</div></div>
-    <div class="card"><h3>EPS 轉折點</h3><div class="val green">25Q4</div><div class="note">25Q4 TTM 首度轉正（EPS 2.13元）→ 26Q1 11.17元 → 26Q2 27.26元</div></div>
+      <div class="card"><h3>最新 TTM EPS（26Q3）</h3><div class="val blue">52.05 元</div><div class="note">11.17 → 27.26 → 52.05（Q3 單季 25.40 元、毛利率 85.7%；估值帶維持以正常化 EPS 推算）</div></div>
+    <div class="card"><h3>EPS 轉折點</h3><div class="val green">25Q4</div><div class="note">25Q4 TTM 首度轉正（EPS 2.13元）→ 26Q1 11.17元 → 26Q2 27.26元 → 26Q3 52.05元</div></div>
   </div>
   <div class="warn-box">
-    ⚠️ <strong>景氣循環股特別注意：</strong>南亞科長期虧損後剛轉盈，EPS 是否能持續高速增長仍有不確定性。PER 在轉盈初期通常偏高（市場給予復甦溢價），建議以「EPS × 合理復甦 PER」估值，而非歷史 PER 均值（歷史多為虧損無意義）。
+    ⚠️ <strong>景氣循環股特別注意：</strong>南亞科長期虧損後剛轉盈，EPS 是否能持續高速增長仍有不確定性。PER 在轉盈初期通常偏高（市場給予復甦溢價），建議以「正常化 EPS × 合理 PER」估值，而非用高峰 TTM EPS 外推。11 月收盤 338.5 元的 TTM PER 只有 6.5x，看似便宜，以正常化 EPS 計卻是 30x。
   </div>
-  <div class="section-title">2026 全年三情境 EPS 與股價推算</div>
+  <div class="section-title">三情境推算（26Q3 TTM 52.05；11 月收盤 338.5）</div>
   <div class="scenario-grid">
     <div class="scenario-card bear">
       <div class="sc-label">🐻 悲觀</div>
-      <div class="sc-price red">240–340</div>
-      <div class="sc-detail">2026E EPS 30–34元<br>PER 8–10x（高峰折價）<br>DRAM價格回落<br>AI需求低於預期</div>
+      <div class="sc-price red">170–280</div>
+      <div class="sc-detail">正常化 EPS 11.17元<br>PER 15–25x（循環回落）<br>DRAM價格回落<br>AI需求低於預期</div>
     </div>
     <div class="scenario-card base">
       <div class="sc-label">⚖️ 基本</div>
-      <div class="sc-price green">380–585</div>
-      <div class="sc-detail">2026E EPS 38–45元<br>PER 10–13x<br>DRAM持穩<br>HBM比重提升</div>
+      <div class="sc-price green">280–390</div>
+      <div class="sc-detail">P/B 2.4–3.3x（BVPS 119）<br>正常化 PER 25–35x<br>DRAM持穩<br>高峰延續至 2027</div>
     </div>
     <div class="scenario-card bull">
       <div class="sc-label">🚀 樂觀</div>
-      <div class="sc-price" style="color:#60a5fa;">600–900</div>
-      <div class="sc-detail">2026E EPS 50–60元<br>PER 12–15x<br>HBM大幅放量<br>AI記憶體爆發</div>
+      <div class="sc-price" style="color:#60a5fa;">450–600</div>
+      <div class="sc-detail">2026E EPS 約 75元<br>PER 6–8x（高峰折價）<br>HBM大幅放量<br>AI記憶體爆發</div>
     </div>
   </div>
   <div class="buy-signal">
@@ -128,7 +128,7 @@
     <div class="buy-row">
       <span style="font-size:12px;">🔴 謹慎觀察</span>
       <span style="font-size:13px;font-weight:700;color:#ef4444;">391 以上</span>
-      <span class="badge badge-avoid">昂貴價（35x）；9/17 現價 488 元</span>
+      <span class="badge badge-avoid">昂貴價（35x）；11 月收盤 338.5 元介於合理與昂貴之間</span>
     </div>
   </div>
   <p style="font-size:11px;color:#475569;margin-top:10px;">⚠️ 本分析僅供參考，不構成投資建議</p>
@@ -154,21 +154,23 @@
 <div id="tab-fundamental" class="panel">
   <div class="section-title">1. 公司營運</div>
   <div class="grid3">
-    <div class="card"><h3>2025 全年營收</h3><div class="val blue">約 820億元</div><div class="note">YoY +35%（DRAM 景氣復甦）</div></div>
-    <div class="card"><h3>26Q1 單季營收</h3><div class="val green">約 340億元</div><div class="note">QoQ大幅成長，AI需求帶動</div></div>
-    <div class="card"><h3>毛利率趨勢</h3><div class="val yellow">約 35–40%</div><div class="note">26Q1 估，較 25H1 虧損期大幅改善</div></div>
+      <div class="card"><h3>26Q3 單季營收</h3><div class="val blue">1,336 億元</div><div class="note">YoY +612%；11 月單月 473 億、YoY +365%</div></div>
+      <div class="card"><h3>26Q3 單季 EPS</h3><div class="val green">25.40 元</div><div class="note">前三季合計 48.47 元</div></div>
+      <div class="card"><h3>毛利率（26Q3）</h3><div class="val yellow">85.7%</div><div class="note">營益率 80.0%；25Q2 毛利率 −20.6%</div></div>
   </div>
-  <div class="section-title" style="margin-top:16px;">近期財報趨勢（依財報推估）</div>
+  <div class="section-title" style="margin-top:16px;">近期財報趨勢（FinMind 逐季財報）</div>
   <table>
-    <thead><tr><th>期間</th><th>營收 YoY</th><th>毛利率（估）</th><th>TTM EPS</th><th>狀態</th></tr></thead>
+    <thead><tr><th>期間</th><th>營收 YoY</th><th>單季毛利率</th><th>TTM EPS</th><th>狀態</th></tr></thead>
     <tbody>
       <tr><td>23Q2–24Q2</td><td>-20~-30%</td><td>負毛利</td><td>-0.31 ~ -2.40</td><td><span class="badge badge-avoid">持續虧損</span></td></tr>
       <tr><td>25Q1–25Q3</td><td>+10~+20%</td><td>低個位數%</td><td>-1.96 ~ -2.94</td><td><span class="badge badge-avoid">仍虧損</span></td></tr>
-      <tr><td>25Q4</td><td>+40%+</td><td>估 20–25%</td><td>2.13</td><td><span class="badge badge-watch">轉盈</span></td></tr>
-      <tr style="background:#0f2a1e;"><td><strong>26Q1</strong></td><td><strong>+80%+</strong></td><td><strong>估 35–40%</strong></td><td><strong>11.17</strong></td><td><span class="badge badge-buy">大幅成長</span></td></tr>
+              <tr><td>25Q4</td><td>+358%</td><td>49.0%</td><td>2.13</td><td><span class="badge badge-watch">轉盈</span></td></tr>
+              <tr><td>26Q1</td><td>+583%</td><td>67.9%</td><td>11.17</td><td><span class="badge badge-buy">正常化錨</span></td></tr>
+        <tr><td>26Q2</td><td>+684%</td><td>79.5%</td><td>27.26</td><td><span class="badge badge-buy">大幅成長</span></td></tr>
+        <tr style="background:#0f2a1e;"><td><strong>26Q3</strong></td><td><strong>+612%</strong></td><td><strong>85.7%</strong></td><td><strong>52.05</strong></td><td><span class="badge badge-watch">循環高峰</span></td></tr>
     </tbody>
   </table>
-  <p style="font-size:11px;color:#64748b;margin-top:8px;">* 毛利率數字為依財報推估，非精確官方數字</p>
+  <p style="font-size:11px;color:#64748b;margin-top:8px;">* 25Q4 起為 FinMind 逐季財報實際值；之前列為區間描述</p>
 
   <div class="section-title" style="margin-top:20px;">2. 商業模式</div>
   <div class="grid2">
@@ -220,27 +222,27 @@
     <div class="card">
       <h3>本益比 P/E（即時）</h3>
       <div class="val" id="fund-pe" style="color:#eab308;">計算中</div>
-      <div class="note" id="fund-pe-note">TTM EPS = 27.26元（26Q2）</div>
+      <div class="note" id="fund-pe-note">TTM EPS = 52.05元（26Q3）</div>
     </div>
     <div class="card">
       <h3>前瞻 P/E（2026E）</h3>
-      <div class="val yellow">15–25x</div>
-      <div class="note">2026E EPS 估 12–18元（法人區間）</div>
+      <div class="val yellow">~4.5x</div>
+      <div class="note">2026E EPS 約 75 元（前三季 48.47 元）；高峰 EPS，參考性低</div>
     </div>
     <div class="card">
       <h3>股價淨值比 P/B</h3>
-      <div class="val blue">約 3–4x</div>
-      <div class="note">依財報推估，轉盈後 P/B 快速上升</div>
+      <div class="val blue">約 2.8x</div>
+      <div class="note">26Q3 BVPS 118.99 元</div>
     </div>
     <div class="card">
       <h3>ROE</h3>
-      <div class="val green">約 15–20%</div>
-      <div class="note">26Q1 年化估，較虧損期大幅改善</div>
+      <div class="val green">約 85%</div>
+      <div class="note">26Q3 單季年化</div>
     </div>
   </div>
   <div style="background:#1e2535;border-radius:10px;padding:14px;margin-top:14px;">
     <p style="font-size:12px;color:#94a3b8;line-height:1.8;">
-      <strong style="color:#e2e8f0;">估值解讀：</strong>南亞科屬景氣循環股，剛從長達 2 年的虧損期（23Q2–25Q3）翻身轉盈。26Q2 TTM EPS 跳升至 27.26 元（單季 14.66 元），9/17 股價 488 元（8月收 543 元，單月 +50.6%）換算 TTM PER 約 18x；但依循環股檢核規則，估值帶<strong>維持以 26Q1 EPS 11.17 元推算（167 / 279 / 391 元）</strong>，現價約為昂貴價 1.25 倍。DRAM 景氣高峰時 PER 看似偏低，屬典型循環股陷阱。投資人需注意：DRAM 屬高度景氣循環產業，EPS 可在短期內大幅波動；建議搭配 DRAM 現貨報價趨勢一同判斷進出時機，單純依 PER 估值可能失真。
+      <strong style="color:#e2e8f0;">估值解讀：</strong>南亞科屬景氣循環股，剛從長達 2 年的虧損期（23Q2–25Q3）翻身轉盈。26Q3 TTM EPS 再升至 52.05 元（單季 25.40 元），11 月收盤 338.5 元（8 月高點 543 元後連三月下跌）換算 TTM PER 僅 6.5x；但依循環股檢核規則，估值帶<strong>維持以 26Q1 EPS 11.17 元推算（167 / 279 / 391 元）</strong>，11 月收盤高於合理價 21%、低於昂貴價 13%。DRAM 景氣高峰時 PER 看似偏低，屬典型循環股陷阱。投資人需注意：DRAM 屬高度景氣循環產業，EPS 可在短期內大幅波動；建議搭配 DRAM 現貨報價趨勢一同判斷進出時機，單純依 PER 估值可能失真。
     </p>
   </div>
   <p style="font-size:11px;color:#475569;margin-top:12px;">⚠️ 本分析僅供參考，不構成投資建議</p>
@@ -253,8 +255,8 @@
     <div style="font-size:12px;line-height:2;color:#cbd5e1;margin-top:10px;">
       <p><strong style="color:#3b82f6;">公司定位：</strong>台灣最大 DRAM 廠，台塑集團旗下，全球市占約 4–5%</p>
       <p><strong style="color:#3b82f6;">股性：</strong>景氣循環股，EPS 隨 DRAM 景氣大起大落，2023–2025Q3 長期虧損</p>
-      <p><strong style="color:#22c55e;">轉折點：</strong>25Q4 TTM EPS 轉正（2.13元），26Q1 跳升至 11.17元，26Q2 再升至 27.26元（記憶體循環高峰）</p>
-      <p><strong style="color:#eab308;">PER 估值：</strong>9/17 股價 488 元，TTM PER 約 18x；以正常化 EPS 11.17 元計則約 44x</p>
+      <p><strong style="color:#22c55e;">轉折點：</strong>25Q4 TTM EPS 轉正（2.13元），26Q1 跳升至 11.17元，26Q2 27.26元、26Q3 52.05元（記憶體循環高峰）</p>
+      <p><strong style="color:#eab308;">PER 估值：</strong>11 月收盤 338.5 元，TTM PER 約 6.5x；以正常化 EPS 11.17 元計則約 30x</p>
       <p><strong style="color:#eab308;">估值帶（總覽/到價通知）：</strong>便宜 167 / 合理 279 / 昂貴 391 元（EPS 11.17 × 15 / 25 / 35x，循環高峰不上調）</p>
       <p><strong style="color:#ef4444;">主要風險：</strong>DRAM 景氣反轉、三星/海力士擴產、HBM 研發進度落後</p>
       <p><strong style="color:#ef4444;">注意事項：</strong>景氣循環股在 EPS 高點時 PER 看起來低，EPS 低點時 PER 失真，需搭配 DRAM 現貨價判斷</p>
@@ -280,7 +282,7 @@
         <tr><td>26M11</td><td>338.5</td><td>52.05</td><td>6.5x</td><td><span class="badge badge-watch">高峰 EPS，PER 失真偏低</span></td></tr>
     </tbody>
   </table>
-  <p style="font-size:11px;color:#475569;margin-top:8px;">* 景氣循環股轉盈初期 PER 通常偏高（復甦溢價），隨 EPS 確認後逐步收斂至正常區間。目前 15–30x 為可觀察的合理帶。</p>
+  <p style="font-size:11px;color:#475569;margin-top:8px;">* 景氣循環股轉盈初期 PER 通常偏高（復甦溢價），隨 EPS 確認後逐步收斂至正常區間。26M10 起 TTM 跳到 52.05 元，PER 掉到 6–9x，屬高峰 EPS 造成的失真，不代表便宜。</p>
   <p style="font-size:11px;color:#475569;margin-top:8px;">⚠️ 本分析僅供參考，不構成投資建議</p>
 </div>
 

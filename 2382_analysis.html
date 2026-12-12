@@ -60,7 +60,7 @@
 
 <h1>🖥️ 廣達電腦 (2382) — 2026 股價推算分析</h1>
 <p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
-<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 277.5 元），最新財報 <b>26Q3</b>（單季 EPS 7.08、TTM 25.76）。估值帶已更新為 <b>335 / 464 / 670</b>（13／18／26x；原 298 / 413 / 596）。倍數不變，EPS 基準由 22.94 更新為 26Q3 TTM 25.76。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 277.5 元），最新財報 <b>26Q3</b>（單季 EPS 7.08、TTM 25.76）。估值帶已更新為 <b>335 / 464 / 670</b>（13／18／26x；原 298 / 413 / 596）。倍數不變，EPS 基準由 22.94 更新為 26Q3 TTM 25.76。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方敘述文字已同步改寫為 26Q3 財報＋11 月收盤基準。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -75,59 +75,59 @@
   <div class="current-price-badge">
     <span style="color:#94a3b8;font-size:12px;">目前股價（即時）</span>
     <span style="color:#3b82f6;font-size:20px;font-weight:800;" id="live-price">載入中…</span>
-    <span style="color:#22c55e;font-size:12px;" id="live-per">PER ≈ 15.0x（TTM EPS 22.94元）偏便宜區</span>
+    <span style="color:#22c55e;font-size:12px;" id="live-per">PER ≈ 10.8x（11 月收盤 277.5 ÷ TTM EPS 25.76元）低於便宜價</span>
   </div>
   <canvas id="riverChart" height="340"></canvas>
-  <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">* 26Q2 為實際值（TTM 22.94元），26Q3 起為預估；河流帶代表不同本益比倍數估值</p>
+  <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">* 26Q3 為實際值（TTM 25.76元），26Q4E 為預估（28 元）；河流帶代表不同本益比倍數估值</p>
 </div>
 
 <!-- TAB 2: 三情境 -->
 <div id="tab-scenario" class="panel">
   <div class="grid2">
-    <div class="card"><h3>2025 全年 EPS（實際）</h3><div class="val blue">19.45 元</div><div class="note">YoY +26% ｜ 2024年: 15.49元</div></div>
-    <div class="card"><h3>近四季 EPS（TTM，26Q2）</h3><div class="val green">22.94 元</div><div class="note">Q2 單季 7.43元 YoY +70% ｜ 2026 法人預估 24–28 元</div></div>
+    <div class="card"><h3>2025 全年 EPS（實際）</h3><div class="val blue">19.45 元</div><div class="note">YoY +26% ｜ 2026 前三季 20.01 元（YoY +46%）</div></div>
+    <div class="card"><h3>近四季 EPS（TTM，26Q3）</h3><div class="val green">25.76 元</div><div class="note">Q3 單季 7.08元 YoY +66% ｜ 前季 TTM 22.94 → +12%</div></div>
   </div>
-  <div class="section-title">2026 全年三情境 EPS 與股價推算</div>
+  <div class="section-title">三情境 EPS 與股價推算（26Q3 TTM 25.76；11 月收盤 277.5）</div>
   <div class="scenario-grid">
     <div class="scenario-card bear">
       <div class="sc-label">🐻 悲觀</div>
-      <div class="sc-price red">195–280</div>
-      <div class="sc-detail">EPS 18–20元<br>PER 10–14x<br>AI需求趨緩<br>NB業務拖累</div>
+      <div class="sc-price red">220–310</div>
+      <div class="sc-detail">EPS 22–24元<br>PER 10–13x<br>AI需求趨緩<br>NB業務拖累</div>
     </div>
     <div class="scenario-card base">
       <div class="sc-label">⚖️ 基本</div>
-      <div class="sc-price green">320–440</div>
-      <div class="sc-detail">EPS 24–26元<br>PER 13–18x<br>GB300持續放量<br>AI伺服器佔比擴大</div>
+      <div class="sc-price green">350–500</div>
+      <div class="sc-detail">EPS 27–28元（2026 全年）<br>PER 13–18x<br>GB300持續放量<br>AI伺服器佔比擴大</div>
     </div>
     <div class="scenario-card bull">
       <div class="sc-label">🚀 樂觀</div>
-      <div class="sc-price" style="color:#60a5fa;">450–580</div>
-      <div class="sc-detail">EPS 28–30元<br>PER 18–22x<br>Vera Rubin提前出貨<br>ASIC機架新訂單</div>
+      <div class="sc-price" style="color:#60a5fa;">540–730</div>
+      <div class="sc-detail">EPS 30–33元（2027 前瞻）<br>PER 18–22x<br>Vera Rubin提前出貨<br>ASIC機架新訂單</div>
     </div>
   </div>
   <div class="buy-signal">
-    <h3>💰 2026 分批建倉買點建議</h3>
+    <h3>💰 分批建倉買點建議（估值帶 335 / 464 / 670）</h3>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第一批（40%）</span>
-      <span style="color:#fde68a;font-size:14px;font-weight:700;">240–290 元</span>
-      <span class="badge badge-buy">積極進場 PER 12–15x</span>
+      <span style="color:#fde68a;font-size:14px;font-weight:700;">260–335 元</span>
+      <span class="badge badge-buy">積極進場 PER 10–13x</span>
     </div>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第二批（40%）</span>
-      <span style="color:#fde68a;font-size:14px;font-weight:700;">290–350 元</span>
-      <span class="badge badge-buy">主力倉位 PER 15–18x</span>
+      <span style="color:#fde68a;font-size:14px;font-weight:700;">335–400 元</span>
+      <span class="badge badge-buy">主力倉位 PER 13–15.5x</span>
     </div>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第三批（20%）</span>
-      <span style="color:#fde68a;font-size:14px;font-weight:700;">350–420 元</span>
-      <span class="badge badge-watch">動能追加 PER 18–22x</span>
+      <span style="color:#fde68a;font-size:14px;font-weight:700;">400–464 元</span>
+      <span class="badge badge-watch">動能追加 PER 15.5–18x</span>
     </div>
     <div class="buy-row" style="border-top:1px solid #166534;margin-top:8px;padding-top:10px;">
       <span style="color:#fca5a5;font-size:12px;">觀望/分批減倉</span>
-      <span style="color:#fca5a5;font-size:13px;font-weight:700;">500 元以上</span>
+      <span style="color:#fca5a5;font-size:13px;font-weight:700;">670 元以上</span>
       <span class="badge badge-avoid">PER > 26x</span>
     </div>
-    <p style="font-size:11px;color:#22c55e;margin-top:10px;">💡 目前股價 344元（9/17）落在第二批主力倉位區間，PER 約 15x，低於合理價 464 元。</p>
+    <p style="font-size:11px;color:#22c55e;margin-top:10px;">💡 11 月收盤 277.5 元已低於便宜價 335 元（PER 約 10.8x），落在第一批積極進場區間；殖利率約 5.6%。</p>
   </div>
 </div>
 
@@ -136,7 +136,7 @@
   <canvas id="epsChart" height="300"></canvas>
   <div class="grid2">
     <div class="card"><h3>5年EPS CAGR（2020–2025）</h3><div class="val green">+22%</div><div class="note">從 6.52元 → 19.45元</div></div>
-    <div class="card"><h3>殖利率（2025配息15.6元）</h3><div class="val blue">~4.5%</div><div class="note">以344元計算約4.5%，高殖利率支撐股價</div></div>
+    <div class="card"><h3>殖利率（2025配息15.6元）</h3><div class="val blue">~5.6%</div><div class="note">以 11 月收盤 277.5 元計算，高殖利率支撐股價</div></div>
   </div>
 </div>
 
@@ -146,17 +146,17 @@
   <table>
     <thead><tr><th>指標</th><th>數值</th><th>評估</th></tr></thead>
     <tbody>
-      <tr><td>目前股價（2026/9/17）</td><td style="color:#22c55e;font-weight:700;">344 元</td><td><span class="badge badge-buy">低於合理價 464 元</span></td></tr>
-      <tr><td>TTM EPS（26Q2）</td><td style="color:#22c55e;font-weight:700;">22.94 元</td><td><span class="badge badge-buy">前季 19.88 → +15%</span></td></tr>
-      <tr><td>便宜 / 合理 / 昂貴</td><td>298 / 413 / 596 元</td><td><span class="badge badge-watch">13x / 18x / 26x</span></td></tr>
+      <tr><td>11 月收盤（2026/11/30）</td><td style="color:#22c55e;font-weight:700;">277.5 元</td><td><span class="badge badge-buy">低於便宜價 335 元</span></td></tr>
+      <tr><td>TTM EPS（26Q3）</td><td style="color:#22c55e;font-weight:700;">25.76 元</td><td><span class="badge badge-buy">前季 22.94 → +12%</span></td></tr>
+      <tr><td>便宜 / 合理 / 昂貴</td><td>335 / 464 / 670 元</td><td><span class="badge badge-watch">13x / 18x / 26x</span></td></tr>
       <tr><td>2025 全年 EPS</td><td style="color:#3b82f6;font-weight:700;">19.45 元（YoY+26%）</td><td><span class="badge badge-buy">穩健成長</span></td></tr>
-      <tr><td>2026F EPS 法人預估</td><td>24–28 元</td><td><span class="badge badge-buy">持續上修</span></td></tr>
-      <tr><td>目前本益比</td><td style="color:#22c55e;font-weight:700;">~15.0x（偏便宜）</td><td><span class="badge badge-buy">吸引</span></td></tr>
-      <tr><td>FactSet 目標價中位數（8/14）</td><td style="color:#3b82f6;font-weight:700;">412.5 元</td><td><span class="badge badge-buy">現價 344 元，潛在 +20%</span></td></tr>
+      <tr><td>2026F EPS 推估</td><td>約 27 元</td><td><span class="badge badge-buy">前三季 20.01，Q4 約 7 元</span></td></tr>
+      <tr><td>目前本益比</td><td style="color:#22c55e;font-weight:700;">~10.8x（低於便宜價 13x）</td><td><span class="badge badge-buy">吸引</span></td></tr>
+      <tr><td>FactSet 目標價中位數</td><td style="color:#3b82f6;font-weight:700;">413 元</td><td><span class="badge badge-buy">較 11 月收盤 +49%</span></td></tr>
       <tr><td>大摩目標價（5月）</td><td style="color:#3b82f6;font-weight:700;">400 元</td><td><span class="badge badge-buy">買進</span></td></tr>
       <tr><td>美系外資目標價（5月）</td><td style="color:#3b82f6;font-weight:700;">385 元</td><td><span class="badge badge-buy">加碼</span></td></tr>
-      <tr><td>現金殖利率</td><td style="color:#22c55e;font-weight:700;">~4.5%（配息15.6元）</td><td><span class="badge badge-buy">高殖利率</span></td></tr>
-      <tr><td>4月營收年增</td><td style="color:#22c55e;font-weight:700;">+120.71%</td><td><span class="badge badge-buy">爆發成長</span></td></tr>
+      <tr><td>現金殖利率</td><td style="color:#22c55e;font-weight:700;">~5.6%（配息15.6元 ÷ 277.5）</td><td><span class="badge badge-buy">高殖利率</span></td></tr>
+      <tr><td>11 月營收年增</td><td style="color:#22c55e;font-weight:700;">+91.9%（3,702 億）</td><td><span class="badge badge-buy">爆發成長</span></td></tr>
       <tr><td>AI伺服器佔比（2026F）</td><td>~68%</td><td><span class="badge badge-buy">結構優化</span></td></tr>
       <tr><td>歷史PER區間</td><td>低13x / 均18x / 高26x</td><td><span class="badge badge-watch">參考</span></td></tr>
     </tbody>
@@ -169,16 +169,16 @@
         ✓ GB300 已超越GB200成出貨主力<br>
         ✓ Vera Rubin 下半年接棒放量<br>
         ✓ ASIC 機架級新專案下半年出貨<br>
-        ✓ 4月營收年增120%創新高<br>
-        ✓ 高殖利率5%+提供支撐<br>
-        ✓ 目前PER僅15.0x歷史偏低
+        ✓ 26Q3 營收 1.12 兆、年增 125%；11 月營收年增 92%<br>
+        ✓ 殖利率約 5.6% 提供支撐<br>
+        ✓ 11 月收盤 PER 僅 10.8x，低於歷史低標 13x
       </div>
     </div>
     <div class="card">
       <h3>⚠️ 風險</h3>
       <div style="font-size:12px;line-height:1.9;color:#fca5a5;">
         ✗ NB業務前景保守，成本上漲<br>
-        ✗ AI伺服器毛利率受GPU漲價壓縮<br>
+        ✗ 毛利率由 25Q3 6.8% 降至 26Q3 4.8%，營益率僅 2.9%，規模大但利潤薄<br>
         ✗ 部分項目轉向寄售模式<br>
         ✗ 客戶集中度高（少數CSP大廠）<br>
         ✗ 美中關稅不確定性<br>
@@ -196,9 +196,9 @@
   <!-- ── 公司營運 ── -->
   <div class="section-title">📊 公司營運</div>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;">
-    <div class="card"><h3>毛利率（最新季）</h3><div class="val yellow">4.78%</div><div class="note">營業利益率 2.85%</div></div>
-    <div class="card"><h3>ROE（年化）</h3><div class="val green">~35%</div><div class="note">股東權益報酬率</div></div>
-    <div class="card"><h3>營收成長</h3><div class="val green" style="font-size:16px;">2026Q1 年增 ~80%</div><div class="note">年增率</div></div>
+    <div class="card"><h3>毛利率（26Q3）</h3><div class="val yellow">4.8%</div><div class="note">營業利益率 2.9%</div></div>
+    <div class="card"><h3>ROE（年化）</h3><div class="val green">~31%</div><div class="note">TTM EPS 25.76 ÷ 每股淨值 83.79</div></div>
+    <div class="card"><h3>營收成長</h3><div class="val green" style="font-size:16px;">+125%</div><div class="note">26Q3 營收 11,155 億年增率</div></div>
   </div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:14px;margin-bottom:14px;">
     <div style="font-size:12px;font-weight:700;color:#cbd5e1;margin-bottom:10px;">毛利率 / 營業利益率 / EPS 趨勢</div>
@@ -218,23 +218,25 @@
           <td style="color:#22c55e">15.49</td>
         </tr>
         <tr style=""><td>2025 Q3</td>
-          <td style="color:#22c55e">+75%</td>
-          <td>4.9%</td>
-          <td>3.1%</td>
+          <td style="color:#22c55e">+17%</td>
+          <td>6.8%</td>
+          <td>3.7%</td>
           <td style="color:#22c55e">4.26</td>
         </tr>
         <tr style=""><td>2025 Q4</td>
-          <td style="color:#22c55e">+85%</td>
-          <td>5.1%</td>
-          <td>3.3%</td>
-          <td style="color:#22c55e">5.76</td>
+          <td style="color:#22c55e">+53%</td>
+          <td>6.3%</td>
+          <td>3.8%</td>
+          <td style="color:#22c55e">5.75</td>
         </tr>
-        <tr style="background:#0f2a1e;"><td><strong>2026 Q1★</strong></td>
-          <td style="color:#22c55e"><strong>+~80%</strong></td>
-          <td><strong>4.78%</strong></td>
-          <td><strong>2.85%</strong></td>
-          <td style="color:#22c55e"><strong>5.50</strong></td>
+        <tr style=""><td>2026 Q1</td>
+          <td style="color:#22c55e">+67%</td>
+          <td>4.8%</td>
+          <td>2.8%</td>
+          <td style="color:#22c55e">5.50</td>
         </tr>
+        <tr style=""><td>2026 Q2</td><td style="color:#22c55e">+106%</td><td>5.0%</td><td>3.3%</td><td style="color:#22c55e">7.43</td></tr>
+        <tr style="background:#0f2a1e;"><td><strong>2026 Q3★</strong></td><td style="color:#22c55e"><strong>+125%</strong></td><td><strong>4.8%</strong></td><td><strong>2.9%</strong></td><td style="color:#22c55e"><strong>7.08</strong></td></tr>
       </tbody>
     </table>
   </div>
@@ -300,7 +302,7 @@
   <!-- ── 產業地位 ── -->
   <div class="section-title">🌐 產業地位</div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:14px;margin-bottom:14px;">
-    <div style="font-size:12px;color:#94a3b8;line-height:1.8;">📌 全球 NB ODM 市占第 1，AI 伺服器出貨量全球前 3</div>
+    <div style="font-size:12px;color:#94a3b8;line-height:1.8;">📌 全球 NB ODM 市占第 1，AI 伺服器出貨量全球前 3；26Q3 營收突破 1.1 兆元</div>
   </div>
 
   <!-- ── 估值 ── -->
@@ -309,21 +311,21 @@
     <div class="card" style="text-align:center;">
       <h3>TTM P/E</h3>
       <div class="val" id="fund-pe-2382" style="color:#f8fafc;">…</div>
-      <div class="note" id="fund-pe-note-2382">TTM EPS 22.94 元</div>
+      <div class="note" id="fund-pe-note-2382">TTM EPS 25.76 元</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>前瞻 P/E</h3>
-      <div class="val yellow">~12x</div>
-      <div class="note">24–28 元（法人共識）</div>
+      <div class="val yellow">~10.3x</div>
+      <div class="note">2026E 約 27 元（前三季 20.01）</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>P/B（估算）</h3>
-      <div class="val" style="color:#f97316;">~5.7x</div>
-      <div class="note">每股淨值約 53.83 元</div>
+      <div class="val" style="color:#f97316;">~3.3x</div>
+      <div class="note">26Q3 每股淨值 83.79 元（11 月收盤計）</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>ROE</h3>
-      <div class="val green">~35%</div>
+      <div class="val green">~31%</div>
       <div class="note">股東權益報酬率</div>
     </div>
   </div>

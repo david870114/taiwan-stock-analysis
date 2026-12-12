@@ -62,7 +62,7 @@
 </div>
 <h1>💡 光寶科技 (2301) — 2026 股價推算分析</h1>
 <p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
-<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 210.5 元），最新財報 <b>26Q3</b>（單季 EPS 3.27、TTM 9.77）。估值帶已更新為 <b>147 / 195 / 254</b>（15／20／26x；原 128 / 171 / 222）。倍數不變，EPS 基準由 8.55 更新為 26Q3 TTM 9.77。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 210.5 元），最新財報 <b>26Q3</b>（單季 EPS 3.27、TTM 9.77）。估值帶已更新為 <b>147 / 195 / 254</b>（15／20／26x；原 128 / 171 / 222）。倍數不變，EPS 基準由 8.55 更新為 26Q3 TTM 9.77。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方敘述文字已同步改寫為 26Q3 財報＋11 月收盤基準。</div>
 
 <div class="tabs">
   <button class="tab active" onclick="switchTab('river', this)">📈 PER 河流圖</button>
@@ -77,62 +77,62 @@
   <div class="current-price-badge">
     <span style="color:#94a3b8;font-size:12px;">目前股價（即時）</span>
     <span style="color:#3b82f6;font-size:20px;font-weight:800;" id="live-price">載入中…</span>
-    <span style="color:#eab308;font-size:12px;" id="live-per">TTM EPS 8.55元（26Q2）</span>
+    <span style="color:#eab308;font-size:12px;" id="live-per">PER ≈ 21.5x（11 月收盤 210.5 ÷ TTM EPS 9.77元）介於合理與昂貴之間</span>
   </div>
   <canvas id="riverChart" height="360"></canvas>
-  <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">* 26M05-06 股價 234-250元（PER 34-37x）突破昂貴帶；26Q2 TTM EPS 升至 8.55元，8月收 305元（+45.9%）、9/17 收 278元（PER 32.5x），仍在昂貴帶之上。河流帶：低15x / 均20x / 高26x。</p>
+  <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">* 26M05-06 股價 234-250元（PER 34-37x）突破昂貴帶；8月收 305元、9/17 收 278元（26Q2 TTM PER 32.5x）。26Q3 TTM EPS 升至 9.77元、11 月收盤回落至 210.5元（PER 21.5x），已回到合理～昂貴帶之間。河流帶：低15x / 均20x / 高26x。</p>
 </div>
 
 <!-- TAB 2: 三情境 -->
 <div id="tab-scenario" class="panel">
   <div class="grid2">
-    <div class="card"><h3>最新 TTM EPS（26Q2）</h3><div class="val green">8.55 元</div><div class="note">Q2 單季 3.14元 YoY +126%｜前季 TTM 6.80</div></div>
-    <div class="card"><h3>2026 前瞻 EPS 估算</h3><div class="val blue">9.5–11 元</div><div class="note">上半年 4.80 元 ｜ AI電源需求帶動成長</div></div>
+    <div class="card"><h3>最新 TTM EPS（26Q3）</h3><div class="val green">9.77 元</div><div class="note">Q3 單季 3.27元 YoY +60%｜前季 TTM 8.55</div></div>
+    <div class="card"><h3>2026 前瞻 EPS 估算</h3><div class="val blue">約 11.5 元</div><div class="note">前三季 8.07 元 ｜ 11 月營收年增 54.5%</div></div>
   </div>
-  <div class="section-title">2026 全年三情境 EPS 與股價推算</div>
+  <div class="section-title">三情境 EPS 與股價推算（26Q3 TTM 9.77；11 月收盤 210.5）</div>
   <div class="scenario-grid">
     <div class="scenario-card bear">
       <div class="sc-label">🐻 悲觀</div>
-      <div class="sc-price red">100–120</div>
-      <div class="sc-detail">EPS 9–9.5元<br>PER 15–17x<br>需求疲軟<br>利率壓估值</div>
+      <div class="sc-price red">145–175</div>
+      <div class="sc-detail">EPS 9.7元（TTM 不再成長）<br>PER 15–18x<br>需求疲軟<br>利率壓估值</div>
     </div>
     <div class="scenario-card base">
       <div class="sc-label">⚖️ 基本</div>
-      <div class="sc-price green">130–170</div>
-      <div class="sc-detail">EPS 9.5–11元<br>PER 18–22x<br>AI電源穩健成長<br>車用電子擴增</div>
+      <div class="sc-price green">210–255</div>
+      <div class="sc-detail">EPS 11.5元（2026 全年）<br>PER 18–22x<br>AI電源穩健成長<br>車用電子擴增</div>
     </div>
     <div class="scenario-card bull">
       <div class="sc-label">🚀 樂觀</div>
-      <div class="sc-price" style="color:#60a5fa;">180–230</div>
-      <div class="sc-detail">EPS 11–12元<br>PER 22–26x<br>AI數據中心電源爆量<br>新品放量超預期</div>
+      <div class="sc-price" style="color:#60a5fa;">290–340</div>
+      <div class="sc-detail">EPS 13元（2027 前瞻）<br>PER 22–26x<br>AI數據中心電源爆量<br>新品放量超預期</div>
     </div>
   </div>
   <div class="buy-signal">
-    <h3>💰 分批建倉買點建議（以合理價 195元為錨，26Q2 TTM EPS 8.55×20x）</h3>
+    <h3>💰 分批建倉買點建議（估值帶 147 / 195 / 254，26Q3 TTM EPS 9.77）</h3>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第一批（40%）</span>
-      <span style="color:#fde68a;font-size:14px;font-weight:700;">128–145 元</span>
+      <span style="color:#fde68a;font-size:14px;font-weight:700;">147–170 元</span>
       <span class="badge badge-buy">低估區 PER 15–17x</span>
     </div>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第二批（40%）</span>
-      <span style="color:#fde68a;font-size:14px;font-weight:700;">145–180 元</span>
-      <span class="badge badge-buy">合理區 PER 17–21x</span>
+      <span style="color:#fde68a;font-size:14px;font-weight:700;">170–205 元</span>
+      <span class="badge badge-buy">合理區 PER 17–21x（合理價 195）</span>
     </div>
     <div class="buy-row">
       <span style="color:#86efac;font-size:13px;font-weight:600;">第三批（20%）</span>
-      <span style="color:#fde68a;font-size:14px;font-weight:700;">180–205 元</span>
+      <span style="color:#fde68a;font-size:14px;font-weight:700;">205–235 元</span>
       <span class="badge badge-watch">偏高 PER 21–24x</span>
     </div>
     <div class="buy-row" style="border-top:1px solid #166534;margin-top:8px;padding-top:10px;">
       <span style="color:#fca5a5;font-size:12px;">觀望/分批減倉</span>
-      <span style="color:#fca5a5;font-size:13px;font-weight:700;">222 元以上</span>
+      <span style="color:#fca5a5;font-size:13px;font-weight:700;">254 元以上</span>
       <span class="badge badge-avoid">PER > 26x 昂貴</span>
     </div>
     <div class="buy-row">
-      <span style="color:#fca5a5;font-size:12px;">目前偏高估，9/17 收盤</span>
-      <span style="color:#fca5a5;font-size:13px;font-weight:700;">278 元（PER 32.5x）</span>
-      <span class="badge badge-avoid">⚠️ 嚴重高估</span>
+      <span style="color:#fca5a5;font-size:12px;">11 月收盤</span>
+      <span style="color:#fca5a5;font-size:13px;font-weight:700;">210.5 元（PER 21.5x）</span>
+      <span class="badge badge-avoid">合理偏高（+8%）</span>
     </div>
   </div>
 </div>
@@ -197,18 +197,18 @@
   <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:12px;">
     <div class="card" style="text-align:center;">
       <h3>2025 全年營收</h3>
-      <div class="val blue">~2,800 億</div>
-      <div class="note">依財報推估 YoY 約+10%</div>
+      <div class="val blue">1,661 億</div>
+      <div class="note">2026 前三季 1,535 億、YoY +26%</div>
     </div>
     <div class="card" style="text-align:center;">
-      <h3>最新季度毛利率</h3>
-      <div class="val green">~20–22%</div>
-      <div class="note">26Q2 依公開財報推估</div>
+      <h3>26Q3 毛利率</h3>
+      <div class="val green">25.9%</div>
+      <div class="note">營益率 15.1%；Q2 27.2% 為近年高點</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>最新 TTM EPS</h3>
-      <div class="val yellow">8.55 元</div>
-      <div class="note">26Q2（截至 26M06）</div>
+      <div class="val yellow">9.77 元</div>
+      <div class="note">26Q3（單季 3.27 元，YoY +60%）</div>
     </div>
   </div>
 
@@ -223,10 +223,11 @@
       <tr><td>25M12</td><td>6.64 元</td><td>24.6x</td><td>163.5</td><td>EPS 強勁回升</td></tr>
       <tr style="background:#0f2a1e;"><td>26M03 ★</td><td style="color:#22c55e;font-weight:700;">6.79 元</td><td>20.7x</td><td>140.5</td><td>最新季末，EPS 持續向上</td></tr>
       <tr style="background:#2d1010;"><td>26M06 ⚠️</td><td>6.79 元</td><td style="color:#ef4444;font-weight:700;">32.7x</td><td>222</td><td>AI電源題材炒作，PER嚴重偏高</td></tr>
-        <tr style="background:#0f2a1e;"><td>26Q2 TTM ★</td><td style="color:#22c55e;font-weight:700;">8.55 元</td><td style="color:#ef4444;font-weight:700;">32.5x</td><td>278（9/17）</td><td>EPS 大幅上修，現價仍高於昂貴帶</td></tr>
+        <tr><td>26Q2 TTM</td><td style="color:#22c55e;font-weight:700;">8.55 元</td><td style="color:#ef4444;font-weight:700;">32.5x</td><td>278（9/17）</td><td>EPS 大幅上修，現價仍高於昂貴帶</td></tr>
+        <tr style="background:#0f2a1e;"><td>26M11 ★</td><td style="color:#22c55e;font-weight:700;">9.77 元</td><td>21.5x</td><td>210.5</td><td>26Q3 TTM（單季 3.27），回到合理～昂貴帶</td></tr>
     </tbody>
   </table>
-  <p style="font-size:11px;color:#64748b;margin-top:8px;">* 毛利率具體數據請參考最新公開財報（光寶科季報）。</p>
+  <p style="font-size:11px;color:#64748b;margin-top:8px;">* 季度毛利率：25Q3 25.0% → 25Q4 21.7% → 26Q1 21.7% → 26Q2 27.2% → 26Q3 25.9%；26Q3 營收 574 億、YoY +28%。</p>
 
   <!-- 2. 商業模式 -->
   <div class="section-title">💡 商業模式</div>
@@ -293,29 +294,29 @@
     <div class="card" style="text-align:center;">
       <h3>本益比 P/E</h3>
       <div class="val" id="fund-pe" style="color:#22c55e;">計算中</div>
-      <div class="note" id="fund-pe-note">TTM EPS 8.55元</div>
+      <div class="note" id="fund-pe-note">TTM EPS 9.77元</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>前瞻 P/E（26E）</h3>
-      <div class="val yellow">~依股價</div>
-      <div class="note">2026E EPS 9.5–11元</div>
+      <div class="val yellow">~18.3x</div>
+      <div class="note">2026E EPS 約 11.5元（11 月收盤計）</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>股價淨值比 P/B</h3>
-      <div class="val blue">~2.5x</div>
-      <div class="note">依財報推估</div>
+      <div class="val blue">~4.9x</div>
+      <div class="note">26Q3 每股淨值 42.82 元</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>ROE</h3>
-      <div class="val green">~15%</div>
-      <div class="note">依財報推估</div>
+      <div class="val green">~23%</div>
+      <div class="note">TTM EPS 9.77 ÷ 每股淨值</div>
     </div>
   </div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:14px;font-size:12px;color:#94a3b8;line-height:1.9;margin-bottom:12px;">
     <strong style="color:#f8fafc;">📌 估值解讀：</strong><br>
-    光寶科歷史正常 PER 區間約 15–26x。9/17 股價 278元（26Q2 TTM PER 32.5x），超出昂貴帶（26x = 222元）約 25%，屬 AI 電源題材溢價。<br>
-    合理價位：合理 195元（20x）、昂貴 222元（26x）。若 2026 全年 EPS 達 10–11 元，合理價上移至 200–220元，昂貴價至 260–286元。<br>
-    <span style="color:#eab308;">目前不宜追高，可等待回調至 171–222元（合理～昂貴帶）再評估。</span>
+    光寶科歷史正常 PER 區間約 15–26x。11 月收盤 210.5元（26Q3 TTM PER 21.5x），高於合理價 195元約 8%、低於昂貴價 254元約 17%；9/17 的 278元（PER 32.5x）題材溢價已大致消化。<br>
+    估值帶已依 26Q3 TTM 9.77 元更新：便宜 147元（15x）、合理 195元（20x）、昂貴 254元（26x）。若 2026 全年 EPS 達 11.5 元，合理價將上移至約 230元、昂貴價約 300元。<br>
+    <span style="color:#eab308;">可在合理價 195元附近分批布局，跌破便宜價 147元再加碼。</span>
   </div>
   <p style="font-size:10px;color:#334155;margin-top:14px;line-height:1.6;">⚠️ 本分析僅供參考，不構成投資建議。股市有風險，請自行判斷。</p>
 </div>
@@ -323,36 +324,36 @@
 <!-- TAB 5: 完整摘要 -->
 <div id="tab-summary" class="panel">
   <div class="grid2">
-    <div class="card"><h3>TTM EPS（26Q2）</h3><div class="val green">8.55 元</div><div class="note">最新季末 26M06</div></div>
+    <div class="card"><h3>TTM EPS（26Q3）</h3><div class="val green">9.77 元</div><div class="note">最新季末 26M09</div></div>
     <div class="card"><h3>歷史 PER 區間</h3><div class="val blue">低15x / 均20x / 高26x</div><div class="note">排除 26M05-06 題材行情</div></div>
   </div>
   <div class="section-title">📌 估值總結</div>
   <table>
     <thead><tr><th>估值情境</th><th>EPS</th><th>PER</th><th>目標股價</th><th>說明</th></tr></thead>
     <tbody>
-      <tr><td>🟢 便宜價</td><td>8.55元</td><td>15x</td><td style="color:#22c55e;font-weight:700;">128 元</td><td>深度低估，積極買入</td></tr>
-      <tr><td>🟡 合理價</td><td>8.55元</td><td>20x</td><td style="color:#eab308;font-weight:700;">171 元</td><td>正常估值中樞</td></tr>
-      <tr><td>🔴 昂貴價</td><td>8.55元</td><td>26x</td><td style="color:#ef4444;font-weight:700;">222 元</td><td>偏高，謹慎追價</td></tr>
-      <tr style="background:#2d1010;"><td>⚠️ 目前股價</td><td>8.55元</td><td>32.5x</td><td style="color:#ef4444;font-weight:700;">278 元（9/17）</td><td>嚴重高估，AI題材溢價</td></tr>
+      <tr><td>🟢 便宜價</td><td>9.77元</td><td>15x</td><td style="color:#22c55e;font-weight:700;">147 元</td><td>深度低估，積極買入</td></tr>
+      <tr><td>🟡 合理價</td><td>9.77元</td><td>20x</td><td style="color:#eab308;font-weight:700;">195 元</td><td>正常估值中樞</td></tr>
+      <tr><td>🔴 昂貴價</td><td>9.77元</td><td>26x</td><td style="color:#ef4444;font-weight:700;">254 元</td><td>偏高，謹慎追價</td></tr>
+      <tr style="background:#1e2a1a;"><td>📍 11 月收盤</td><td>9.77元</td><td>21.5x</td><td style="color:#eab308;font-weight:700;">210.5 元</td><td>合理～昂貴之間</td></tr>
     </tbody>
   </table>
   <div class="section-title">🔍 投資重點</div>
   <table>
     <thead><tr><th>面向</th><th>評估</th><th>說明</th></tr></thead>
     <tbody>
-      <tr><td>EPS 趨勢</td><td><span class="badge badge-buy">正向</span></td><td>從 24M12 低點 5.21元回升至 26Q2 的 8.55元，成長加速</td></tr>
+      <tr><td>EPS 趨勢</td><td><span class="badge badge-buy">正向</span></td><td>從 24M12 低點 5.21元回升至 26Q3 的 9.77元，成長加速</td></tr>
       <tr><td>AI 受惠</td><td><span class="badge badge-buy">明確</span></td><td>高功率 PSU 需求受惠 AI 資料中心建設浪潮</td></tr>
-      <tr><td>估值</td><td><span class="badge badge-avoid">偏高</span></td><td>目前 PER 32.5x 遠超歷史均值 20x，題材溢價過高</td></tr>
+      <tr><td>估值</td><td><span class="badge badge-watch">合理偏高</span></td><td>11 月收盤 PER 21.5x，略高於歷史均值 20x</td></tr>
       <tr><td>護城河</td><td><span class="badge badge-watch">中等</span></td><td>EMS 模式毛利有限，但客戶黏性強</td></tr>
-      <tr><td>殖利率</td><td><span class="badge badge-watch">偏低</span></td><td>高股價壓低殖利率，吸引力下降</td></tr>
+      <tr><td>殖利率</td><td><span class="badge badge-watch">中等</span></td><td>配息 5.5 元，以 11 月收盤計殖利率約 2.6%</td></tr>
     </tbody>
   </table>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:14px;margin-top:16px;font-size:12px;color:#94a3b8;line-height:1.9;">
     <strong style="color:#f8fafc;">📌 投資結論（僅供參考）：</strong><br>
     光寶科長期基本面穩健，為台灣電源供應器龍頭之一，受惠 AI 伺服器高功率 PSU 需求，EPS 自低點持續回升。<br>
-    2026年5-6月股價漲至 234-250元，8月再衝至 305元；雖 26Q2 TTM EPS 升至 8.55元，9/17 股價 278元（PER 32.5x）仍高於昂貴帶 222元（26x）。<br>
-    <span style="color:#22c55e;">建議等待回調至 171–222元（PER 20–26x）區間，再分批布局。</span><br>
-    若 2026 全年 EPS 達 10–11 元，中期合理股價約 200–286元，目前股價已提前反映下半年的成長預期。
+    2026年5-6月股價漲至 234-250元，8月再衝至 305元；26Q3 TTM EPS 升至 9.77元後，11 月收盤 210.5元（PER 21.5x）已回到合理價 195元與昂貴價 254元之間。<br>
+    <span style="color:#22c55e;">可在 195元以下（PER 20x 以下）分批布局，跌破 147元積極加碼。</span><br>
+    若 2026 全年 EPS 達 11.5 元、2027 年續成長，中期合理股價約 230–300元。
   </div>
   <p style="font-size:10px;color:#334155;margin-top:14px;line-height:1.6;">⚠️ 本分析僅供參考，不構成投資建議。股市有風險，請自行判斷。</p>
 </div>
@@ -474,8 +475,8 @@ window.addEventListener('load', () => {
 function drawEPS() {
   window.epsDrawn = true;
   const ctx2 = document.getElementById('epsChart').getContext('2d');
-  const labels = ['23Q3','23Q4','24Q1','24Q2','24Q3','24Q4','25Q1','25Q2','25Q3','25Q4','26Q1','26Q2'];
-  const eps = [6.54, 6.36, 6.36, 5.90, 5.39, 5.21, 5.68, 5.71, 6.28, 6.64, 6.79, 8.55];
+  const labels = ['23Q3','23Q4','24Q1','24Q2','24Q3','24Q4','25Q1','25Q2','25Q3','25Q4','26Q1','26Q2','26Q3'];
+  const eps = [6.54, 6.36, 6.36, 5.90, 5.39, 5.21, 5.68, 5.71, 6.28, 6.64, 6.79, 8.55, 9.77];
   new Chart(ctx2, {
     type: 'bar',
     data: {

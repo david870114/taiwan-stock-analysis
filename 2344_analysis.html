@@ -61,10 +61,10 @@
 </div>
 <h1>💾 華邦電子 (2344) — 股價推算分析</h1>
 <p class="subtitle">本益比河流圖 ✦ 三情境估值 ✦ 分批買點建議 ✦ 更新時間：2026年12月12日（月線至 26M11、26Q3 財報）</p>
-<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 114 元），最新財報 <b>26Q3</b>（單季 EPS 7.58、TTM 15.99）。估值帶維持 <b>67 / 88 / 115</b>。記憶體循環高峰（26Q3 TTM 15.99、單季 7.58），估值帶維持正常化 EPS，勿以高峰 EPS 機械式重算。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方部分敘述文字仍為 9 月季更時的內容。</div>
+<div class="band-update"><span class="tag">2026/12/12 資料更新</span>　月線已補至 <b>26M11</b>（11 月收盤 114 元），最新財報 <b>26Q3</b>（單季 EPS 7.58、TTM 15.99）。估值帶維持 <b>67 / 88 / 115</b>。記憶體循環高峰（26Q3 TTM 15.99、單季 7.58），估值帶維持正常化 EPS，勿以高峰 EPS 機械式重算。 總覽頁與首頁排名以這組數字為準；河流圖、明細表與即時 PER 已同步，下方敘述文字已同步改寫為 26Q3 財報＋11 月收盤基準。</div>
 
 <div class="warn-box">
-  ⚠️ <strong>景氣循環股特別說明：</strong>華邦電為 NOR Flash/DRAM 記憶體廠，EPS 受存貨週期影響大。2023–2025Q2 長期虧損，近四季 EPS 至 26M03 才正式轉為 +3.37 元。PER 在低 EPS 期間會嚴重失真（出現 100–500x），本分析以 EPS 實質轉正後（26M03–04）的 26–27x 為基礎，搭配恢復期歷史 20–34x 區間估值。
+  ⚠️ <strong>景氣循環股特別說明：</strong>華邦電為 NOR Flash/DRAM 記憶體廠，EPS 受存貨週期影響大。2023–2025Q2 長期虧損，近四季 EPS 至 26M03 才正式轉為 +3.37 元。PER 在低 EPS 期間會嚴重失真（出現 100–500x），本分析以 EPS 實質轉正後（26M03–04）的 26–27x 為基礎，搭配恢復期歷史 20–34x 區間估值；之後 TTM 一路衝到 26Q3 的 15.99 元，屬循環高峰，估值帶不隨之上調。
 </div>
 
 <div class="tabs">
@@ -80,7 +80,7 @@
   <div class="current-price-badge">
     <span style="color:#94a3b8;font-size:12px;">目前股價（即時）</span>
     <span style="color:#3b82f6;font-size:20px;font-weight:800;" id="live-price">載入中…</span>
-    <span style="color:#eab308;font-size:12px;" id="live-per">TTM EPS 9.06元（26Q2）</span>
+    <span style="color:#eab308;font-size:12px;" id="live-per">TTM EPS 15.99元（26Q3）｜11 月收盤 114 元 TTM PER 7.1x</span>
   </div>
   <canvas id="riverChart" height="360"></canvas>
   <p style="font-size:11px;color:#475569;margin-top:8px;text-align:center;">* 河流圖 EPS 來源：goodinfo 10x換算欄÷10，季中月為前後季線性插值。虧損期（23M01–25M08）PER帶不顯示。</p>
@@ -89,16 +89,16 @@
 <!-- TAB 2: 三情境 -->
 <div id="tab-scenario" class="panel">
   <div class="grid2">
-    <div class="card"><h3>最新季末 TTM EPS（26Q2）</h3><div class="val blue">9.06 元</div><div class="note">YoY 轉正｜2025年全年 EPS ≈ -0.02元（虧損）</div></div>
-    <div class="card"><h3>即時股價</h3><div class="val" id="sc-live-price" style="color:#f8fafc;">載入中…</div><div class="note">目前 PER 約 <span id="sc-live-per">—</span>x（TTM EPS 9.06元，26Q2）</div></div>
+      <div class="card"><h3>最新季末 TTM EPS（26Q3）</h3><div class="val blue">15.99 元</div><div class="note">Q3 單季 7.58元、毛利率 70.6%｜估值錨仍為正常化 3.37 元</div></div>
+    <div class="card"><h3>即時股價</h3><div class="val" id="sc-live-price" style="color:#f8fafc;">載入中…</div><div class="note">目前 PER 約 <span id="sc-live-per">—</span>x（TTM EPS 15.99元，26Q3）</div></div>
   </div>
 
   <div class="warn-box" style="margin-top:14px;">
-    💡 <strong>估值說明：</strong>26Q1季末 PER 26.77x（90.2÷3.37），尚屬正常恢復期。26M05-06 漲至 158-162元屬記憶體題材炒作；26Q2 TTM EPS 跳升至 9.06元（單季 5.40元），9/17 股價 170 元（8月收 182.5 元），TTM PER 約 19x。依循環股檢核規則（TTM +168%，記憶體循環高峰），估值帶<strong>維持以 26Q1 EPS 3.37元推算（67 / 88 / 115 元）</strong>，不以高峰 EPS × 26 倍機械式上調。<br><br>
-    若法人估 2026全年 EPS 約 4.0–6.0 元（26年復甦延伸），則年底股價空間更大。
+        💡 <strong>估值說明：</strong>26Q1季末 PER 26.77x（90.2÷3.37），尚屬正常恢復期。之後 TTM EPS 連續跳升：26Q2 9.06元、26Q3 15.99元（單季 7.58元、毛利率 70.6%）；股價 26M06 衝到 207.5 元後回落，11 月收盤 114 元，TTM PER 僅 7.1x。依循環股檢核規則（記憶體循環高峰，TTM PER 與 EPS 反向），估值帶<strong>維持以 26Q1 EPS 3.37元推算（67 / 88 / 115 元）</strong>，不以高峰 EPS × 26 倍機械式上調；11 月收盤已回到昂貴價 115 元附近。<br><br>
+        交叉檢核：11 月收盤 P/B 2.48x（26Q3 BVPS 46.04 元），仍高於歷史中位約 1.35x，方向與「接近昂貴價」一致。
   </div>
 
-  <div class="section-title">三情境估值（以 26Q1 TTM EPS 3.37元）</div>
+  <div class="section-title">三情境估值（以正常化 EPS 3.37元；26Q3 TTM 15.99、11 月收盤 114）</div>
   <div class="scenario-grid">
     <div class="scenario-card bear">
       <div class="sc-label">🐻 悲觀</div>
@@ -113,7 +113,7 @@
     <div class="scenario-card bull">
       <div class="sc-label">🚀 樂觀</div>
       <div class="sc-price" style="color:#60a5fa;">101–135</div>
-      <div class="sc-detail">PER 30–40x<br>全球記憶體景氣超強復甦<br>2026全年EPS衝 4–5元<br>AI IoT NOR Flash 強勁需求</div>
+      <div class="sc-detail">PER 30–40x<br>全球記憶體景氣超強復甦<br>高峰獲利延續至 2027<br>AI IoT NOR Flash 強勁需求</div>
     </div>
   </div>
 
@@ -136,8 +136,8 @@
     </div>
     <div class="buy-row" style="border-top:1px solid #166534;margin-top:8px;padding-top:10px;">
       <span style="color:#fca5a5;font-size:12px;">觀望/分批減倉</span>
-      <span style="color:#fca5a5;font-size:13px;font-weight:700;">135 元以上</span>
-      <span class="badge badge-avoid">PER > 40x，題材溢價</span>
+      <span style="color:#fca5a5;font-size:13px;font-weight:700;">115 元以上</span>
+      <span class="badge badge-avoid">正常化 PER > 34x，昂貴價</span>
     </div>
   </div>
 </div>
@@ -146,7 +146,7 @@
 <div id="tab-eps" class="panel">
   <canvas id="epsChart" height="300"></canvas>
   <div class="grid2" style="margin-top:14px;">
-    <div class="card"><h3>26Q1 TTM EPS（最新季末）</h3><div class="val green">3.37 元</div><div class="note">由虧損轉盈，存貨循環轉正</div></div>
+      <div class="card"><h3>26Q3 TTM EPS（最新季末）</h3><div class="val green">15.99 元</div><div class="note">26Q1 3.37 → 26Q2 9.06 → 26Q3 15.99，循環高峰</div></div>
     <div class="card"><h3>EPS 歷史低谷</h3><div class="val red">-0.68 元</div><div class="note">25M03–M06（虧損最深）</div></div>
   </div>
 
@@ -171,19 +171,19 @@
   <div class="section-title">📊 公司營運</div>
   <div class="grid3" style="margin-bottom:14px;">
     <div class="card">
-      <h3>2025 全年營收</h3>
-      <div class="val yellow">約 610 億</div>
-      <div class="note">YoY 約 +5%（依財報推估）</div>
+      <h3>26Q3 單季營收</h3>
+      <div class="val yellow">823 億</div>
+      <div class="note">YoY +278%；11 月單月 305 億、YoY +254%</div>
     </div>
     <div class="card">
-      <h3>26Q1 單季 EPS</h3>
-      <div class="val green">~1.0 元</div>
-      <div class="note">近四季 TTM EPS 9.06元（26Q2；估值帶仍以 26Q1 3.37 元正常化推算）</div>
+      <h3>26Q3 單季 EPS</h3>
+      <div class="val green">7.58 元</div>
+      <div class="note">近四季 TTM EPS 15.99元（26Q3；估值帶仍以 26Q1 3.37 元正常化推算）</div>
     </div>
     <div class="card">
-      <h3>26Q1 毛利率</h3>
-      <div class="val yellow">約 30%+</div>
-      <div class="note">復甦階段，價格止跌回升</div>
+      <h3>26Q3 毛利率</h3>
+      <div class="val yellow">70.6%</div>
+      <div class="note">營益率 53.2%｜25Q3 僅 46.7%／17.0%</div>
     </div>
   </div>
 
@@ -199,10 +199,12 @@
         <tr><td>25Q1–Q2</td><td style="color:#ef4444;">-0.68元</td><td>谷底</td><td>EPS 最低點</td></tr>
         <tr><td>25Q3</td><td style="color:#eab308;">-0.02元</td><td>止穩</td><td>庫存去化接近尾聲</td></tr>
         <tr><td>25Q4</td><td style="color:#eab308;">+0.88元</td><td>明顯改善</td><td>出貨量回升，ASP 止跌</td></tr>
-        <tr style="background:#0f2a1e;"><td><strong>26Q1（最新）</strong></td><td style="color:#22c55e;"><strong>+3.37元 ↑</strong></td><td style="color:#22c55e;"><strong>持續好轉</strong></td><td>NOR Flash 需求回暖</td></tr>
+                <tr><td>26Q1</td><td style="color:#22c55e;">+3.37元</td><td>53.4%</td><td>NOR Flash 需求回暖，估值錨</td></tr>
+        <tr><td>26Q2</td><td style="color:#22c55e;">+9.06元</td><td>66.2%</td><td>單季 5.40 元</td></tr>
+        <tr style="background:#0f2a1e;"><td><strong>26Q3（最新）</strong></td><td style="color:#22c55e;font-weight:700;"><strong>+15.99元 ↑</strong></td><td style="color:#22c55e;"><strong>70.6%</strong></td><td>單季 7.58 元、營益率 53.2%</td></tr>
       </tbody>
     </table>
-    <div style="font-size:10px;color:#475569;margin-top:8px;">⚠️ 部分數據依公開財報推估，實際請以台灣證交所公告為準</div>
+    <div style="font-size:10px;color:#475569;margin-top:8px;">⚠️ 25Q4 起數據由 FinMind 逐季財報計算；第三欄 26Q1 起為單季毛利率，之前為趨勢描述</div>
   </div>
 
   <!-- 2. 商業模式 -->
@@ -311,28 +313,28 @@
     <div class="card" style="text-align:center;">
       <h3>本益比 P/E</h3>
       <div class="val" id="fund-pe" style="color:#f8fafc;">計算中…</div>
-      <div class="note" id="fund-pe-note">TTM EPS 9.06 元（26Q2）</div>
+      <div class="note" id="fund-pe-note">TTM EPS 15.99 元（26Q3）</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>前瞻 P/E（2026E）</h3>
-      <div class="val yellow">~25–35x</div>
-      <div class="note">若2026全年EPS達4–5元</div>
+      <div class="val yellow">~6x</div>
+      <div class="note">2026E EPS 約 22 元（前三季 15.23 元）；高峰 EPS，參考性低</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>股價淨值比 P/B</h3>
-      <div class="val" style="color:#f97316;">~3–4x</div>
-      <div class="note">記憶體廠歷史 P/B 區間</div>
+      <div class="val" style="color:#f97316;">~2.5x</div>
+      <div class="note">26Q3 BVPS 46.04 元；歷史中位約 1.35x</div>
     </div>
     <div class="card" style="text-align:center;">
       <h3>ROE</h3>
-      <div class="val yellow">轉正中</div>
-      <div class="note">2025全年虧損，26Q1轉盈</div>
+      <div class="val yellow">~45%</div>
+      <div class="note">26Q3 單季年化；2025 全年仍虧損</div>
     </div>
   </div>
   <div style="background:#1e2535;border:1px solid #2d3748;border-radius:10px;padding:12px;font-size:11px;color:#64748b;line-height:1.8;">
     📌 <strong style="color:#94a3b8;">估值解讀：</strong>
-    以 26Q2 TTM EPS 9.06 元計，9/17 股價 170 元 PER 約 19x；但若以正常化 EPS 3.37 元計則約 50x，遠高於歷史合理區間（26–27x）。現價反映記憶體循環高峰獲利，需留意高峰過後 EPS 回落風險。
-    2026 上半年 EPS 已達 7.65 元，若高獲利延續多季，下次更新再評估上調正常化 EPS；在此之前估值帶不動。
+          以 26Q3 TTM EPS 15.99 元計，11 月收盤 114 元 PER 僅 7.1x；但以正常化 EPS 3.37 元計約 33.8x，已到昂貴帶（34x）上緣。強循環股的 TTM PER 會與 EPS 反向：EPS 最高時 PER 最低，這時看起來「便宜」反而是循環高峰的訊號。
+          2026 前三季 EPS 已達 15.23 元，若高獲利延續到 2027，下次更新再評估上調正常化 EPS；在此之前估值帶不動。
   </div>
 
   <p style="font-size:10px;color:#334155;margin-top:14px;line-height:1.6;">⚠️ 本分析僅供參考，不構成投資建議。部分財務數字依公開資料推估，請以台灣證交所、公開資訊觀測站公告為準。</p>
@@ -344,14 +346,14 @@
   <table>
     <thead><tr><th>指標</th><th>數值</th><th>評估</th></tr></thead>
     <tbody>
-      <tr><td>目前股價（即時）</td><td style="color:#3b82f6;font-weight:700;" id="sum-price">載入中…</td><td><span class="badge badge-avoid">題材溢價偏貴</span></td></tr>
-      <tr><td>26Q2 TTM EPS（最新季末）</td><td style="color:#22c55e;font-weight:700;">9.06 元（26Q1 3.37）</td><td><span class="badge badge-buy">由虧轉盈</span></td></tr>
+      <tr><td>目前股價（即時）</td><td style="color:#3b82f6;font-weight:700;" id="sum-price">載入中…</td><td><span class="badge badge-avoid">接近昂貴價</span></td></tr>
+              <tr><td>26Q3 TTM EPS（最新季末）</td><td style="color:#22c55e;font-weight:700;">15.99 元（26Q1 3.37）</td><td><span class="badge badge-watch">循環高峰</span></td></tr>
       <tr><td>歷史 PER 合理區間</td><td>20–34x（排除虧損期失真值）</td><td><span class="badge badge-watch">復甦期估值</span></td></tr>
       <tr><td>便宜價 / 合理價 / 昂貴價</td><td style="color:#22c55e;font-weight:700;">67 / 88 / 115 元</td><td><span class="badge badge-watch">以 26Q1 正常化 EPS 3.37 估算（循環高峰不上調）</span></td></tr>
-      <tr><td>目前 TTM PER</td><td style="color:#eab308;font-weight:700;" id="sum-per">~19x（股價 170元 ÷ 9.06）</td><td><span class="badge badge-avoid">循環高峰 EPS</span></td></tr>
+      <tr><td>目前 TTM PER</td><td style="color:#eab308;font-weight:700;" id="sum-per">~7.1x（11 月收盤 114元 ÷ 15.99）</td><td><span class="badge badge-avoid">循環高峰 EPS</span></td></tr>
       <tr><td>法人目標價</td><td>無公開最新數據</td><td>—</td></tr>
       <tr><td>產品定位</td><td>NOR Flash 為主（全球前三）</td><td><span class="badge badge-buy">利基型</span></td></tr>
-      <tr><td>景氣週期位置</td><td style="color:#22c55e;font-weight:700;">復甦初期（26Q1轉正）</td><td><span class="badge badge-watch">觀察後續</span></td></tr>
+      <tr><td>景氣週期位置</td><td style="color:#22c55e;font-weight:700;">高峰期（26Q3 毛利率 70.6%）</td><td><span class="badge badge-watch">觀察後續</span></td></tr>
     </tbody>
   </table>
 
@@ -359,11 +361,11 @@
   <div class="grid2">
     <div class="card">
       <h3>🚀 利多</h3>
-      <div style="font-size:12px;line-height:1.9;color:#86efac;">✓ NOR Flash 需求回溫（IoT / 汽車）<br>✓ 26Q1 TTM EPS 轉正（3.37元）<br>✓ AI 邊緣裝置 AIoT 興起<br>✓ 全球庫存去化接近尾聲<br>✓ 汽車電子化用量增加<br>✓ 利基型市場競爭較緩和</div>
+      <div style="font-size:12px;line-height:1.9;color:#86efac;">✓ NOR Flash 需求回溫（IoT / 汽車）<br>✓ 26Q3 單季 EPS 7.58 元、毛利率 70.6%<br>✓ 11 月營收 305 億、YoY +254%<br>✓ AI 邊緣裝置 AIoT 興起<br>✓ 全球庫存去化接近尾聲<br>✓ 汽車電子化用量增加<br>✓ 利基型市場競爭較緩和</div>
     </div>
     <div class="card">
       <h3>⚠️ 風險</h3>
-      <div style="font-size:12px;line-height:1.9;color:#fca5a5;">✗ 景氣循環股，EPS波動劇烈<br>✗ 現價約為昂貴價 1.5 倍，循環高峰後 EPS 回落風險<br>✗ 無定價能力，受供需牽動<br>✗ 中國競爭者（GigaDevice等）擴產<br>✗ 殖利率低（虧損期無配息）<br>✗ 記憶體若再供過於求，EPS重跌</div>
+      <div style="font-size:12px;line-height:1.9;color:#fca5a5;">✗ 景氣循環股，EPS波動劇烈<br>✗ 11 月收盤已達昂貴價 115 元，循環高峰後 EPS 回落風險<br>✗ 無定價能力，受供需牽動<br>✗ 中國競爭者（GigaDevice等）擴產<br>✗ 殖利率低（虧損期無配息）<br>✗ 記憶體若再供過於求，EPS重跌</div>
     </div>
   </div>
 
@@ -521,8 +523,8 @@ window.addEventListener('load', () => {
 function drawEPS() {
   window.epsDrawn = true;
   const ctx2 = document.getElementById('epsChart').getContext('2d');
-  const years  = ['2020E','2021E','2022E','2023','2024','25Q1–Q2','25Q3','25Q4','26Q1','26Q2'];
-  const eps    = [1.5, 2.0, 1.8, -0.06, -0.14, -0.68, -0.02, 0.88, 3.37, 9.06];
+  const years  = ['2020E','2021E','2022E','2023','2024','25Q1–Q2','25Q3','25Q4','26Q1','26Q2','26Q3'];
+  const eps    = [1.5, 2.0, 1.8, -0.06, -0.14, -0.68, -0.02, 0.88, 3.37, 9.06, 15.99];
   new Chart(ctx2, {
     type: 'bar',
     data: {
