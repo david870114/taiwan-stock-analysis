@@ -1,182 +1,193 @@
 {
-  "lastUpdated": "2026/12/11",
+  "lastUpdated": "2026/12/14",
   "market": {
-    "foreign": -501.88,
-    "investment_trust": -97.16,
-    "dealer": -108.5,
-    "total": -707.54,
-    "date": "2026/12/11",
+    "foreign": 249.07,
+    "investment_trust": -20.83,
+    "dealer": 1.54,
+    "total": 229.79,
+    "date": "2026/12/14",
     "unit": "億元"
   },
   "marketUnit": "億元",
   "topBuyers": [
     {
-      "code": "00632R",
-      "name": "元大台灣50反1",
-      "price": 11.99,
-      "change": "+0.72",
-      "changePct": "+6.39",
-      "foreignNet": 4839,
+      "code": "00685L",
+      "name": "群益臺灣加權正2",
+      "price": 7.17,
+      "change": "+0.19",
+      "changePct": "+2.72",
+      "foreignNet": 10022,
       "trustNet": 0,
-      "dealerNet": 45665,
-      "totalNet": 50504
+      "dealerNet": 104383,
+      "totalNet": 114405
     },
     {
-      "code": "00673R",
-      "name": "期元大S&P原油反1",
-      "price": 11.67,
-      "change": "+0.32",
-      "changePct": "+2.82",
-      "foreignNet": 209,
+      "code": "00631L",
+      "name": "元大台灣50正2",
+      "price": 22.23,
+      "change": "+0.63",
+      "changePct": "+2.92",
+      "foreignNet": 28307,
       "trustNet": 0,
-      "dealerNet": 33964,
-      "totalNet": 34173
+      "dealerNet": 59595,
+      "totalNet": 87902
+    },
+    {
+      "code": "009816",
+      "name": "凱基台灣TOP50",
+      "price": 12.84,
+      "change": "+0.13",
+      "changePct": "+1.02",
+      "foreignNet": 2069,
+      "trustNet": 0,
+      "dealerNet": 40989,
+      "totalNet": 43059
     },
     {
       "code": "00662",
       "name": "富邦NASDAQ",
-      "price": 21.85,
-      "change": "-0.68",
-      "changePct": "-3.02",
-      "foreignNet": 16610,
+      "price": 22.32,
+      "change": "+0.47",
+      "changePct": "+2.15",
+      "foreignNet": 467,
       "trustNet": 0,
-      "dealerNet": 15010,
-      "totalNet": 31620
+      "dealerNet": 32232,
+      "totalNet": 32699
+    },
+    {
+      "code": "0052",
+      "name": "富邦科技",
+      "price": 50.35,
+      "change": "+0.63",
+      "changePct": "+1.27",
+      "foreignNet": 10442,
+      "trustNet": 0,
+      "dealerNet": 16300,
+      "totalNet": 26742
+    },
+    {
+      "code": "00673R",
+      "name": "期元大S&P原油反1",
+      "price": 11.9,
+      "change": "+0.23",
+      "changePct": "+1.97",
+      "foreignNet": 0,
+      "trustNet": 0,
+      "dealerNet": 25329,
+      "totalNet": 25329
     },
     {
       "code": "00990A",
       "name": "主動元大AI新經濟",
-      "price": 11.97,
-      "change": "-0.5",
-      "changePct": "-4.01",
-      "foreignNet": 113,
+      "price": 12.28,
+      "change": "+0.31",
+      "changePct": "+2.59",
+      "foreignNet": -1616,
       "trustNet": 0,
-      "dealerNet": 24094,
-      "totalNet": 24207
+      "dealerNet": 25544,
+      "totalNet": 23928
+    },
+    {
+      "code": "00403A",
+      "name": "主動統一升級50",
+      "price": 7.44,
+      "change": "+0.07",
+      "changePct": "+0.95",
+      "foreignNet": 11986,
+      "trustNet": 0,
+      "dealerNet": 7570,
+      "totalNet": 19556
+    },
+    {
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "price": 19.98,
+      "change": "+0.33",
+      "changePct": "+1.68",
+      "foreignNet": -8004,
+      "trustNet": 0,
+      "dealerNet": 27510,
+      "totalNet": 19506
+    },
+    {
+      "code": "2610",
+      "name": "華航",
+      "price": 22.2,
+      "change": "+1.55",
+      "changePct": "+7.51",
+      "foreignNet": 2802,
+      "trustNet": 16530,
+      "dealerNet": 152,
+      "totalNet": 19484
+    },
+    {
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
+      "price": 37.88,
+      "change": "+0.35",
+      "changePct": "+0.93",
+      "foreignNet": 8288,
+      "trustNet": 0,
+      "dealerNet": 5163,
+      "totalNet": 13452
     },
     {
       "code": "00712",
       "name": "復華富時不動產",
-      "price": 6.65,
-      "change": "+0.05",
-      "changePct": "+0.76",
-      "foreignNet": 16490,
+      "price": 6.79,
+      "change": "+0.14",
+      "changePct": "+2.11",
+      "foreignNet": 7512,
       "trustNet": 0,
-      "dealerNet": 3655,
-      "totalNet": 20145
-    },
-    {
-      "code": "00680L",
-      "name": "元大美債20正2",
-      "price": 6.44,
-      "change": "+0.12",
-      "changePct": "+1.90",
-      "foreignNet": 4481,
-      "trustNet": 0,
-      "dealerNet": 6785,
-      "totalNet": 11266
-    },
-    {
-      "code": "00664R",
-      "name": "國泰臺灣加權反1",
-      "price": 1.93,
-      "change": "+0.12",
-      "changePct": "+6.63",
-      "foreignNet": 68,
-      "trustNet": 0,
-      "dealerNet": 9865,
-      "totalNet": 9933
+      "dealerNet": 3946,
+      "totalNet": 11458
     },
     {
       "code": "00882",
       "name": "中信中國高股息",
-      "price": 15.25,
-      "change": "0",
-      "changePct": "+0.00",
-      "foreignNet": 4635,
+      "price": 14.91,
+      "change": "-0.34",
+      "changePct": "-2.23",
+      "foreignNet": 2422,
       "trustNet": 0,
-      "dealerNet": 4930,
-      "totalNet": 9565
+      "dealerNet": 8785,
+      "totalNet": 11207
     },
     {
-      "code": "00988A",
-      "name": "主動統一全球創新",
-      "price": 12.02,
-      "change": "-0.64",
-      "changePct": "-5.06",
-      "foreignNet": 2009,
-      "trustNet": 0,
-      "dealerNet": 6530,
-      "totalNet": 8539
+      "code": "2303",
+      "name": "聯電",
+      "price": 82.5,
+      "change": "-0.9",
+      "changePct": "-1.08",
+      "foreignNet": 7374,
+      "trustNet": 1103,
+      "dealerNet": 2328,
+      "totalNet": 10804
     },
     {
-      "code": "00935",
-      "name": "野村臺灣新科技50",
-      "price": 41.61,
-      "change": "-3.58",
-      "changePct": "-7.92",
-      "foreignNet": 7979,
-      "trustNet": -6902,
-      "dealerNet": 7121,
-      "totalNet": 8198
-    },
-    {
-      "code": "00676R",
-      "name": "富邦臺灣加權反1",
-      "price": 6.59,
-      "change": "+0.38",
-      "changePct": "+6.12",
-      "foreignNet": 239,
+      "code": "00405A",
+      "name": "主動富邦台灣龍耀",
+      "price": 6.06,
+      "change": "+0.14",
+      "changePct": "+2.36",
+      "foreignNet": 3011,
       "trustNet": 0,
-      "dealerNet": 5292,
-      "totalNet": 5531
-    },
-    {
-      "code": "009805",
-      "name": "台新美國電力基建",
-      "price": 13.48,
-      "change": "-0.52",
-      "changePct": "-3.71",
-      "foreignNet": 3944,
-      "trustNet": 0,
-      "dealerNet": 1523,
-      "totalNet": 5467
-    },
-    {
-      "code": "00753L",
-      "name": "中信中國50正2",
-      "price": 6.95,
-      "change": "-0.1",
-      "changePct": "-1.42",
-      "foreignNet": 3106,
-      "trustNet": 0,
-      "dealerNet": 1955,
-      "totalNet": 5061
-    },
-    {
-      "code": "2355",
-      "name": "敬鵬",
-      "price": 60.1,
-      "change": "-6.2",
-      "changePct": "-9.35",
-      "foreignNet": 5284,
-      "trustNet": 0,
-      "dealerNet": -653,
-      "totalNet": 4632
-    },
-    {
-      "code": "009829",
-      "name": "大華韓國KOSPI50",
-      "price": 8.14,
-      "change": "-0.57",
-      "changePct": "-6.54",
-      "foreignNet": -618,
-      "trustNet": 0,
-      "dealerNet": 4959,
-      "totalNet": 4341
+      "dealerNet": 6985,
+      "totalNet": 9996
     }
   ],
   "history": [
+    {
+      "date": "2026/12/11",
+      "market": {
+        "foreign": -501.88,
+        "investment_trust": -97.16,
+        "dealer": -108.5,
+        "total": -707.54,
+        "date": "2026/12/11",
+        "unit": "億元"
+      }
+    },
     {
       "date": "2026/12/10",
       "market": {
@@ -229,17 +240,6 @@
         "dealer": -49.21,
         "total": -387.34,
         "date": "2026/12/04",
-        "unit": "億元"
-      }
-    },
-    {
-      "date": "2026/12/03",
-      "market": {
-        "foreign": 343.77,
-        "investment_trust": 92.32,
-        "dealer": 72.3,
-        "total": 508.39,
-        "date": "2026/12/03",
         "unit": "億元"
       }
     }
